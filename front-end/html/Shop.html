@@ -1,0 +1,1776 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="iE=edge">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="../css/global/variables.css">
+    <link rel="stylesheet" href="../../font_awsome_icons/fontawesome.min.css">
+    <link rel="stylesheet" href="../css/designs/shopping-cart.css">
+    <link rel="stylesheet" href="../css/designs/dropdown.css">
+    <link rel="stylesheet" href="../../font_awsome_icons/all.min.css">
+    <link rel="stylesheet" href="../css/designs/rating.css">
+    <link rel="stylesheet" href="../css/layout/responsive.css">
+    <link rel="stylesheet" href="../css/layout/index.css">
+    <link rel="stylesheet" href="../css/designs/cards.css">
+    <link rel="stylesheet" href="../css/designs/hover.css">
+    <link rel="stylesheet" href="../css/designs/input.css">
+    <link rel="stylesheet" href="../css/designs/icon.css">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Toy shop </title>
+</head>
+
+<body>
+
+    <div class="defaul-header container-fluid bg-custom">
+
+
+        <div class="row  max  justify-content-center  align-items-center p-1 ">
+            <div class="col-6">
+
+                <div>
+                    <i class='fas fa-truck' style='color:aliceblue;'></i>
+                    <span class="text-light">Get free home delivery (Order
+                        More then $300)
+                    </span>
+
+                    <i class="fa-regular fa-envelope  ms-5 " style="color: #ffffff;"></i>
+                    <span class="footer-content text-light">info@gmail.com</span>
+                </div>
+
+            </div>
+
+            <div class="col-6 justify-content-end">
+                <div class="icons-flex d-flex justify-content-end">
+                    <div>
+                        <i class="fa-solid fa-location-dot" style="color: #ffffff; margin-right:5px;"></i>
+                        <span class="text-light">6391 Elgin St. Celina, Delaware 10299</span>
+                    </div>
+                    <div>
+                        <i class="fa-solid fa-person" style="color: #ffffff;margin-right:5px;"></i>
+                        <span class="footer-content text-light">Login</span>
+                    </div>
+                    <div>
+                        <i class="fa-regular fa-circle-question" style="margin-right:5px;color: #ffffff;"></i>
+                        <span class="footer-content text-light">Help</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="bg-white default-header container-fluid custom-w-bg">
+        <div class="d-flex justify-content-between align-items-center max">
+
+            <div class="flex-fill">
+                <div class="d-flex justify-content-start">
+                    <img class="toy-logo " src="../../../../images/toy-removebg-preview.png" alt="">
+
+                </div>
+            </div>
+            <div class="flex-fill">
+                <div class="phone">
+                    <div class="phone-content">
+                        <div><i class="fa-solid fa-phone-volume" style="font-size:24px;color:var(--primary-color);"></i>
+                        </div>
+
+                        <div class="mt-3 ">
+                            <span class="rates ">24/7 support: </span>
+                            <p>+1 202 555 0147</p>
+                        </div>
+
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="flex-fill">
+                <div class="p-2 w-100 custom-color  ">
+
+
+                    <div class="input-field">
+                        <div class="category-field-border">
+                            <div class="category-field-select">Select Category <span><svg
+                                        xmlns="http://www.w3.org/2000/svg " width="25" height="25" viewBox="0 0 30 30"
+                                        class="icons">
+                                        <rect class="bar" y="6" width="30" height="2" rx="3" fill="black" />
+                                        <!-- Top bar -->
+                                        <rect class="bar" y="12" width="22" height="2" rx="3" fill="black" />
+                                        <!-- Middle bar -->
+                                        <rect class="bar" y="18" width="16" height="2" rx="3" fill="black" />
+                                        <!-- Bottom bar -->
+                                    </svg></span></div>
+                        </div>
+                        <input type="text" id="quantity" name="quantity" class="quantity-input"
+                            placeholder="Type Your Products..">
+                        <div class="bg-input-field me-2"> <i class="fa-solid fa-magnifying-glass glass-bg"></i>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+            <div class="flex-fill">
+
+                <div class=" w-100">
+                    <div class="icons-flex d-flex justify-content-end w-100 align-items-center">
+                        <div class="round "><svg xmlns="http://www.w3.org/2000/svg " width="25" height="25"
+                                viewBox="0 0 30 30" class="icons">
+                                <rect class="bar" y="6" width="30" height="2" rx="3" fill="black" />
+                                <!-- Top bar -->
+                                <rect class="bar" y="12" width="22" height="2" rx="3" fill="black" />
+                                <!-- Middle bar -->
+                                <rect class="bar" y="18" width="16" height="2" rx="3" fill="black" />
+                                <!-- Bottom bar -->
+                            </svg></div>
+                        <div class="round"><i class="far fa-heart fa-xl fa-beat"></i></div>
+                        <div class="round"><i class="fas fa-shopping-basket fa-xl fa-bounce"></i></div>
+                        <div class="round"><i class="fas fa-sync-alt fa-xl fa-spin"></i></div>
+
+
+
+
+                    </div>
+
+
+
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <div class="container-fluid bg-white default-header custom-w-bg" id="fixed">
+        <div class="d-flex  max justify-content-between align-items-center">
+            <div class="flex-fill">
+                <div class="drop-category">
+                    <div class="dropdown-category ">
+
+                        <div class="dropbtn-category"><svg xmlns="http://www.w3.org/2000/svg" width="40" height="40"
+                                viewBox="0 0 30 30" class="icons">
+                                <rect class="bar" y="6" width="30" height="2" rx="3" fill="white" />
+                                <!-- Top bar -->
+                                <rect class="bar" y="12" width="22" height="2" rx="3" fill="white" />
+                                <!-- Middle bar -->
+                                <rect class="bar" y="18" width="16" height="2" rx="3" fill="white" />
+                                <!-- Bottom bar -->
+                            </svg></span>
+                            <span class="category">All Categories</span><span class="down arrow-category"></span>
+                        </div>
+
+                        <div class="dropdown-content-category">
+
+                            <a href="#" class="hover ">
+                                <div class="pb-0 mb-0 icon-text">
+                                    <img src="../../images/teddy-bear_542569.png" alt="">
+                                    <div class="effects ps-2  ">
+                                        Link 1
+                                    </div>
+                                </div>
+                            </a>
+                            <a href="#" class="hover ">
+                                <div class="icon-text">
+                                    <img src="../../images/cubes_424951.png" alt="">
+                                    <span class="effects ps-2">
+                                        Link 1
+                                    </span>
+                                </div>
+                            </a>
+                            <a href="#" class="hover ">
+                                <div class="icon-text">
+                                    <img src="../../images/puzzle_5987469.png" alt="">
+                                    <span class="effects ps-2 ">
+                                        Link 1
+                                    </span>
+                                </div>
+                            </a>
+                            <a href="#" class="hover ">
+                                <div class="icon-text">
+                                    <img src="../../images/ping-pong.png" alt=""></i>
+                                    <span class="effects ps-2">
+                                        Link 1
+
+                                    </span>
+                                </div>
+                            </a>
+
+                            <a href="#" class="hover ">
+                                <div class="icon-text">
+                                    <img src="../../images/castle.png" alt="">
+                                    <span class="effects ps-2">
+                                        Link 1
+                                    </span>
+                                </div>
+                            </a>
+
+                            <a href="#" class="hover ">
+                                <div class="icon-text">
+                                    <img src="../../images/education.png" alt="">
+                                    <span class="effects ps-2">
+                                        Link 1
+                                    </span>
+                                </div>
+                            </a>
+
+
+                            <a href="#" class="hover ">
+                                <div class="icon-text">
+                                    <img src="../../images/car.png" alt="">
+                                    <span class="effects ps-2">
+                                        Link 1
+                                    </span>
+                                </div>
+                            </a>
+
+                            <a href="#" class="hover ">
+                                <div class="icon-text">
+                                    <img src="../../images/box.png" alt="">
+                                    <span class="effects ps-2">
+                                        Link 1
+                                    </span>
+                                </div>
+                            </a>
+
+                            <a href="#" class="hover ">
+                                <div class="icon-text">
+                                    <img src="../../images/horse-rocker-outline-from-side-view.png" alt="">
+                                    <span class="effects ps-2">
+                                        Link 1
+                                    </span>
+                                </div>
+                            </a>
+
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="flex-fill">
+
+                <div class="drp-menu ">
+
+                    <div class="dropdown-menu-1">
+                        <div class="dropbtn-menu nav-title">Home <span class="arrow down"></span></div>
+                        <div class="dropdown-content-menu custom-drp-w-elements">
+                            <a href="#" class="effect-menu">Home 01</a>
+                            <a href="#" class="effect-menu">Home 02</a>
+                            <a href="#" class="effect-menu">Home 03</a>
+                            <a href="#" class="effect-menu">Home 04</a>
+                            <a href="#" class="effect-menu">Home 05</a>
+
+                        </div>
+                    </div>
+                    <div class="dropdown-menu-1 d-flex">
+                        <div class="dropbtn-menu nav-title">
+                            Shop <span class="arrow down"></span>
+                        </div>
+                        <div class="dropdown-content-menu d-flex custom-drp-w-shop list-effect">
+                            <div class="row flex-fill">
+                                <div class="col">
+                                    <div class="custom-color  ps-3 pb-4">Column 01</div>
+
+                                    <ul class="list-group list-group-flush custom-list-w ">
+                                        <li class="list-group-item list-no-border effect-menu w-100 custom-color ">
+                                            Section
+                                            Title
+                                        </li>
+                                        <li class="list-group-item list-no-border effect-menu w-100 custom-color ">
+                                            Title
+                                            with Text</li>
+                                        <li class="list-group-item list-no-border effect-menu w-100 custom-color ">
+                                            Hero
+                                            Banner</li>
+                                        <li class="list-group-item list-no-border effect-menu w-100 custom-color ">
+                                            Info
+                                            Box</li>
+                                        <li class="list-group-item list-no-border effect-menu w-100 custom-color ">
+                                            Button
+                                        </li>
+                                        <li class="list-group-item list-no-border effect-menu w-100 custom-color ">
+                                            Video
+                                        </li>
+                                        <li class="list-group-item list-no-border effect-menu w-100 custom-color ">
+                                            RT
+                                            Image</li>
+                                        <li class="list-group-item list-no-border effect-menu w-100 custom-color ">
+                                            Contact
+                                            Info</li>
+                                        <li class="list-group-item list-no-border effect-menu w-100 custom-color ">
+                                            Countdown</li>
+
+                                    </ul>
+                                </div>
+                                <div class="col  ">
+                                    <div class="custom-color  ps-3 pb-4">Column 02</div>
+                                    <ul class="list-group list-group-flush custom-list-w">
+                                        <li class="list-group-item list-no-border effect-menu w-100 custom-color ">
+                                            Banner
+                                            Slider</li>
+                                        <li class="list-group-item list-no-border effect-menu w-100 custom-color ">
+                                            Logo
+                                            Slider</li>
+                                        <li class="list-group-item list-no-border effect-menu w-100 custom-color ">
+                                            Testimonials</li>
+                                        <li class="list-group-item list-no-border effect-menu w-100 custom-color ">
+                                            Post
+                                            Grid</li>
+                                        <li class="list-group-item list-no-border effect-menu w-100 custom-color ">
+                                            Post
+                                            Slider</li>
+                                        <li class="list-group-item list-no-border effect-menu w-100 custom-color ">
+                                            Team
+                                            Grid</li>
+                                        <li class="list-group-item list-no-border effect-menu w-100 custom-color ">
+                                            Team
+                                            Slider</li>
+                                        <li class="list-group-item list-no-border effect-menu w-100 custom-color ">
+                                            Marquee Slider</li>
+                                        <li class="list-group-item list-no-border effect-menu w-100 custom-color ">
+                                            Opening
+                                            Hours</li>
+
+                                    </ul>
+                                </div>
+                                <div class="col  ">
+                                    <div class="custom-color  ps-3 pb-4">Column 03</div>
+                                    <ul class="list-group list-group-flush custom-list-w">
+                                        <li class="list-group-item list-no-border effect-menu w-100 custom-color ">
+                                            Banner
+                                            Slider</li>
+                                        <li class="list-group-item list-no-border effect-menu w-100 custom-color ">
+                                            Logo
+                                            Slider</li>
+                                        <li class="list-group-item list-no-border effect-menu w-100 custom-color ">
+                                            Testimonials</li>
+                                        <li class="list-group-item list-no-border effect-menu w-100 custom-color ">
+                                            Post
+                                            Grid</li>
+                                        <li class="list-group-item list-no-border effect-menu w-100 custom-color ">
+                                            Post
+                                            Slider</li>
+                                        <li class="list-group-item list-no-border effect-menu w-100 custom-color ">
+                                            Team
+                                            Grid</li>
+                                        <li class="list-group-item list-no-border effect-menu w-100 custom-color ">
+                                            Team
+                                            Slider</li>
+                                        <li class="list-group-item list-no-border effect-menu w-100 custom-color ">
+                                            Marquee Slider</li>
+                                        <li class="list-group-item list-no-border effect-menu w-100 custom-color ">
+                                            Opening
+                                            Hours</li>
+
+                                    </ul>
+                                </div>
+
+                                <div class="col ">
+                                    <div class="custom-color  ps-3 pb-4">Column 04</div>
+                                    <ul class="list-group list-group-flush custom-list-w">
+                                        <li class="list-group-item list-no-border effect-menu w-100 custom-color ">
+                                            Banner
+                                            Slider</li>
+                                        <li class="list-group-item list-no-border effect-menu w-100 custom-color ">
+                                            Logo
+                                            Slider</li>
+                                        <li class="list-group-item list-no-border effect-menu w-100 custom-color ">
+                                            Testimonials</li>
+                                        <li class="list-group-item list-no-border effect-menu w-100 custom-color ">
+                                            Post
+                                            Grid</li>
+                                        <li class="list-group-item list-no-border effect-menu w-100 custom-color ">
+                                            Post
+                                            Slider</li>
+                                        <li class="list-group-item list-no-border effect-menu w-100 custom-color ">
+                                            Team
+                                            Grid</li>
+                                        <li class="list-group-item list-no-border effect-menu w-100 custom-color ">
+                                            Team
+                                            Slider</li>
+                                        <li class="list-group-item list-no-border effect-menu w-100 custom-color ">
+                                            Marquee Slider</li>
+                                        <li class="list-group-item list-no-border effect-menu w-100 custom-color ">
+                                            Opening
+                                            Hours</li>
+
+                                    </ul>
+                                </div>
+
+                                <div class="col ">
+                                    <div class="custom-color  ps-3 pb-4">Column 02</div>
+                                    <ul class="list-group list-group-flush custom-list-w">
+                                        <li class="list-group-item list-no-border effect-menu w-100 custom-color ">
+                                            Banner
+                                            Slider</li>
+                                        <li class="list-group-item list-no-border effect-menu w-100 custom-color ">
+                                            Logo
+                                            Slider</li>
+                                        <li class="list-group-item list-no-border effect-menu w-100 custom-color ">
+                                            Testimonials</li>
+                                        <li class="list-group-item list-no-border effect-menu w-100 custom-color ">
+                                            Post
+                                            Grid</li>
+                                        <li class="list-group-item list-no-border effect-menu w-100 custom-color ">
+                                            Post
+                                            Slider</li>
+                                        <li class="list-group-item list-no-border effect-menu w-100 custom-color ">
+                                            Team
+                                            Grid</li>
+                                        <li class="list-group-item list-no-border effect-menu w-100 custom-color ">
+                                            Team
+                                            Slider</li>
+                                        <li class="list-group-item list-no-border effect-menu w-100 custom-color ">
+                                            Marquee Slider</li>
+                                        <li class="list-group-item list-no-border effect-menu w-100 custom-color ">
+                                            Opening
+                                            Hours</li>
+
+                                    </ul>
+
+                                </div>
+                                <div class="col ">
+                                    <div class="custom-color  ps-3 pb-4">Column 02</div>
+                                    <ul class="list-group list-group-flush custom-list-w">
+                                        <li class="list-group-item list-no-border effect-menu w-100 custom-color ">
+                                            Banner
+                                            Slider</li>
+                                        <li class="list-group-item list-no-border effect-menu w-100 custom-color ">
+                                            Logo
+                                            Slider</li>
+                                        <li class="list-group-item list-no-border effect-menu w-100 custom-color ">
+                                            Testimonials</li>
+                                        <li class="list-group-item list-no-border effect-menu w-100 custom-color ">
+                                            Post
+                                            Grid</li>
+                                        <li class="list-group-item list-no-border effect-menu w-100 custom-color ">
+                                            Post
+                                            Slider</li>
+                                        <li class="list-group-item list-no-border effect-menu w-100 custom-color ">
+                                            Team
+                                            Grid</li>
+                                        <li class="list-group-item list-no-border effect-menu w-100 custom-color ">
+                                            Team
+                                            Slider</li>
+                                        <li class="list-group-item list-no-border effect-menu w-100 custom-color ">
+                                            Marquee Slider</li>
+                                        <li class="list-group-item list-no-border effect-menu w-100 custom-color ">
+                                            Opening
+                                            Hours</li>
+
+                                    </ul>
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+                    <div class="dropdown-menu-1">
+                        <div class="dropbtn-menu nav-title">Vendor <span class="arrow down"></span></div>
+                        <div class="dropdown-content-menu custom-drp-w-elements">
+                            <a href="#" class="effect-menu">Store list</a>
+                            <a href="#" class="effect-menu">Store details</a>
+                            <a href="#" class="effect-menu">Dashboard</a>
+                        </div>
+                    </div>
+                    <div class="dropdown-menu-1">
+                        <div class="dropbtn-menu nav-title">Pages <span class="arrow down"></span></div>
+                        <div class="dropdown-content-menu custom-drp-w-elements">
+
+                            <a href="#" class="effect-menu">About us</a>
+                            <a href="#" class="effect-menu">Team Archive</a>
+                            <a href="#" class="effect-menu">Team Single</a>
+                            <a href="#" class="effect-menu">Pricing Table</a>
+                            <a href="#" class="effect-menu">Faq Page</a>
+                            <a href="#" class="effect-menu">Error Page</a>
+                        </div>
+                    </div>
+                    <div class="dropdown-menu-1">
+                        <div class="dropbtn-menu nav-title">
+                            Elements <span class="arrow down"></span>
+                        </div>
+                        <div class="dropdown-content-menu  list-effect custom-drp-w-element">
+                            <div class="row  ">
+                                <div class="col ">
+                                    <div class="custom-color  ps-3 pb-4">Column 02</div>
+                                    <ul class="list-group list-group-flush custom-list-w">
+                                        <li class="list-group-item list-no-border effect-menu w-100 custom-color ">
+                                            Banner
+                                            Slider</li>
+                                        <li class="list-group-item list-no-border effect-menu w-100 custom-color ">
+                                            Logo
+                                            Slider</li>
+                                        <li class="list-group-item list-no-border effect-menu w-100 custom-color ">
+                                            Testimonials</li>
+                                        <li class="list-group-item list-no-border effect-menu w-100 custom-color ">
+                                            Post
+                                            Grid</li>
+                                        <li class="list-group-item list-no-border effect-menu w-100 custom-color ">
+                                            Post
+                                            Slider</li>
+                                        <li class="list-group-item list-no-border effect-menu w-100 custom-color ">
+                                            Team
+                                            Grid</li>
+                                        <li class="list-group-item list-no-border effect-menu w-100 custom-color ">
+                                            Team
+                                            Slider</li>
+                                        <li class="list-group-item list-no-border effect-menu w-100 custom-color ">
+                                            Marquee Slider</li>
+                                        <li class="list-group-item list-no-border effect-menu w-100 custom-color ">
+                                            Opening
+                                            Hours</li>
+
+                                    </ul>
+
+                                </div>
+                                <div class="col ">
+                                    <div class="custom-color  ps-3 pb-4">Column 02</div>
+                                    <ul class="list-group list-group-flush custom-list-w">
+                                        <li class="list-group-item list-no-border effect-menu w-100 custom-color ">
+                                            Banner
+                                            Slider</li>
+                                        <li class="list-group-item list-no-border effect-menu w-100 custom-color ">
+                                            Logo
+                                            Slider</li>
+                                        <li class="list-group-item list-no-border effect-menu w-100 custom-color ">
+                                            Testimonials</li>
+                                        <li class="list-group-item list-no-border effect-menu w-100 custom-color ">
+                                            Post
+                                            Grid</li>
+                                        <li class="list-group-item list-no-border effect-menu w-100 custom-color ">
+                                            Post
+                                            Slider</li>
+                                        <li class="list-group-item list-no-border effect-menu w-100 custom-color ">
+                                            Team
+                                            Grid</li>
+                                        <li class="list-group-item list-no-border effect-menu w-100 custom-color ">
+                                            Team
+                                            Slider</li>
+                                        <li class="list-group-item list-no-border effect-menu w-100 custom-color ">
+                                            Marquee Slider</li>
+                                        <li class="list-group-item list-no-border effect-menu w-100 custom-color ">
+                                            Opening
+                                            Hours</li>
+
+                                    </ul>
+                                </div>
+
+                            </div>
+
+                        </div>
+                    </div>
+                    <div class="dropdown-menu-1">
+                        <div class="dropbtn-menu nav-title">Blog <span class="arrow down"></span></div>
+                        <div class="dropdown-content-menu custom-drp-w-elements">
+                            <a href="#" class="effect-menu">Blog Grid</a>
+                            <a href="#" class="effect-menu">Blog List</a>
+                            <a href="#" class="effect-menu">Blog Standard</a>
+                            <a href="#" class="effect-menu">Post Author</a>
+                            <a href="#" class="effect-menu">Single Standard</a>
+                            <a href="#" class="effect-menu">Single Gallery</a>
+                            <a href="#" class="effect-menu">Single Video</a>
+                        </div>
+                    </div>
+                    <div class="dropdown-menu-1">
+                        <div class="dropbtn-menu nav-title">Contact <span class="arrow down"></span></div>
+                        <div class="dropdown-content-menu custom-drp-w-elements">
+                            <a href="#" class="effect-menu">Contact 01</a>
+                            <a href="#" class="effect-menu">Contact 02</a>
+
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+
+            <div class="flex-fill  d-flex justify-content-end ">
+                <div class="p2 pt-2">
+                    <div class="container flames-bg  pill-round d-flex justify-content-end">
+                        <div class="content-deal">
+                            <span>
+                                <img src="../../images/flames-removebg-preview.png" class="flames_img" alt="">
+                            </span>
+                            <span class="hover text-danger">Super Deals Product</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+
+
+        </div>
+
+    </div>
+    <div class="container-fluid p-2  mb-5" id="fixed">
+        <div class="new-header">
+            <img class="toy-logo" src="../../images/toy-removebg-preview.png" alt="">
+
+            <div class="navigation-buttons">
+                <div class="icons-flex">
+                    <div class="round "><svg xmlns="http://www.w3.org/2000/svg " width="25" height="25"
+                            viewBox="0 0 30 30" class="icons">
+                            <rect class="bar" y="6" width="30" height="2" rx="3" fill="black" />
+                            <!-- Top bar -->
+                            <rect class="bar" y="12" width="22" height="2" rx="3" fill="black" />
+                            <!-- Middle bar -->
+                            <rect class="bar" y="18" width="16" height="2" rx="3" fill="black" />
+                            <!-- Bottom bar -->
+                        </svg></div>
+                    <div class="round"><i class="far fa-heart fa-xl fa-beat"></i></div>
+                    <div class="round"><i class="fas fa-shopping-basket fa-xl fa-bounce"></i></div>
+                    <div class="round"><i class="fas fa-sync-alt fa-xl fa-spin"></i></div>
+
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+
+
+    <div class=" h6 pb-2 mb-4  mt-5  pagi">
+
+        <div class="d-flex justify-content-between max ">
+            <div class=" ps-2 "><a href="Home.html" id="pages">Home</a>
+                <span>&gt;</span>
+                <a href="Shop.html" class="current-page">Shop</a>
+            </div>
+        </div>
+    </div>
+
+
+
+    <div class="border  mb-5"></div>
+
+    <div class="container-fluid ">
+
+        <div class="row row-cols-sm-1 row-cols-md-2 max">
+            <div class="col col-md-3" style="margin-right: 20px;">
+
+
+                <div class="card mb-2 rounded-3 side-cards-width ms-0 ">
+                    <div class="card-body">
+                        <h6 class="card-title font-weight-bold mb-2 title">
+                            Shop by Categories</h6>
+                        <div class="border-custom mb-3"></div>
+                        <div class="form-check ">
+
+                            <input class=" form-check-input  " type="checkbox" value="" id="flexCheck-Dolls">
+                            <label class="form-check-label fw-bold mb-1 hover secondary-text " for="flexCheck-Dolls">
+                                Dolls (8)
+                            </label>
+                        </div>
+                        <div class="form-check ">
+
+                            <input class=" form-check-input " type="checkbox" value="" id="flexCheck-Educational-Toys">
+                            <label class="form-check-label fw-bold mb-1 hover secondary-text"
+                                for="flexCheck-Educational-Toys">
+                                Educational Toy (8)
+                            </label>
+                        </div>
+                        <div class="form-check ">
+
+                            <input class=" form-check-input " type="checkbox" value="" id="flexCheck-Game-Puzzle">
+                            <label class="form-check-label fw-bold mb-1 hover secondary-text"
+                                for="flexCheck-Game-Puzzle">
+                                Games and puzzle (8)
+                            </label>
+                        </div>
+                        <div class="form-check ">
+
+                            <input class=" form-check-input " type="checkbox" value="" id="flexCheck-In-Play">
+                            <label class="form-check-label fw-bold mb-1 hover secondary-text" for="flexCheck-In-Play">
+                                Indoor Play (8)
+                            </label>
+                        </div>
+                        <div class="form-check ">
+
+                            <input class=" form-check-input " type="checkbox" value="" id="flexCheck-Kids-Books">
+                            <label class="form-check-label fw-bold mb-1 hover secondary-text"
+                                for="flexCheck-Kids-Books">
+                                Kids Books (8)
+                            </label>
+                        </div>
+
+                        <p>+ More</p>
+
+
+                    </div>
+
+                </div>
+
+
+
+                <div class="card mb-2  rounded-3 side-cards-width ms-0">
+                    <div class="card-body">
+                        <h6 class="card-title font-weight-bold mb-2 title">
+                            Shop by Categories</h6>
+                        <div class="border-custom mb-3"></div>
+                        <div class="form-check ">
+
+                            <input type="radio" class=" form-check-input " id="sm-kids" name="optradio" value="option2">
+                            <label class="form-check-label hover fw-bold secondary-text" for="sm-kids">0-3
+                                years
+                                (4)</label>
+                        </div>
+
+                        <div class="form-check ">
+
+                            <input type="radio" class=" form-check-input " id="m-kids" name="optradio" value="option2">
+                            <label class="form-check-label hover fw-bold secondary-text" for="m-kids">4-5
+                                years
+                                (42)</label>
+                        </div>
+
+                        <div class="form-check ">
+
+                            <input type="radio" class=" form-check-input " id="radio2" name="optradio" value="option2">
+                            <label class="form-check-label hover fw-bold secondary-text" for="radio2">6-7
+                                years
+                                (4)</label>
+                        </div>
+
+                        <div class="form-check ">
+
+                            <input type="radio" class=" form-check-input " id="xl-kids" name="optradio" value="option2">
+                            <label class="form-check-label hover secondary-text fw-bold" for="xl-kids">10-11
+                                years
+                                (11)</label>
+                        </div>
+
+                        <div class="form-check ">
+
+                            <input type="radio" class=" form-check-input " id="xll-kids" name="optradio"
+                                value="option2">
+                            <label class="form-check-label hover secondary-text fw-bold" for="xll-kids">+12
+                                years
+                                (14)</label>
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+
+
+                <div class="card mb-2 rounded-3 side-cards-width ms-0">
+                    <div class="card-body">
+                        <h6 class="card-title font-weight-bold mb-2 title">
+                            Shop by Categories</h6>
+                        <div class="border-custom mb-3"></div>
+                        <input type="range" class="form-range color " id="customRange">
+                        <label for="customRange" class="form-label text-muted h6" min="0" max="100" value="75">Price
+                        </label>
+                    </div>
+
+                </div>
+
+                <div class="card mb-2 rounded-3 side-cards-width ms-0">
+                    <div class="card-body">
+                        <h6 class="card-title font-weight-bold mb-2 title">
+                            Shop by Categories</h6>
+                        <div class="border-custom mb-3"></div>
+                        <div class="form-check ">
+
+                            <input class=" form-check-input " type="checkbox" value="" id="flexCheck-Black">
+                            <label class="form-check-label fw-bold mb-1 hover secondary-text " for="flexCheck-Black">
+                                Black (8)
+                            </label>
+                        </div>
+                        <div class="form-check ">
+
+                            <input class=" form-check-input " type="checkbox" value="" id="flexCheck-Green">
+                            <label class="form-check-label fw-bold mb-1 hover secondary-text" for="flexCheck-Green">
+                                Green (4)
+                            </label>
+                        </div>
+                        <div class="form-check ">
+
+                            <input class=" form-check-input " type="checkbox" value="" id="flexCheck-Red">
+                            <label class="form-check-label fw-bold mb-1 hover secondary-text" for="flexCheck-Red">
+                                Red (8)
+                            </label>
+                        </div>
+                        <div class="form-check ">
+                            <input class=" form-check-input " type="checkbox" value="" id="flexCheck-Yellow">
+                            <label class="form-check-label fw-bold mb-1 secondary-text  hover" for="flexCheck-Yellow">
+                                yellow (8)
+                            </label>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card mb-2 rounded-3 side-cards-width ms-0">
+
+                    <div class="card-body">
+
+                        <h6 class="card-title font-weight-bold mb-2 title">
+                            Shop by Categories</h6>
+                        <div class="border-custom mb-3"></div>
+
+                        <div class="d-flex justify-content-evenly">
+                            <div class="form-check form-check-inline">
+                                <input class="form-check-input" type="checkbox" id="inlineCheckbox-L" value="option1">
+                                <label class="form-check-label hover fw-bold mb-1 secondary-text"
+                                    for="inlineCheckbox-L">L(1)</label>
+                            </div>
+
+                            <div class="form-check form-check-inline">
+                                <input class="form-check-input" type="checkbox" id="inlineCheckbox-M" value="option2">
+                                <label class="form-check-label hover fw-bold mb-1 secondary-text"
+                                    for="inlineCheckbox-M">M(1)</label>
+                            </div>
+
+                            <div class="form-check form-check-inline">
+                                <input class="form-check-input" type="checkbox" id="inlineCheckbox-S" value="option2">
+                                <label class="form-check-label hover fw-bold mb-1 secondary-text"
+                                    for="inlineCheckbox-S">S(1)</label>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card mb-2 rounded-3 side-cards-width ms-0">
+                    <div class="card-body">
+                        <h6 class="card-title font-weight-bold mb-2 title">
+                            Shop by Categories</h6>
+                        <div class="border-custom mb-3"></div>
+                        <div class="form-check ">
+
+                            <input class=" form-check-input " type="checkbox" value="" id="5-stars">
+                            <label class="form-check-label fw-bold mb-1 hover secondary-text rating " for="5-stars">
+                                <p><span class="checked "> &#9733; &#9733; &#9733; &#9733;
+                                        &#9733;</span></p>
+                            </label>
+                        </div>
+                        <div class="form-check ">
+
+                            <input class=" form-check-input " type="checkbox" value="" id="4-stars">
+                            <label class="form-check-label fw-bold mb-1 hover secondary-text rating" for="4-stars">
+                                <p><span class="checked "> &#9733; &#9733; &#9733; &#9733;</span>
+                                    &#9734;</p>
+                            </label>
+                        </div>
+                        <div class="form-check ">
+
+                            <input class=" form-check-input " type="checkbox" value="" id="3-stars">
+                            <label class="form-check-label fw-bold mb-1 hover secondary-text rating" for="3-stars">
+                                <p><span class="checked "> &#9733; &#9733; &#9733;</span> &#9734;
+                                    &#9734;</p>
+                            </label>
+                        </div>
+                        <div class="form-check ">
+
+                            <input class=" form-check-input " type="checkbox" value="" id="2-stars">
+                            <label class="form-check-label fw-bold mb-1 hover secondary-text rating " for="2-stars">
+                                <p><span class="checked  "> &#9733; &#9733;</span> &#9734; &#9734;
+                                    &#9734;</p>
+                            </label>
+                        </div>
+                        <div class="form-check ">
+
+                            <input class=" form-check-input " type="checkbox" value="" id="1-stars">
+                            <label class="form-check-label fw-bold mb-1 hover secondary-text rating" for="1-stars">
+                                <p> <span class="checked ">&#9733;</span> &#9734; &#9734; &#9734;
+                                    &#9734;</p>
+                            </label>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="col col-md-8 ">
+                <div class="container-fluid bg-body">
+                    <div class="row w-100 justify-content-center align-items-center mb-3  ">
+
+
+                        <div class="col col-6 text-start ">
+
+                            <p style="margin-top: 20px; margin-left: 20px;">Showing 1–12 of 57 results</p>
+
+                        </div>
+                        <div class="col col-6">
+                            <div class="search-tools">
+
+                                <div class="dropdown show-toys-drp">
+                                    <button onclick="showItems()" class="dropbtn">Dropdown</button>
+                                    <div id="myDropdown" class="dropdown-content">
+                                        <a href="#">Link 1</a>
+                                        <a href="#">Link 2</a>
+                                        <a href="#">Link 3</a>
+                                    </div>
+                                </div>
+
+                                <div class="search-btn">
+                                    <div class="dots ">
+                                        <svg xmlns="http://www.w3.org/2000/svg" height="32" width="28"
+                                            viewBox="0 0 448 512">
+                                            <path fill="black" d="
+    M160 160a32 32 0 1 1 -64 0 32 32 0 1 1 64 0z
+    M128 384a32 32 0 1 1 0-64 32 32 0 1 1 0 64z
+    M352 160a32 32 0 1 1 -64 0 32 32 0 1 1 64 0z
+    M320 384a32 32 0 1 1 0-64 32 32 0 1 1 0 64z" />
+                                        </svg>
+
+                                    </div>
+                                    <div class="change-view">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="25" height="25"
+                                            viewBox="0 0 30 30" class="icons">
+                                            <rect class="bar" y="6" width="30" height="2" rx="3" fill="black" />
+                                            <!-- Top bar -->
+                                            <rect class="bar" y="12" width="30" height="2" rx="3" fill="black" />
+                                            <!-- Middle bar -->
+                                            <rect class="bar" y="18" width="30" height="2" rx="3" fill="black" />
+                                            <!-- Bottom bar -->
+                                        </svg>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+
+                    </div>
+                </div>
+                <div class="row row-cols-lg-4 row-cols-md-3 row-cols-sm-1 me-0 mb-5 ">
+
+
+                    <div class="col">
+                        <div class="card">
+
+                            <div class="bg bg-1">
+                                <div class="card-pop-1 ">
+                                    <div class="icon eye">
+                                        <div class="tooltip">
+                                            View
+                                        </div>
+                                        <div class="round-pop"><i class="fa-regular fa-eye fa-sm"></i></div>
+                                    </div>
+                                    <div class="icon burger">
+                                        <div class="tooltip">Like</div>
+                                        <div class="round-pop "><i class="fas fa-sync-alt fa-sm"></i></div>
+                                    </div>
+                                    <div class="icon heart">
+                                        <div class="tooltip">Like</div>
+                                        <div class="round-pop "><i class="far fa-heart fa-sm"></i></div>
+                                    </div>
+                                    <div class="icon shop">
+                                        <div id="buy" class="tooltip">Buy</div>
+                                        <div class="round-pop"><i class="fas fa-shopping-basket fa-sm"></i>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="card-img-bg">
+                                    <img class=" card-img-top card-img" src="../../images/s-removebg-preview.png"
+                                        alt="Card image">
+                                </div>
+                            </div>
+
+                            <div class="card-body card-content  card-height ">
+                                <div>
+                                    <div class="rating-card"><span>&starf; </span>(5.00)</div><span class="rates"> 1
+                                        Rating</span>
+                                </div>
+
+                                <p class="rates">Action figure</p>
+                                <h6 class="mb-3 card-text">Marvel: Dive into the marvelous world of spidey!
+                                </h6>
+                                <h3 class="color ">25.00$</h3>
+                            </div>
+                        </div>
+
+
+                    </div>
+
+
+
+                    <div class="col">
+
+                        <div class="card">
+
+                            <div class="bg bg-1">
+                                <div class="card-pop-1 ">
+                                    <div class="icon eye">
+                                        <div class="tooltip">
+                                            View
+                                        </div>
+                                        <div class="round-pop"><i class="fa-regular fa-eye fa-sm"></i></div>
+                                    </div>
+                                    <div class="icon burger">
+                                        <div class="tooltip">Like</div>
+                                        <div class="round-pop "><i class="fas fa-sync-alt fa-sm"></i></div>
+                                    </div>
+                                    <div class="icon heart">
+                                        <div class="tooltip">Like</div>
+                                        <div class="round-pop "><i class="far fa-heart fa-sm"></i></div>
+                                    </div>
+                                    <div class="icon shop">
+                                        <div id="buy" class="tooltip">Buy</div>
+                                        <div class="round-pop"><i class="fas fa-shopping-basket fa-sm"></i>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="card-img-bg">
+                                    <img class=" card-img-top card-img"
+                                        src="../../images/trampoline-removebg-preview.png" alt="Card image">
+                                </div>
+                            </div>
+
+                            <div class="card-body card-content  card-height">
+                                <div>
+                                    <div class="rating-card"><span>&starf; </span>(5.00)</div><span class="rates"> 1
+                                        Rating</span>
+                                </div>
+
+                                <p class="rates">Action figure</p>
+                                <h6 class="mb-3 card-text">Marvel: Dive into the marvelous world of spidey!
+                                </h6>
+                                <h3 class="color ">25.00$</h3>
+                            </div>
+                        </div>
+                    </div>
+
+
+
+                    <div class="col">
+
+                        <div class="card">
+
+                            <div class="bg bg-1">
+                                <div class="card-pop-1 ">
+                                    <div class="icon eye">
+                                        <div class="tooltip">
+                                            View
+                                        </div>
+                                        <div class="round-pop"><i class="fa-regular fa-eye fa-sm"></i></div>
+                                    </div>
+                                    <div class="icon burger">
+                                        <div class="tooltip">Like</div>
+                                        <div class="round-pop "><i class="fas fa-sync-alt fa-sm"></i></div>
+                                    </div>
+                                    <div class="icon heart">
+                                        <div class="tooltip">Like</div>
+                                        <div class="round-pop "><i class="far fa-heart fa-sm"></i></div>
+                                    </div>
+                                    <div class="icon shop">
+                                        <div id="buy" class="tooltip">Buy</div>
+                                        <div class="round-pop"><i class="fas fa-shopping-basket fa-sm"></i>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="card-img-bg">
+                                    <img class=" card-img-top card-img"
+                                        src="../../images/trampoline-removebg-preview.png" alt="Card image">
+                                </div>
+                            </div>
+
+                            <div class="card-body card-content  card-height">
+                                <div>
+                                    <div class="rating-card"><span>&starf; </span>(5.00)</div><span class="rates"> 1
+                                        Rating</span>
+                                </div>
+
+                                <p class="rates">Action figure</p>
+                                <h6 class="mb-3 card-text">Marvel: Dive into the marvelous world of spidey!
+                                </h6>
+                                <h3 class="color ">25.00$</h3>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col">
+                        <div class="card">
+
+                            <div class="bg bg-1">
+                                <div class="card-pop-1 ">
+                                    <div class="icon eye">
+                                        <div class="tooltip">
+                                            View
+                                        </div>
+                                        <div class="round-pop"><i class="fa-regular fa-eye fa-sm"></i></div>
+                                    </div>
+                                    <div class="icon burger">
+                                        <div class="tooltip">Like</div>
+                                        <div class="round-pop "><i class="fas fa-sync-alt fa-sm"></i></div>
+                                    </div>
+                                    <div class="icon heart">
+                                        <div class="tooltip">Like</div>
+                                        <div class="round-pop "><i class="far fa-heart fa-sm"></i></div>
+                                    </div>
+                                    <div class="icon shop">
+                                        <div id="buy" class="tooltip">Buy</div>
+                                        <div class="round-pop"><i class="fas fa-shopping-basket fa-sm"></i>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="card-img-bg">
+                                    <img class=" card-img-top card-img" src="../../images/s-removebg-preview.png"
+                                        alt="Card image">
+                                </div>
+                            </div>
+
+                            <div class="card-body card-content  card-height ">
+                                <div>
+                                    <div class="rating-card"><span>&starf; </span>(5.00)</div><span class="rates"> 1
+                                        Rating</span>
+                                </div>
+
+                                <p class="rates">Action figure</p>
+                                <h6 class="mb-3 card-text">Marvel: Dive into the marvelous world of spidey!
+                                </h6>
+                                <h3 class="color ">25.00$</h3>
+                            </div>
+                        </div>
+
+
+                    </div>
+
+
+                    <div class="col">
+                        <div class="card">
+
+                            <div class="bg-1 bg">
+                                <div class="card-pop-1 ">
+                                    <div class="icon eye">
+                                        <div class="tooltip">
+                                            View
+                                        </div>
+                                        <div class="round-pop"><i class="fa-regular fa-eye fa-sm"></i></div>
+                                    </div>
+                                    <div class="icon burger">
+                                        <div class="tooltip">Like</div>
+                                        <div class="round-pop "><i class="fas fa-sync-alt fa-sm"></i></div>
+                                    </div>
+                                    <div class="icon heart">
+                                        <div class="tooltip">Like</div>
+                                        <div class="round-pop "><i class="far fa-heart fa-sm"></i></div>
+                                    </div>
+                                    <div class="icon shop">
+                                        <div id="buy" class="tooltip">Buy</div>
+                                        <div class="round-pop"><i class="fas fa-shopping-basket fa-sm"></i>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="card-img-bg">
+                                    <img class=" card-img-top card-img" src="../../images/venom-removebg-preview.png"
+                                        alt="Card image">
+                                </div>
+                            </div>
+
+                            <div class="card-body card-content  card-height ">
+                                <div>
+                                    <div class="rating-card"><span>&starf; </span>(5.00)</div><span class="rates"> 1
+                                        Rating</span>
+                                </div>
+
+                                <p class="rates">Action figure</p>
+                                <h6 class="mb-3 card-text">Marvel: Dive into the marvelous world of spidey!
+                                </h6>
+                                <h3 class="color ">25.00$</h3>
+                            </div>
+                        </div>
+
+
+                    </div>
+                    <div class="col">
+                        <div class="card">
+
+                            <div class="bg bg-1">
+                                <div class="card-pop-1 ">
+                                    <div class="icon eye">
+                                        <div class="tooltip">
+                                            View
+                                        </div>
+                                        <div class="round-pop"><i class="fa-regular fa-eye fa-sm"></i></div>
+                                    </div>
+                                    <div class="icon burger">
+                                        <div class="tooltip">Like</div>
+                                        <div class="round-pop "><i class="fas fa-sync-alt fa-sm"></i></div>
+                                    </div>
+                                    <div class="icon heart">
+                                        <div class="tooltip">Like</div>
+                                        <div class="round-pop "><i class="far fa-heart fa-sm"></i></div>
+                                    </div>
+                                    <div class="icon shop">
+                                        <div id="buy" class="tooltip">Buy</div>
+                                        <div class="round-pop"><i class="fas fa-shopping-basket fa-sm"></i>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="card-img-bg">
+                                    <img class=" card-img-top card-img" src="../../images/sailor-removebg-preview.png"
+                                        alt="Card image">
+                                </div>
+                            </div>
+
+                            <div class="card-body card-content  card-height ">
+                                <div>
+                                    <div class="rating-card"><span>&starf; </span>(5.00)</div><span class="rates"> 1
+                                        Rating</span>
+                                </div>
+
+                                <p class="rates">Action figure</p>
+                                <h6 class="mb-3 card-text">Marvel: Dive into the marvelous world of spidey!
+                                </h6>
+                                <h3 class="color ">25.00$</h3>
+                            </div>
+                        </div>
+
+
+                    </div>
+                    <div class="col">
+                        <div class="card">
+
+                            <div class="bg bg-1">
+                                <div class="card-pop-1 ">
+                                    <div class="icon eye">
+                                        <div class="tooltip">
+                                            View
+                                        </div>
+                                        <div class="round-pop"><i class="fa-regular fa-eye fa-sm"></i></div>
+                                    </div>
+                                    <div class="icon burger">
+                                        <div class="tooltip">compare</div>
+                                        <div class="round-pop "><i class="fas fa-sync-alt fa-sm"></i></div>
+                                    </div>
+                                    <div class="icon heart">
+                                        <div class="tooltip">Like</div>
+                                        <div class="round-pop "><i class="far fa-heart fa-sm"></i></div>
+                                    </div>
+                                    <div class="icon shop">
+                                        <div id="buy" class="tooltip">Buy</div>
+                                        <div class="round-pop"><i class="fas fa-shopping-basket fa-sm"></i>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="card-img-bg">
+                                    <img class=" card-img-top card-img" src="../../images/s-removebg-preview.png"
+                                        alt="Card image">
+                                </div>
+                            </div>
+
+                            <div class="card-body card-content  card-height ">
+                                <div>
+                                    <div class="rating-card"><span>&starf; </span>(5.00)</div><span class="rates"> 1
+                                        Rating</span>
+                                </div>
+
+                                <p class="rates">Action figure</p>
+                                <h6 class="mb-3 card-text">Marvel: Dive into the marvelous world of spidey!
+                                </h6>
+                                <h3 class="color ">25.00$</h3>
+                            </div>
+                        </div>
+
+                    </div>
+                    <div class="col">
+                        <div class="card">
+
+                            <div class="bg bg-1">
+                                <div class="card-pop-1 ">
+                                    <div class="icon eye">
+                                        <div class="tooltip">
+                                            View
+                                        </div>
+                                        <div class="round-pop"><i class="fa-regular fa-eye fa-sm"></i></div>
+                                    </div>
+                                    <div class="icon burger ">
+                                        <div class="tooltip">compare</div>
+                                        <div class="round-pop "><i class="fas fa-sync-alt fa-sm"></i></div>
+                                    </div>
+                                    <div class="icon heart">
+                                        <div class="tooltip">Like</div>
+                                        <div class="round-pop "><i class="far fa-heart fa-sm"></i></div>
+                                    </div>
+                                    <div class="icon shop ">
+                                        <div id="buy" class="tooltip">Buy</div>
+                                        <div class="round-pop"><i class="fas fa-shopping-basket fa-sm" id="buy"></i>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="card-img-bg">
+                                    <img class=" card-img-top card-img" id="add-cart"
+                                        src="../../images/sailor-removebg-preview.png" alt="Card image">
+                                </div>
+                            </div>
+
+                            <div class="card-body card-content  card-height ">
+                                <div>
+                                    <div class="rating-card"><span>&starf; </span>(5.00)</div><span class="rates"> 1
+                                        Rating</span>
+                                </div>
+
+                                <p class="rates">Action figure</p>
+                                <h6 class="mb-3 card-text">Marvel: Dive into the marvelous world of spidey!
+                                </h6>
+                                <h3 class="color ">25.00$</h3>
+                            </div>
+                        </div>
+
+                    </div>
+
+                    <div class="col">
+                        <div class="card">
+
+                            <div class="bg-1 bg">
+                                <div class="card-pop-1 ">
+                                    <div class="icon eye">
+                                        <div class="tooltip">
+                                            View
+                                        </div>
+                                        <div class="round-pop"><i class="fa-regular fa-eye fa-sm"></i></div>
+                                    </div>
+                                    <div class="icon burger">
+                                        <div class="tooltip">Like</div>
+                                        <div class="round-pop "><i class="fas fa-sync-alt fa-sm"></i></div>
+                                    </div>
+                                    <div class="icon heart">
+                                        <div class="tooltip">Like</div>
+                                        <div class="round-pop "><i class="far fa-heart fa-sm"></i></div>
+                                    </div>
+                                    <div class="icon shop">
+                                        <div id="buy" class="tooltip">Buy</div>
+                                        <div class="round-pop"><i class="fas fa-shopping-basket fa-sm"></i>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="card-img-bg">
+                                    <img class=" card-img-top card-img" src="../../images/venom-removebg-preview.png"
+                                        alt="Card image">
+                                </div>
+                            </div>
+
+                            <div class="card-body card-content  card-height ">
+                                <div>
+                                    <div class="rating-card"><span>&starf; </span>(5.00)</div><span class="rates"> 1
+                                        Rating</span>
+                                </div>
+
+                                <p class="rates">Action figure</p>
+                                <h6 class="mb-3 card-text">Marvel: Dive into the marvelous world of spidey!
+                                </h6>
+                                <h3 class="color ">25.00$</h3>
+                            </div>
+                        </div>
+
+
+                    </div>
+                    <div class="col">
+                        <div class="card">
+
+                            <div class="bg bg-1">
+                                <div class="card-pop-1 ">
+                                    <div class="icon eye">
+                                        <div class="tooltip">
+                                            View
+                                        </div>
+                                        <div class="round-pop"><i class="fa-regular fa-eye fa-sm"></i></div>
+                                    </div>
+                                    <div class="icon burger">
+                                        <div class="tooltip">Like</div>
+                                        <div class="round-pop "><i class="fas fa-sync-alt fa-sm"></i></div>
+                                    </div>
+                                    <div class="icon heart">
+                                        <div class="tooltip">Like</div>
+                                        <div class="round-pop "><i class="far fa-heart fa-sm"></i></div>
+                                    </div>
+                                    <div class="icon shop">
+                                        <div id="buy" class="tooltip">Buy</div>
+                                        <div class="round-pop"><i class="fas fa-shopping-basket fa-sm"></i>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="card-img-bg">
+                                    <img class=" card-img-top card-img" src="../../images/sailor-removebg-preview.png"
+                                        alt="Card image">
+                                </div>
+                            </div>
+
+                            <div class="card-body card-content  card-height ">
+                                <div>
+                                    <div class="rating-card"><span>&starf; </span>(5.00)</div><span class="rates"> 1
+                                        Rating</span>
+                                </div>
+
+                                <p class="rates">Action figure</p>
+                                <h6 class="mb-3 card-text">Marvel: Dive into the marvelous world of spidey!
+                                </h6>
+                                <h3 class="color ">25.00$</h3>
+                            </div>
+                        </div>
+
+
+                    </div>
+                    <div class="col">
+                        <div class="card">
+
+                            <div class="bg bg-1">
+                                <div class="card-pop-1 ">
+                                    <div class="icon eye">
+                                        <div class="tooltip">
+                                            View
+                                        </div>
+                                        <div class="round-pop"><i class="fa-regular fa-eye fa-sm"></i></div>
+                                    </div>
+                                    <div class="icon burger">
+                                        <div class="tooltip">compare</div>
+                                        <div class="round-pop "><i class="fas fa-sync-alt fa-sm"></i></div>
+                                    </div>
+                                    <div class="icon heart">
+                                        <div class="tooltip">Like</div>
+                                        <div class="round-pop "><i class="far fa-heart fa-sm"></i></div>
+                                    </div>
+                                    <div class="icon shop">
+                                        <div id="buy" class="tooltip">Buy</div>
+                                        <div class="round-pop"><i class="fas fa-shopping-basket fa-sm"></i>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="card-img-bg">
+                                    <img class=" card-img-top card-img" src="../../images/s-removebg-preview.png"
+                                        alt="Card image">
+                                </div>
+                            </div>
+
+                            <div class="card-body card-content  card-height ">
+                                <div>
+                                    <div class="rating-card"><span>&starf; </span>(5.00)</div><span class="rates"> 1
+                                        Rating</span>
+                                </div>
+
+                                <p class="rates">Action figure</p>
+                                <h6 class="mb-3 card-text">Marvel: Dive into the marvelous world of spidey!
+                                </h6>
+                                <h3 class="color ">25.00$</h3>
+                            </div>
+                        </div>
+
+                    </div>
+                    <div class="col">
+                        <div class="card">
+
+                            <div class="bg bg-1">
+                                <div class="card-pop-1 ">
+                                    <div class="icon eye">
+                                        <div class="tooltip">
+                                            View
+                                        </div>
+                                        <div class="round-pop"><i class="fa-regular fa-eye fa-sm"></i></div>
+                                    </div>
+                                    <div class="icon burger ">
+                                        <div class="tooltip">compare</div>
+                                        <div class="round-pop "><i class="fas fa-sync-alt fa-sm"></i></div>
+                                    </div>
+                                    <div class="icon heart">
+                                        <div class="tooltip">Like</div>
+                                        <div class="round-pop "><i class="far fa-heart fa-sm"></i></div>
+                                    </div>
+                                    <div class="icon shop ">
+                                        <div id="buy" class="tooltip">Buy</div>
+                                        <div class="round-pop"><i class="fas fa-shopping-basket fa-sm" id="buy"></i>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="card-img-bg">
+                                    <img class=" card-img-top card-img" id="add-cart"
+                                        src="../../images/sailor-removebg-preview.png" alt="Card image">
+                                </div>
+                            </div>
+
+                            <div class="card-body card-content  card-height ">
+                                <div>
+                                    <div class="rating-card"><span>&starf; </span>(5.00)</div><span class="rates"> 1
+                                        Rating</span>
+                                </div>
+
+                                <p class="rates">Action figure</p>
+                                <h6 class="mb-3 card-text">Marvel: Dive into the marvelous world of spidey!
+                                </h6>
+                                <h3 class="color ">25.00$</h3>
+                            </div>
+                        </div>
+
+                    </div>
+
+
+
+
+
+
+
+
+                </div>
+                <div class="row mt-5">
+                    <!-- Footer -->
+                    <div class="col-12 footer  justify-content-center d-flex">
+                        <div class="load_more hover-bg-orange">
+                            <span>Load more</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+    <div class="p-2   ">
+
+        <a data-bs-toggle="offcanvas" href="#offcanvasExample" role="button" aria-controls="offcanvasExample">
+            <div class="card  text-light rounded-4 side-shopping-card">
+                <div class="d-flex flex-column side-shopping-card-content">
+                    <div class="mb-3"> <i class="fa-solid fa-basket-shopping fa-2xl "></i>
+                    </div>
+                    <div class="size h6 ">0 item</div>
+                    <div class="rounded-4 items-bought size pill-bck">$0.00</div>
+
+                </div>
+
+
+            </div>
+        </a>
+
+        <div class="offcanvas offcanvas-end  " tabindex="-1" id="offcanvasExample"
+            aria-labelledby="offcanvasExampleLabel">
+            <div class="offcanvas-header ">
+                <h5 class="offcanvas-title " id="offcanvasExampleLabel">
+
+                    <div class="d-flex justify-content-evenly ">
+                        <div class="icon-text mb-2">
+                            <span class="shopping-counter">0</span>
+                            <h5 class="mb-1">Shopping Cart</h5>
+                        </div>
+                        <div class="spacing-bottom"></div>
+                        <div> <button type="button" class="btn-close" data-bs-dismiss="offcanvas"
+                                aria-label="Close"></button>
+                        </div>
+                    </div>
+            </div>
+            <div class="border"></div>
+            <div class="offcanvas-body ">
+                <div class="cart-state side-shop">
+                    <img width="100" height="100" class="empty-cart"
+                        src="https://www.radiustheme.com/demo/wordpress/themes/toyup/wp-content/plugins/shopbuilder-pro/assets/../../images/empty-cart.jpg"
+                        alt="">
+                    <div class="important-text">No Products In The Cart</div>
+                    <div class="go-shopping">Go Shopping</div>
+                </div>
+                <div class="border"></div>
+                <div class="side-shop mt-3">
+                    <div class="coupon">
+                        <input type="text" placeholder="Enter Your Coupon" class="input-coupon"><label class="go-coupon"
+                            for="">Enter</label>
+                    </div>
+                    <div class="amount">
+                        <div class="money-total">
+                            <span class="less-important-text ">Subtotal</span>
+                            <span class="important-text h5">$0.00</span>
+                        </div>
+                        <div class="money-total">
+                            <span class="less-important-text ">Total</span>
+                            <span class="important-text h5">$0.00</span>
+                        </div>
+                    </div>
+                    <div class="coupon">
+                        <div class="view-cart">View Cart</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+    </div>
+
+
+
+
+
+
+    </div>
+
+
+    <div class="bg-img-footer">
+        <div class="container ">
+            <div class="row row-cols-sm-1   row-cols-md-2 row-cols-lg-4">
+
+                <div class="col">
+                    <div class="mt-5 pt-5 ">
+
+                        <ul class="list-group list-group-flush ">
+                            <li class="list-group-item border-0">
+                                <img class="toy-logo  footer-title " style="height: 50px; width:50px;  "
+                                    src="../../images/toy-removebg-preview.png" alt="">
+                            </li>
+
+                            <li class="list-group-item border-0 ">
+                                <div class="footer-content secondary-text">Lorem ipsum dolor<br> sit amet
+                                    consectetur
+                                    adipisicing
+                                    elit.<br /> Quasi
+                                    fug? Ut aut1em quae, <br />magnam nihil quos
+                                    vero.
+                                </div>
+                            </li>
+                            <li class="list-group-item border-0 ">
+                                <div class="   icon-text">
+                                    <div class="round-footer">
+                                        <i class="fa-solid fa-location-dot fa-lg"></i>
+                                    </div>
+                                    <div class="secondary-text hover-info ">Lebanon-saida</div>
+                                </div>
+                            </li>
+                            <li class="list-group-item border-0 ">
+                                <div class="  icon-text">
+                                    <div class="round-footer">
+                                        <i class="fa-solid fa-phone-volume fa-lg"></i>
+                                    </div>
+                                    <div class="secondary-text hover-info">+1 202 555 0147</div>
+                                </div>
+                            </li>
+                            <li class="list-group-item border-0 ">
+                                <div class=" icon-text">
+                                    <div class="round-footer">
+                                        <i class="fa-regular fa-envelope fa-lg"></i>
+                                    </div>
+                                    <div class="secondary-text hover-info">hello@toyshop.example</div>
+                                </div>
+                            </li>
+                            <li class="list-group-item border-0 ">
+                                <div class=" icon-text">
+                                    <div class="round-footer-social">
+                                        <i class="fa-regular fa-envelope fa-lg"></i>
+                                    </div>
+                                    <div class="round-footer-social">
+                                        <i class="fa-brands fa-facebook-f"></i>
+                                    </div>
+                                    <div class="round-footer-social">
+                                        <i class="fa-brands fa-instagram"></i>
+                                    </div>
+                                    <div class="round-footer-social">
+                                        <i class="fa-brands fa-x-twitter"></i>
+                                    </div>
+                                    <div class="round-footer-social">
+                                        <i class="fa-brands fa-tiktok"></i>
+                                    </div>
+
+                                </div>
+                            </li>
+                        </ul>
+
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="mt-5 pt-5">
+
+                        <ul class="list-group list-group-flush  ">
+                            <li class="list-group-item border-0">
+                                <h6 class="fw-weight footer-title">Account</h6>
+                            </li>
+                            <div class="border-custom mb-3 ms-3"></div>
+                            <li class="list-group-item border-0 ">
+                                <div class="footer-content secondary-text">Service offerings</div>
+                            </li>
+                            <li class="list-group-item border-0 ">
+                                <div class="footer-content secondary-text">How it works</div>
+                            </li>
+                            <li class="list-group-item border-0 ">
+                                <div class="footer-content secondary-text">pricing table</div>
+                            </li>
+                            <li class="list-group-item border-0 ">
+                                <div class="footer-content secondary-text">Service area</div>
+                            </li>
+                            <li class="list-group-item border-0 ">
+                                <div class="footer-content secondary-text">Service FAQs</div>
+                            </li>
+                            <li class="list-group-item border-0 ">
+                                <div class="footer-content secondary-text">My Orders</div>
+                            </li>
+                        </ul>
+
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="mt-5 pt-5">
+
+                        <ul class="list-group list-group-flush  ">
+                            <li class="list-group-item border-0">
+                                <h6 class="fw-weight footer-title">Services</h6>
+                            </li>
+                            <div class="border-custom mb-3 ms-3"></div>
+                            <li class="list-group-item border-0 ">
+                                <div class="footer-content secondary-text">Service offerings</div>
+                            </li>
+                            <li class="list-group-item border-0 ">
+                                <div class="footer-content secondary-text">How it works</div>
+                            </li>
+                            <li class="list-group-item border-0 ">
+                                <div class="footer-content secondary-text">pricing table</div>
+                            </li>
+                            <li class="list-group-item border-0 ">
+                                <div class="footer-content secondary-text">Service area</div>
+                            </li>
+                            <li class="list-group-item border-0 ">
+                                <div class="footer-content secondary-text">Service FAQs</div>
+                            </li>
+                            <li class="list-group-item border-0 ">
+                                <div class="footer-content secondary-text">Contact Information</div>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="mt-5 pt-5">
+                        <ul class="list-group list-group-flush  ">
+                            <li class="list-group-item border-0">
+                                <h6 class="fw-weight footer-title">Customer Support</h6>
+                            </li>
+                            <div class="border-custom mb-3 ms-3"></div>
+                            <li class="list-group-item border-0 ">
+                                <div class="footer-content secondary-text">Service offerings</div>
+                            </li>
+                            <li class="list-group-item border-0 ">
+                                <div class="footer-content secondary-text">How it works</div>
+                            </li>
+                            <li class="list-group-item border-0 ">
+                                <div class="footer-content secondary-text">pricing table</div>
+                            </li>
+                            <li class="list-group-item border-0 ">
+                                <div class="footer-content secondary-text">Service area</div>
+                            </li>
+                            <li class="list-group-item border-0 ">
+                                <div class="footer-content secondary-text">Service FAQs</div>
+                            </li>
+                            <li class="list-group-item border-0 ">
+                                <div class="footer-content secondary-text">Privacy</div>
+                            </li>
+                        </ul>
+
+                    </div>
+                </div>
+
+
+
+
+
+
+
+
+
+
+
+
+            </div>
+        </div>
+    </div>
+
+    <script src="/../js/index.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>

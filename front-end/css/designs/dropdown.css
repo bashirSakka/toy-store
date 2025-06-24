@@ -1,0 +1,269 @@
+.dropbtn-category {
+    cursor: pointer;
+    display: flex;
+    color: white;
+    width: 200px;
+    height: 50px;
+    font-size: large;
+    border: none;
+
+    /* transform: translate(0, 4px); */
+    align-items: center;
+    justify-content: space-evenly;
+}
+
+/* The container <div> - needed to position the dropdown content */
+.dropdown-category {
+    position: relative;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    height: 60px;
+    width: 260px;
+    background-color: rgb(0, 187, 174);
+    cursor: pointer;
+
+}
+
+.drp-menu {
+    display: flex;
+    justify-content: space-between;
+    gap: 1px;
+
+}
+
+/* Dropdown Content (Hidden by Default) */
+.dropdown-content-category {
+    position: absolute;
+    background-color: #f9f9f9;
+    top: 100%;
+    transition: max-height 0.3s ease;
+    box-shadow: 0px 8px 16px 0px rgba(0, 0, 0, 0.2);
+    z-index: 1;
+    max-height: 0;
+    overflow: hidden;
+    width: 100%;
+}
+
+.dropbtn-menu {
+    display: flex;
+    justify-content: center;
+    height: 60px;
+    align-items: center;
+    width: 120px;
+    background-color: transparent;
+    background-color: transparent;
+    font-size: large;
+    border: none;
+    cursor: pointer;
+
+    margin-left: 3px;
+}
+
+.dropdown-menu-1 {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 60px;
+    width: 100px;
+    padding-left: 2px;
+    cursor: pointer;
+}
+
+.dropdown-content-menu {
+    padding: 16px;
+    margin: auto;
+    position: absolute;
+    background-color: #f9f9f9;
+    top: 100%;
+    transition: max-height 0.5s ease;
+    box-shadow: 0px 8px 16px 0px rgba(0, 0, 0, 0.2);
+    z-index: 1;
+    max-height: 0;
+    visibility: hidden;
+    transform: translate(0, 1px);
+    min-width: inherit;
+}
+
+.drop-category {
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.effect-menu {
+    border-radius: 9px;
+}
+
+.dropdown-content-category a {
+    color: rgb(0, 20, 48);
+    padding: 12px 16px;
+    text-decoration: none;
+    border-bottom: 2px solid rgba(187, 187, 187, 0.7);
+    display: block;
+}
+
+.dropdown-content-menu a {
+    color: transparent;
+    font-weight: 600;
+    padding: 12px 16px;
+    text-decoration: none;
+    margin-bottom: 5px;
+    display: block;
+
+}
+
+
+
+.dropbtn-menu {
+    position: relative;
+    cursor: pointer;
+    height: 50px;
+    transition: .5s ease;
+}
+
+.dropbtn-menu::before {
+    position: absolute;
+    content: '';
+    transition: .3s ease;
+    top: 100%;
+    width: 1px;
+    visibility: hidden;
+    background-color: rgb(0, 187, 174);
+    height: 1px;
+}
+
+
+
+.nav-height {
+    height: 50px;
+}
+
+.arrow {
+    border: solid rgb(0, 187, 174);
+    border-width: 0 3px 3px 0;
+
+    padding: 3px;
+}
+
+.arrow-category {
+    border: solid #f9f9f9;
+    border-width: 0 3px 3px 0;
+
+    padding: 3px;
+}
+
+.down-category {
+    transform: rotate(45deg);
+
+}
+
+.down {
+    margin-left: 10px;
+    transform: rotate(45deg);
+
+}
+
+
+.custom-drp-w-shop {
+    width: 1000px;
+    margin-left: 300px;
+
+}
+
+.custom-drp-w-elements {
+    width: 300px;
+
+
+}
+
+.custom-drp-w-element {
+    width: 600px;
+
+
+}
+
+.custom-list-w {
+    max-width: 300px;
+
+}
+
+.list-no-border {
+    border-bottom: none;
+}
+
+.custom-color {
+    color: transparent;
+}
+
+.dropdown-menu-1:hover .custom-color {
+    color: rgb(0, 20, 48);
+    font-weight: 600;
+}
+
+.nav-title {
+    color: rgb(0, 20, 48);
+    cursor: none;
+    font-family: "Baloo 2", sans-serif;
+    font-size: 18px;
+    font-weight: 500;
+}
+
+
+/* the one below are for toys search drop down , the above are for the header */
+
+
+
+
+
+
+.show-toys-drp {
+
+    border: 1px solid var(--shop-border);
+}
+
+/* Dropdown Button */
+.dropbtn {
+    background-color: transparent;
+    color: var(--shop-color);
+
+    height: 40px;
+    font-size: 16px;
+    border: none;
+    cursor: pointer;
+}
+
+
+
+/* The container <div> - needed to position the dropdown content */
+.dropdown {
+    position: relative;
+    display: inline-block;
+}
+
+/* Dropdown Content (Hidden by Default) */
+.dropdown-content {
+    display: none;
+    position: absolute;
+    background-color: #f1f1f1;
+    min-width: 160px;
+    box-shadow: 0px 8px 16px 0px rgba(0, 0, 0, 0.2);
+    z-index: 1;
+}
+
+/* Links inside the dropdown */
+.dropdown-content a {
+    color: black;
+    padding: 12px 16px;
+    text-decoration: none;
+    display: block;
+}
+
+
+
+/* Show the dropdown menu (use JS to add this class to the .dropdown-content container when the user clicks on the dropdown button) */
+.show {
+    display: block;
+}
