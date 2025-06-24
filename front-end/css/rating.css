@@ -1,9 +1,0 @@
-.rating label {
-    font-size: 2rem;
-    color: #ccc;
-    cursor: pointer;
-}
-
-.rating .checked {
-    color: gold;
-}
