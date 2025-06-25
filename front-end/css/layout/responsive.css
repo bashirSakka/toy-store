@@ -35,10 +35,6 @@
         justify-self: end;
     }
 
-    .pagi {
-        display: none;
-    }
-
     .new-header .round {
         height: 45px;
         width: 45px;
@@ -51,11 +47,36 @@
     }
 }
 
-@media screen and (max-width:1207px) {}
+@media screen and (max-width:1255px) {
+    .o-1 {
+        order: 2;
+    }
+
+    .o-2 {
+        order: 1;
+    }
+
+}
+
+@media screen and (max-width:1400px) {
+    .position-media {
+        position: sticky;
+    }
+}
 
 
 @media (min-width:1244px) {
     .new-header {
         display: none;
+    }
+
+    .sticky-header {
+        top: 0;
+
+        position: sticky;
+        background-color: white;
+        width: 100%;
+        z-index: 90909;
+
     }
 }

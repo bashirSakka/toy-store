@@ -173,3 +173,7 @@
     cursor: pointer;
     transition: 0.2s ease-in;
 }
+
+.side-shopping-card:hover {
+    background-color: rgb(248, 142, 15);
+}

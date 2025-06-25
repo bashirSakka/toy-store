@@ -17,12 +17,23 @@ body {
     grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
 }
 
+.sticky-col {
+    position: sticky;
+    top: 1rem;
+    /* Distance from top of viewport */
+    z-index: 100;
+    background: #fff;
+}
 
 .fixed-header {
-    top: 0;
+    top: 50%;
     left: 0;
     position: fixed;
     background-color: white;
+    width: 100%;
+}
+
+.content-header {
     width: 100%;
 }
 
@@ -274,10 +285,10 @@ h6 {
 .fixed-header {
     top: 0;
     left: 0;
-    position: fixed;
+    position: sticky;
     background-color: white;
     width: 100%;
-
+    z-index: 99999;
 }
 
 

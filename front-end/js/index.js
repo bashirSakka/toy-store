@@ -59,12 +59,10 @@ document.addEventListener("DOMContentLoaded", function () {
     const element = document.getElementById("fixed");
     const scrollPosition = window.scrollY;
 
-    if (scrollPosition >= 200) {
+    if (scrollPosition >= 92) {
       element.classList.add("fixed-header");
-      document.getElementById("main").style.marginTop = "60px";
     } else {
       element.classList.remove("fixed-header");
-      document.getElementById("main").style.marginTop = "0px";
     }
   });
 });
