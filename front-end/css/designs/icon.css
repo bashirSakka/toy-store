@@ -126,3 +126,42 @@
     border: 1px solid var(--shop-border);
     color: var(--shop-color);
 }
+
+.icon-holder {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    background-color: #ffffff;
+}
+
+.icon-holder-1 {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    background-color: var(--hover-color);
+}
+
+
+
+
+
+#ScrollUp {
+
+
+    /* background: fixed; */
+    position: fixed;
+    bottom: 20px;
+    right: 0;
+    margin-right: -100px;
+
+    transition: margin-right .5s;
+    z-index: 1000;
+    /* display: none; */
+
+}

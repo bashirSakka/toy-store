@@ -209,3 +209,32 @@ h6 {
 .side-cards-width {
     width: 100%;
 }
+
+.swiper {
+    width: 100%;
+    height: 100%;
+}
+
+.swiper-slide {
+    text-align: center;
+    font-size: 18px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.swiper-button-next,
+.swiper-button-prev {
+    display: none !important;
+}
+
+
+.swiper-container {
+    width: 100%;
+    height: 600px;
+}
+
+.adjust-img-height {
+    height: 228.81px;
+}

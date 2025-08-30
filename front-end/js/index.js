@@ -1,41 +1,43 @@
-document.addEventListener("DOMContentLoaded", function () {
-  window.addEventListener("scroll", function () {
-    const element = document.getElementById("fixed");
-    const scrollPosition = window.scrollY;
+let toTop = document.getElementById("ScrollUp");
+let filtered_items = document.getElementById("filter-items");
+let lists = document.querySelectorAll("ul li[data-footer='lists']");
 
-    if (scrollPosition > 156) {
-      element.classList.add("fixed-header");
-      document.getElementById("main").style.marginTop = "60px";
+console.log(lists);
+
+if (toTop) {
+  window.onscroll = function () {
+    if (window.scrollY >= 400) {
+      toTop.style.marginRight = "20px";
+      toTop.style.display = "flex";
+      toTop.style.justifyContent = "center";
+      toTop.style.alignItems = "center";
     } else {
-      element.classList.remove("fixed-header");
-      document.getElementById("main").style.marginTop = "0px";
+      toTop.style.marginRight = "-200px";
     }
+  };
+
+  toTop.onclick = function () {
+    window.scrollTo(0, 0);
+  };
+}
+
+if (document.getElementById("main")) {
+  document.addEventListener("DOMContentLoaded", function () {
+    window.addEventListener("scroll", function () {
+      const element = document.getElementById("fixed");
+      const scrollPosition = window.scrollY;
+
+      if (scrollPosition > 156) {
+        element.classList.add("fixed-header");
+        document.getElementById("main").style.marginTop = "60px";
+      } else {
+        element.classList.remove("fixed-header");
+        document.getElementById("main").style.marginTop = "0px";
+      }
+    });
   });
-});
+}
 
-document.getElementById("buy").addEventListener("click", function () {
-  const elem = document.getElementById("add-cart");
-  let pos = 0; // Start position
-  let id = null; // Variable to hold interval ID
-
-  // Clear any existing interval
-  clearInterval(id);
-
-  // Start a new interval for the animation
-  id = setInterval(frame, 5);
-
-  function frame() {
-    if (pos >= 350) {
-      clearInterval(id); // Stop the animation when pos reaches 350
-    } else {
-      pos++; // Increment position
-      elem.style.bottom = pos + "px"; // Move down
-      elem.style.left = pos + "px"; // Move right
-    }
-  }
-});
-
-//when pressed on the menu button , show the options
 function showItems() {
   document.getElementById("myDropdown").classList.toggle("show");
 }
@@ -65,4 +67,30 @@ document.addEventListener("DOMContentLoaded", function () {
       element.classList.remove("fixed-header");
     }
   });
+});
+
+const swiper = new Swiper(".swiper", {
+  // Optional parameters
+
+  loop: false,
+
+  // If we need pagination
+
+  // Navigation arrows
+  navigation: {
+    nextEl: ".lt-arrow",
+    prevEl: ".rt-arrow",
+  },
+  breakpoints: {
+    0: {
+      slidesPerView: 1,
+    },
+    756: {
+      slidesPerView: 4,
+    },
+    1024: {
+      slidesPerView: 5,
+    },
+  },
+  spaceBetween: 10,
 });

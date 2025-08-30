@@ -1,19 +1,963 @@
 <!DOCTYPE html>
+
 <html lang="en">
+
 
 <head>
     <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="iE=edge">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    <link rel="stylesheet" href="../css/global/variables.css">
+    <link rel="stylesheet" href="../css/designs/carousel.css">
+    <link rel="stylesheet" href="../../font_awsome_icons/fontawesome.min.css">
+    <link rel="stylesheet" href="../css/designs/shopping-cart.css">
+    <link rel="stylesheet" href="../css/designs/dropdown.css">
+    <link rel="stylesheet" href="../../font_awsome_icons/all.min.css">
+    <link rel="stylesheet" href="../css/designs/rating.css">
+    <link rel="stylesheet" href="../css/layout/responsive.css">
+    <link rel="stylesheet" href="../css/layout/index.css">
+    <link rel="stylesheet" href="../css/designs/cards.css">
+    <link rel="stylesheet" href="../css/designs/hover.css">
+    <link rel="stylesheet" href="../css/designs/input.css">
+    <link rel="stylesheet" href="../css/designs/icon.css">
+
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
-    <title>Document</title>
+    <title>Toy shop </title>
 </head>
 
 <body>
-    <div class="container-fluid bg-black">
-        Lorem ipsum dolor sit amet consectetur adipisicing elit. Assumenda facilis veniam dolor laborum, repellendus
-        fugit reprehenderit id harum ut quod modi possimus quis, alias consectetur exercitationem iusto impedit dolores
-        commodi.
+
+    <div class="default-header container-fluid " style="background-color: #06a096;">
+
+
+        <div class="row  max  justify-content-center  align-items-center p-1 ">
+            <div class="col-6">
+
+                <div>
+                    <i class='fas fa-truck' style='color:aliceblue;'></i>
+                    <span class="text-light">Get free home delivery (Order
+                        More then $300)
+                    </span>
+
+                    <i class="fa-regular fa-envelope  ms-5 " style="color: #ffffff;"></i>
+                    <span class="footer-content text-light">info@gmail.com</span>
+                </div>
+
+            </div>
+
+            <div class="col-6 justify-content-end">
+                <div class="icons-flex d-flex justify-content-end">
+                    <div>
+                        <i class="fa-solid fa-location-dot" style="color: #ffffff; margin-right:5px;"></i>
+                        <span class="text-light">6391 Elgin St. Celina, Delaware 10299</span>
+                    </div>
+                    <div>
+                        <i class="fa-solid fa-person" style="color: #ffffff;margin-right:5px;"></i>
+                        <span class="footer-content text-light">Login</span>
+                    </div>
+                    <div>
+                        <i class="fa-regular fa-circle-question" style="margin-right:5px;color: #ffffff;"></i>
+                        <span class="footer-content text-light">Help</span>
+                    </div>
+                </div>
+            </div>
+        </div>
     </div>
+    <div class="bg-custom default-header container-fluid custom-w-bg">
+        <div class="d-flex justify-content-start align-items-center max">
+
+            <div class="flex-fill">
+                <div class="d-flex justify-content-start">
+                    <img class="toy-logo " src="../../../../images/toy-removebg-preview.png" alt="">
+
+                </div>
+            </div>
+            <div class="flex-fill">
+                <div class="phone">
+                    <div class="phone-content">
+                        <div><i class="fa-solid fa-phone-volume" style="font-size:24px;color:var(--primary-color);"></i>
+                        </div>
+
+                        <div class="mt-3 ">
+                            <span class="rates ">24/7 support: </span>
+                            <p>+1 202 555 0147</p>
+                        </div>
+
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="flex-fill">
+                <div class="p-2 w-100 custom-color  ">
+
+
+                    <div class="input-field">
+                        <div class="category-field-border">
+                            <div class="category-field-select">Select Category <span><svg
+                                        xmlns="http://www.w3.org/2000/svg " width="25" height="25" viewBox="0 0 30 30"
+                                        class="icons">
+                                        <rect class="bar" y="6" width="30" height="2" rx="3" fill="black" />
+                                        <!-- Top bar -->
+                                        <rect class="bar" y="12" width="22" height="2" rx="3" fill="black" />
+                                        <!-- Middle bar -->
+                                        <rect class="bar" y="18" width="16" height="2" rx="3" fill="black" />
+                                        <!-- Bottom bar -->
+                                    </svg></span></div>
+                        </div>
+                        <input type="text" id="quantity" name="quantity" class="quantity-input"
+                            placeholder="Type Your Products..">
+                        <div class="bg-input-field me-3"> <i class="fa-solid fa-magnifying-glass glass-bg"></i>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+            <div class="flex-fill">
+
+                <div class=" w-100">
+                    <div class="icons-flex d-flex justify-content-end w-100 align-items-center">
+                        <div class="round "><svg xmlns="http://www.w3.org/2000/svg " width="25" height="25"
+                                viewBox="0 0 30 30" class="icons">
+                                <rect class="bar" y="6" width="30" height="2" rx="3" fill="black" />
+                                <!-- Top bar -->
+                                <rect class="bar" y="12" width="22" height="2" rx="3" fill="black" />
+                                <!-- Middle bar -->
+                                <rect class="bar" y="18" width="16" height="2" rx="3" fill="black" />
+                                <!-- Bottom bar -->
+                            </svg></div>
+                        <div class="round"><i class="far fa-heart fa-xl fa-beat"></i></div>
+                        <div class="round"><i class="fas fa-shopping-basket fa-xl fa-bounce"></i></div>
+                        <div class="round"><i class="fas fa-sync-alt fa-xl fa-spin"></i></div>
+
+
+
+
+                    </div>
+
+
+
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <div class="container-fluid bg-white default-header custom-w-bg mb-5" id="fixed">
+        <div class="d-flex  max justify-content-start align-items-center mb-5">
+
+            <div class="flex-fill">
+
+                <div class="drp-menu ">
+
+                    <div class="dropdown-menu-1">
+                        <div class="dropbtn-menu nav-title">Home <span class="arrow down"></span></div>
+                        <div class="dropdown-content-menu custom-drp-w-elements">
+                            <a href="#" class="effect-menu">Home 01</a>
+                            <a href="#" class="effect-menu">Home 02</a>
+                            <a href="#" class="effect-menu">Home 03</a>
+                            <a href="#" class="effect-menu">Home 04</a>
+                            <a href="#" class="effect-menu">Home 05</a>
+
+                        </div>
+                    </div>
+                    <div class="dropdown-menu-1 d-flex">
+                        <div class="dropbtn-menu nav-title">
+                            <a href="Shop.html"> Shop </a><span class="arrow down"></span>
+                        </div>
+                        <div class="dropdown-content-menu d-flex custom-drp-w-shop list-effect">
+                            <div class="row flex-fill">
+                                <div class="col">
+                                    <div class="custom-color  ps-3 pb-4">Column 01</div>
+
+                                    <ul class="list-group list-group-flush custom-list-w ">
+                                        <li class="list-group-item list-no-border effect-menu w-100 custom-color ">
+                                            Section
+                                            Title
+                                        </li>
+                                        <li class="list-group-item list-no-border effect-menu w-100 custom-color ">
+                                            Title
+                                            with Text</li>
+                                        <li class="list-group-item list-no-border effect-menu w-100 custom-color ">
+                                            Hero
+                                            Banner</li>
+                                        <li class="list-group-item list-no-border effect-menu w-100 custom-color ">
+                                            Info
+                                            Box</li>
+                                        <li class="list-group-item list-no-border effect-menu w-100 custom-color ">
+                                            Button
+                                        </li>
+                                        <li class="list-group-item list-no-border effect-menu w-100 custom-color ">
+                                            Video
+                                        </li>
+                                        <li class="list-group-item list-no-border effect-menu w-100 custom-color ">
+                                            RT
+                                            Image</li>
+                                        <li class="list-group-item list-no-border effect-menu w-100 custom-color ">
+                                            Contact
+                                            Info</li>
+                                        <li class="list-group-item list-no-border effect-menu w-100 custom-color ">
+                                            Countdown</li>
+
+                                    </ul>
+                                </div>
+                                <div class="col  ">
+                                    <div class="custom-color  ps-3 pb-4">Column 02</div>
+                                    <ul class="list-group list-group-flush custom-list-w">
+                                        <li class="list-group-item list-no-border effect-menu w-100 custom-color ">
+                                            Banner
+                                            Slider</li>
+                                        <li class="list-group-item list-no-border effect-menu w-100 custom-color ">
+                                            Logo
+                                            Slider</li>
+                                        <li class="list-group-item list-no-border effect-menu w-100 custom-color ">
+                                            Testimonials</li>
+                                        <li class="list-group-item list-no-border effect-menu w-100 custom-color ">
+                                            Post
+                                            Grid</li>
+                                        <li class="list-group-item list-no-border effect-menu w-100 custom-color ">
+                                            Post
+                                            Slider</li>
+                                        <li class="list-group-item list-no-border effect-menu w-100 custom-color ">
+                                            Team
+                                            Grid</li>
+                                        <li class="list-group-item list-no-border effect-menu w-100 custom-color ">
+                                            Team
+                                            Slider</li>
+                                        <li class="list-group-item list-no-border effect-menu w-100 custom-color ">
+                                            Marquee Slider</li>
+                                        <li class="list-group-item list-no-border effect-menu w-100 custom-color ">
+                                            Opening
+                                            Hours</li>
+
+                                    </ul>
+                                </div>
+                                <div class="col  ">
+                                    <div class="custom-color  ps-3 pb-4">Column 03</div>
+                                    <ul class="list-group list-group-flush custom-list-w">
+                                        <li class="list-group-item list-no-border effect-menu w-100 custom-color ">
+                                            Banner
+                                            Slider</li>
+                                        <li class="list-group-item list-no-border effect-menu w-100 custom-color ">
+                                            Logo
+                                            Slider</li>
+                                        <li class="list-group-item list-no-border effect-menu w-100 custom-color ">
+                                            Testimonials</li>
+                                        <li class="list-group-item list-no-border effect-menu w-100 custom-color ">
+                                            Post
+                                            Grid</li>
+                                        <li class="list-group-item list-no-border effect-menu w-100 custom-color ">
+                                            Post
+                                            Slider</li>
+                                        <li class="list-group-item list-no-border effect-menu w-100 custom-color ">
+                                            Team
+                                            Grid</li>
+                                        <li class="list-group-item list-no-border effect-menu w-100 custom-color ">
+                                            Team
+                                            Slider</li>
+                                        <li class="list-group-item list-no-border effect-menu w-100 custom-color ">
+                                            Marquee Slider</li>
+                                        <li class="list-group-item list-no-border effect-menu w-100 custom-color ">
+                                            Opening
+                                            Hours</li>
+
+                                    </ul>
+                                </div>
+
+                                <div class="col ">
+                                    <div class="custom-color  ps-3 pb-4">Column 04</div>
+                                    <ul class="list-group list-group-flush custom-list-w">
+                                        <li class="list-group-item list-no-border effect-menu w-100 custom-color ">
+                                            Banner
+                                            Slider</li>
+                                        <li class="list-group-item list-no-border effect-menu w-100 custom-color ">
+                                            Logo
+                                            Slider</li>
+                                        <li class="list-group-item list-no-border effect-menu w-100 custom-color ">
+                                            Testimonials</li>
+                                        <li class="list-group-item list-no-border effect-menu w-100 custom-color ">
+                                            Post
+                                            Grid</li>
+                                        <li class="list-group-item list-no-border effect-menu w-100 custom-color ">
+                                            Post
+                                            Slider</li>
+                                        <li class="list-group-item list-no-border effect-menu w-100 custom-color ">
+                                            Team
+                                            Grid</li>
+                                        <li class="list-group-item list-no-border effect-menu w-100 custom-color ">
+                                            Team
+                                            Slider</li>
+                                        <li class="list-group-item list-no-border effect-menu w-100 custom-color ">
+                                            Marquee Slider</li>
+                                        <li class="list-group-item list-no-border effect-menu w-100 custom-color ">
+                                            Opening
+                                            Hours</li>
+
+                                    </ul>
+                                </div>
+
+                                <div class="col ">
+                                    <div class="custom-color  ps-3 pb-4">Column 02</div>
+                                    <ul class="list-group list-group-flush custom-list-w">
+                                        <li class="list-group-item list-no-border effect-menu w-100 custom-color ">
+                                            Banner
+                                            Slider</li>
+                                        <li class="list-group-item list-no-border effect-menu w-100 custom-color ">
+                                            Logo
+                                            Slider</li>
+                                        <li class="list-group-item list-no-border effect-menu w-100 custom-color ">
+                                            Testimonials</li>
+                                        <li class="list-group-item list-no-border effect-menu w-100 custom-color ">
+                                            Post
+                                            Grid</li>
+                                        <li class="list-group-item list-no-border effect-menu w-100 custom-color ">
+                                            Post
+                                            Slider</li>
+                                        <li class="list-group-item list-no-border effect-menu w-100 custom-color ">
+                                            Team
+                                            Grid</li>
+                                        <li class="list-group-item list-no-border effect-menu w-100 custom-color ">
+                                            Team
+                                            Slider</li>
+                                        <li class="list-group-item list-no-border effect-menu w-100 custom-color ">
+                                            Marquee Slider</li>
+                                        <li class="list-group-item list-no-border effect-menu w-100 custom-color ">
+                                            Opening
+                                            Hours</li>
+
+                                    </ul>
+
+                                </div>
+                                <div class="col ">
+                                    <div class="custom-color  ps-3 pb-4">Column 02</div>
+                                    <ul class="list-group list-group-flush custom-list-w">
+                                        <li class="list-group-item list-no-border effect-menu w-100 custom-color ">
+                                            Banner
+                                            Slider</li>
+                                        <li class="list-group-item list-no-border effect-menu w-100 custom-color ">
+                                            Logo
+                                            Slider</li>
+                                        <li class="list-group-item list-no-border effect-menu w-100 custom-color ">
+                                            Testimonials</li>
+                                        <li class="list-group-item list-no-border effect-menu w-100 custom-color ">
+                                            Post
+                                            Grid</li>
+                                        <li class="list-group-item list-no-border effect-menu w-100 custom-color ">
+                                            Post
+                                            Slider</li>
+                                        <li class="list-group-item list-no-border effect-menu w-100 custom-color ">
+                                            Team
+                                            Grid</li>
+                                        <li class="list-group-item list-no-border effect-menu w-100 custom-color ">
+                                            Team
+                                            Slider</li>
+                                        <li class="list-group-item list-no-border effect-menu w-100 custom-color ">
+                                            Marquee Slider</li>
+                                        <li class="list-group-item list-no-border effect-menu w-100 custom-color ">
+                                            Opening
+                                            Hours</li>
+
+                                    </ul>
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+                    <div class="dropdown-menu-1">
+                        <div class="dropbtn-menu nav-title">Vendor <span class="arrow down"></span></div>
+                        <div class="dropdown-content-menu custom-drp-w-elements">
+                            <a href="#" class="effect-menu">Store list</a>
+                            <a href="#" class="effect-menu">Store details</a>
+                            <a href="#" class="effect-menu">Dashboard</a>
+                        </div>
+                    </div>
+                    <div class="dropdown-menu-1">
+                        <div class="dropbtn-menu nav-title">Pages <span class="arrow down"></span></div>
+                        <div class="dropdown-content-menu custom-drp-w-elements">
+
+                            <a href="#" class="effect-menu">About us</a>
+                            <a href="#" class="effect-menu">Team Archive</a>
+                            <a href="#" class="effect-menu">Team Single</a>
+                            <a href="#" class="effect-menu">Pricing Table</a>
+                            <a href="#" class="effect-menu">Faq Page</a>
+                            <a href="#" class="effect-menu">Error Page</a>
+                        </div>
+                    </div>
+                    <div class="dropdown-menu-1">
+                        <div class="dropbtn-menu nav-title">
+                            Elements <span class="arrow down"></span>
+                        </div>
+                        <div class="dropdown-content-menu  list-effect custom-drp-w-element">
+                            <div class="row  ">
+                                <div class="col ">
+                                    <div class="custom-color  ps-3 pb-4">Column 02</div>
+                                    <ul class="list-group list-group-flush custom-list-w">
+                                        <li class="list-group-item list-no-border effect-menu w-100 custom-color ">
+                                            Banner
+                                            Slider</li>
+                                        <li class="list-group-item list-no-border effect-menu w-100 custom-color ">
+                                            Logo
+                                            Slider</li>
+                                        <li class="list-group-item list-no-border effect-menu w-100 custom-color ">
+                                            Testimonials</li>
+                                        <li class="list-group-item list-no-border effect-menu w-100 custom-color ">
+                                            Post
+                                            Grid</li>
+                                        <li class="list-group-item list-no-border effect-menu w-100 custom-color ">
+                                            Post
+                                            Slider</li>
+                                        <li class="list-group-item list-no-border effect-menu w-100 custom-color ">
+                                            Team
+                                            Grid</li>
+                                        <li class="list-group-item list-no-border effect-menu w-100 custom-color ">
+                                            Team
+                                            Slider</li>
+                                        <li class="list-group-item list-no-border effect-menu w-100 custom-color ">
+                                            Marquee Slider</li>
+                                        <li class="list-group-item list-no-border effect-menu w-100 custom-color ">
+                                            Opening
+                                            Hours</li>
+
+                                    </ul>
+
+                                </div>
+                                <div class="col ">
+                                    <div class="custom-color  ps-3 pb-4">Column 02</div>
+                                    <ul class="list-group list-group-flush custom-list-w">
+                                        <li class="list-group-item list-no-border effect-menu w-100 custom-color ">
+                                            Banner
+                                            Slider</li>
+                                        <li class="list-group-item list-no-border effect-menu w-100 custom-color ">
+                                            Logo
+                                            Slider</li>
+                                        <li class="list-group-item list-no-border effect-menu w-100 custom-color ">
+                                            Testimonials</li>
+                                        <li class="list-group-item list-no-border effect-menu w-100 custom-color ">
+                                            Post
+                                            Grid</li>
+                                        <li class="list-group-item list-no-border effect-menu w-100 custom-color ">
+                                            Post
+                                            Slider</li>
+                                        <li class="list-group-item list-no-border effect-menu w-100 custom-color ">
+                                            Team
+                                            Grid</li>
+                                        <li class="list-group-item list-no-border effect-menu w-100 custom-color ">
+                                            Team
+                                            Slider</li>
+                                        <li class="list-group-item list-no-border effect-menu w-100 custom-color ">
+                                            Marquee Slider</li>
+                                        <li class="list-group-item list-no-border effect-menu w-100 custom-color ">
+                                            Opening
+                                            Hours</li>
+
+                                    </ul>
+                                </div>
+
+                            </div>
+
+                        </div>
+                    </div>
+                    <div class="dropdown-menu-1">
+                        <div class="dropbtn-menu nav-title">Blog <span class="arrow down"></span></div>
+                        <div class="dropdown-content-menu custom-drp-w-elements">
+                            <a href="#" class="effect-menu">Blog Grid</a>
+                            <a href="#" class="effect-menu">Blog List</a>
+                            <a href="#" class="effect-menu">Blog Standard</a>
+                            <a href="#" class="effect-menu">Post Author</a>
+                            <a href="#" class="effect-menu">Single Standard</a>
+                            <a href="#" class="effect-menu">Single Gallery</a>
+                            <a href="#" class="effect-menu">Single Video</a>
+                        </div>
+                    </div>
+                    <div class="dropdown-menu-1">
+                        <div class="dropbtn-menu nav-title">Contact <span class="arrow down"></span></div>
+                        <div class="dropdown-content-menu custom-drp-w-elements">
+                            <a href="#" class="effect-menu">Contact 01</a>
+                            <a href="#" class="effect-menu">Contact 02</a>
+
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+
+            <div class="flex-fill  d-flex justify-content-end ">
+                <div class="p2 pt-2">
+                    <div class="container flames-bg  pill-round d-flex justify-content-end">
+                        <div class="content-deal">
+                            <span>
+                                <img src="../../images/flames-removebg-preview.png" class="flames_img" alt="">
+                            </span>
+                            <span class="hover text-danger">Super Deals Product</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+
+
+        </div>
+
+    </div>
+    <div class="sticky-top bg-body">
+        <div class="container-fluid p-2 new-header mb-5">
+
+            <img class="toy-logo" src="../../images/toy-removebg-preview.png" alt="">
+
+            <div class="navigation-buttons">
+                <div class="icons-flex">
+                    <div class="round "><svg xmlns="http://www.w3.org/2000/svg " width="25" height="25"
+                            viewBox="0 0 30 30" class="icons">
+                            <rect class="bar" y="6" width="30" height="2" rx="3" fill="black" />
+                            <!-- Top bar -->
+                            <rect class="bar" y="12" width="22" height="2" rx="3" fill="black" />
+                            <!-- Middle bar -->
+                            <rect class="bar" y="18" width="16" height="2" rx="3" fill="black" />
+                            <!-- Bottom bar -->
+                        </svg></div>
+                    <div class="round"><i class="far fa-heart fa-xl fa-beat"></i></div>
+                    <div class="round"><i class="fas fa-shopping-basket fa-xl fa-bounce"></i></div>
+                    <div class="round"><i class="fas fa-sync-alt fa-xl fa-spin"></i></div>
+
+                </div>
+            </div>
+
+        </div>
+    </div>
+    <div class="max">
+
+        <div class="container-fluid">
+            <div id="carouselExampleControls" class="carousel slide mb-5" data-bs-ride="false">
+                <div class="carousel-inner ">
+                    <div class="carousel-item  active carousel-bg">
+                        <div class="row h-100 row-cols-1 row-cols-xl-2  justify-content-center  align-items-center">
+                            <div class="col h-50 d-flex justify-content-start align-items-center">
+                                <div class="slider-content container-fluid">
+                                    <div class="container-fluid">
+                                        <div class="free-subtitle">
+                                            Free Delivery on Orders Over 20$
+                                        </div>
+                                    </div>
+                                    <div class="container-fluid">
+                                        <div class=" slider-title">
+                                            Find The Best Toys For Your Kids
+                                        </div>
+                                    </div>
+                                    <div class="container-fluid">
+                                        <div class=" about-slider">Business hen an unknown printer took a galley of type
+                                            and
+                                            scrambled make
+                                            wype specimenIt has survived not only.</div>
+                                    </div>
+                                    <div class="container-fluid">
+                                        <div class="slider-button d-flex  align-items-center">
+                                            <span class="move-left"> Shop Now</span> <i
+                                                class="fa-solid ms-2 move-right fa-arrow-right"></i>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col h-50 d-flex justify-content-center">
+                                <img src="../../images/s-removebg-preview.png" alt="">
+                            </div>
+                        </div>
+                    </div>
+                    <div class="carousel-item carousel-bg">
+                        <div class="row row-cols-1 row-cols-xl-2 justify-content-center align-items-center">
+                            <div class="col d-flex justify-content-start align-items-center">
+                                <div class="slider-content container">
+                                    <div class="container">
+                                        <div class="free-subtitle">
+                                            Free Delivery on Orders Over 20$
+                                        </div>
+                                    </div>
+                                    <div class="container">
+                                        <div class=" slider-title">
+                                            Find The Best Toys For Your Kids
+                                        </div>
+                                    </div>
+                                    <div class="container">
+                                        <div class=" about-slider">Business hen an unknown printer took a galley of type
+                                            and
+                                            scrambled make
+                                            wype specimenIt has survived not only.</div>
+                                    </div>
+                                    <div class="container ">
+                                        <div class="slider-button d-flex  align-items-center">
+                                            <span class="move-left"> Shop Now</span> <i
+                                                class="fa-solid ms-2 move-right fa-arrow-right"></i>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col d-flex justify-content-center">
+                                <img src="../../images/venom-removebg-preview.png" alt="">
+                            </div>
+                        </div>
+                    </div>
+                    <div class="carousel-item carousel-bg">
+                        <div class="row row-cols-1 row-cols-xl-2  justify-content-center  align-items-center">
+                            <div class="col d-flex justify-content-start align-items-center">
+                                <div class="slider-content container">
+                                    <div class="container">
+                                        <div class="free-subtitle">
+                                            Free Delivery on Orders Over 20$
+                                        </div>
+                                    </div>
+                                    <div class="container">
+                                        <div class=" slider-title">
+                                            Find The Best Toys For Your Kids
+                                        </div>
+                                    </div>
+                                    <div class="container">
+                                        <div class=" about-slider">Business hen an unknown printer took a galley of type
+                                            and
+                                            scrambled make
+                                            wype specimenIt has survived not only.</div>
+                                    </div>
+                                    <div class="container ">
+                                        <div class="slider-button d-flex  align-items-center">
+                                            <span class="move-left"> Shop Now</span> <i
+                                                class="fa-solid ms-2 move-right fa-arrow-right"></i>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col d-flex justify-content-center">
+                                <img src="../../images/sailor-removebg-preview.png" alt="">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <button class="round-carousel prev-carousel btn-shadow" type="button"
+                    data-bs-target="#carouselExampleControls" data-bs-slide="prev">
+                    <i class="fa-solid fa-arrow-left-long right-arrow-slide"></i>
+                    <span class="visually-hidden">Previous</span>
+                </button>
+                <button class=" round-carousel next-carousel btn-shadow" type="button"
+                    data-bs-target="#carouselExampleControls" data-bs-slide="next">
+                    <i class="fa-solid fa-arrow-right-long left-arrow-slide" aria-hidden="true"></i>
+                    <span class="visually-hidden">Next</span>
+                </button>
+            </div>
+        </div>
+        <div class="container-fluid w-100 mb-3">
+            <div class="row row-cols-xl-4  row-cols-md-2 row-cols-1">
+
+                <div class="col p-3">
+                    <div class="item-info d-flex justify-content-start rt-info">
+                        <div class="icon-holder me-3"><svg xmlns="http://www.w3.org/2000/svg" width="36" height="36"
+                                fill="none">
+                                <path fill-rule="evenodd" clip-rule="evenodd"
+                                    d="M18 35.297a16.683 16.683 0 01-10.396-3.654 16.653 16.653 0 01-5.737-8.974H.424a.422.422 0 01-.311-.706l3.034-3.325a.422.422 0 01.623 0l3.035 3.325a.423.423 0 01-.312.706H5.278c1.725 5.526 6.88 9.34 12.722 9.34 6.029 0 11.323-4.06 12.876-9.87a.421.421 0 01.407-.313H33.8a.422.422 0 01.412.514 16.642 16.642 0 01-5.815 9.302A16.68 16.68 0 0118 35.297zm14.541-17.798a.424.424 0 01-.311-.137l-3.034-3.325a.42.42 0 01.08-.638.422.422 0 01.231-.068h1.215C28.998 7.804 23.843 3.99 18 3.99c-6.029 0-11.323 4.06-12.876 9.87a.423.423 0 01-.407.313H2.2a.424.424 0 01-.412-.514 16.644 16.644 0 015.815-9.303A16.683 16.683 0 0118 .703c3.764 0 7.456 1.298 10.396 3.654a16.65 16.65 0 015.737 8.974h1.443a.421.421 0 01.312.706l-3.035 3.325a.42.42 0 01-.312.137z"
+                                    fill="#FFD8AA"></path>
+                                <path fill-rule="evenodd" clip-rule="evenodd"
+                                    d="M18 27.738h-.009c-1.721-.012-3.393-.04-3.864-.048-2.288-.04-3.174-1.211-3.515-2.187-.484-1.387-.223-3.348.737-5.519.87-1.971 2.197-3.814 3.55-4.929a.372.372 0 01.523.05c.103.127 3.686.22 5.081.319a.37.37 0 01.327-.451c.098-.01.196.02.272.082 1.352 1.116 2.68 2.958 3.55 4.93.959 2.171 1.22 4.13.736 5.518-.341.976-1.227 2.147-3.514 2.187-.973.017-2.5.038-3.871.048H18zm-2.626-14.474a.37.37 0 01-.358-.275l-1.142-4.26a.37.37 0 01.359-.468c.443 0 .813.293 1.172.574.247.195.527.415.711.415.186 0 .466-.22.713-.415.358-.281.729-.573 1.171-.573.443 0 .814.292 1.172.573.246.195.526.415.712.415.185 0 .465-.22.712-.415.359-.281.729-.573 1.171-.573a.37.37 0 01.36.467l-1.142 4.26a.371.371 0 01-.455.262c-.198-.053-.316.414-.262.216l.073-.276H15.66l.074.276c.053.198-.064-.269-.263-.216a.35.35 0 01-.096.013z"
+                                    fill="#F88E0F"></path>
+                                <path fill-rule="evenodd" clip-rule="evenodd"
+                                    d="M20.94 15.713h-5.88c-.88 0-1.596-.716-1.596-1.596 0-.88.716-1.596 1.596-1.596h5.88c.88 0 1.596.716 1.596 1.596 0 .88-.717 1.596-1.596 1.596z"
+                                    fill="#001430"></path>
+                                <path fill-rule="evenodd" clip-rule="evenodd"
+                                    d="M18 24.524c-1.208 0-2.19-.794-2.19-1.77a.372.372 0 01.742 0c0 .557.663 1.028 1.448 1.028.785 0 1.448-.47 1.448-1.028s-.663-1.028-1.448-1.028c-1.208 0-2.19-.795-2.19-1.771 0-.976.982-1.77 2.19-1.77s2.191.794 2.191 1.77a.371.371 0 01-.742 0c0-.557-.664-1.028-1.449-1.028s-1.448.47-1.448 1.028c0 .557.663 1.028 1.448 1.028 1.208 0 2.191.794 2.191 1.77 0 .977-.983 1.771-2.191 1.771z"
+                                    fill="#fff"></path>
+                                <path fill-rule="evenodd" clip-rule="evenodd"
+                                    d="M18 25.365a.371.371 0 01-.371-.372v-7.278a.37.37 0 11.742 0v7.278a.372.372 0 01-.371.372z"
+                                    fill="#fff"></path>
+                            </svg></div>
+                        <div class="rt-container  ">
+                            <h2 class="rt-title">Money Return</h2>
+                            <div class="rt-text">Back guarantee under 7 days</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col p-3">
+                    <div class="item-info d-flex justify-content-start rt-delivery">
+                        <div class="icon-holder me-3"><svg xmlns="http://www.w3.org/2000/svg" width="36" height="36"
+                                fill="none">
+                                <path fill-rule="evenodd" clip-rule="evenodd"
+                                    d="M18 35.297a16.683 16.683 0 01-10.396-3.654 16.653 16.653 0 01-5.737-8.974H.424a.422.422 0 01-.311-.706l3.034-3.325a.422.422 0 01.623 0l3.035 3.325a.423.423 0 01-.312.706H5.278c1.725 5.526 6.88 9.34 12.722 9.34 6.029 0 11.323-4.06 12.876-9.87a.421.421 0 01.407-.313H33.8a.422.422 0 01.412.514 16.642 16.642 0 01-5.815 9.302A16.68 16.68 0 0118 35.297zm14.541-17.798a.424.424 0 01-.311-.137l-3.034-3.325a.42.42 0 01.08-.638.422.422 0 01.231-.068h1.215C28.998 7.804 23.843 3.99 18 3.99c-6.029 0-11.323 4.06-12.876 9.87a.423.423 0 01-.407.313H2.2a.424.424 0 01-.412-.514 16.644 16.644 0 015.815-9.303A16.683 16.683 0 0118 .703c3.764 0 7.456 1.298 10.396 3.654a16.65 16.65 0 015.737 8.974h1.443a.421.421 0 01.312.706l-3.035 3.325a.42.42 0 01-.312.137z"
+                                    fill="#FFD8AA"></path>
+                                <path fill-rule="evenodd" clip-rule="evenodd"
+                                    d="M18 27.738h-.009c-1.721-.012-3.393-.04-3.864-.048-2.288-.04-3.174-1.211-3.515-2.187-.484-1.387-.223-3.348.737-5.519.87-1.971 2.197-3.814 3.55-4.929a.372.372 0 01.523.05c.103.127 3.686.22 5.081.319a.37.37 0 01.327-.451c.098-.01.196.02.272.082 1.352 1.116 2.68 2.958 3.55 4.93.959 2.171 1.22 4.13.736 5.518-.341.976-1.227 2.147-3.514 2.187-.973.017-2.5.038-3.871.048H18zm-2.626-14.474a.37.37 0 01-.358-.275l-1.142-4.26a.37.37 0 01.359-.468c.443 0 .813.293 1.172.574.247.195.527.415.711.415.186 0 .466-.22.713-.415.358-.281.729-.573 1.171-.573.443 0 .814.292 1.172.573.246.195.526.415.712.415.185 0 .465-.22.712-.415.359-.281.729-.573 1.171-.573a.37.37 0 01.36.467l-1.142 4.26a.371.371 0 01-.455.262c-.198-.053-.316.414-.262.216l.073-.276H15.66l.074.276c.053.198-.064-.269-.263-.216a.35.35 0 01-.096.013z"
+                                    fill="#F88E0F"></path>
+                                <path fill-rule="evenodd" clip-rule="evenodd"
+                                    d="M20.94 15.713h-5.88c-.88 0-1.596-.716-1.596-1.596 0-.88.716-1.596 1.596-1.596h5.88c.88 0 1.596.716 1.596 1.596 0 .88-.717 1.596-1.596 1.596z"
+                                    fill="#001430"></path>
+                                <path fill-rule="evenodd" clip-rule="evenodd"
+                                    d="M18 24.524c-1.208 0-2.19-.794-2.19-1.77a.372.372 0 01.742 0c0 .557.663 1.028 1.448 1.028.785 0 1.448-.47 1.448-1.028s-.663-1.028-1.448-1.028c-1.208 0-2.19-.795-2.19-1.771 0-.976.982-1.77 2.19-1.77s2.191.794 2.191 1.77a.371.371 0 01-.742 0c0-.557-.664-1.028-1.449-1.028s-1.448.47-1.448 1.028c0 .557.663 1.028 1.448 1.028 1.208 0 2.191.794 2.191 1.77 0 .977-.983 1.771-2.191 1.771z"
+                                    fill="#fff"></path>
+                                <path fill-rule="evenodd" clip-rule="evenodd"
+                                    d="M18 25.365a.371.371 0 01-.371-.372v-7.278a.37.37 0 11.742 0v7.278a.372.372 0 01-.371.372z"
+                                    fill="#fff"></path>
+                            </svg></div>
+                        <div class="rt-container  ">
+                            <h2 class="rt-title">Money Return</h2>
+                            <div class="rt-text">Back guarantee under 7 days</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col p-3">
+                    <div class="item-info d-flex justify-content-start rt-discount">
+                        <div class="icon-holder me-3"><svg xmlns="http://www.w3.org/2000/svg" width="40" height="24"
+                                fill="none">
+                                <path
+                                    d="M10.5 4.625c0-.678-.55-1.23-1.23-1.23H1.897a1.23 1.23 0 000 2.46H9.27a1.23 1.23 0 001.229-1.23zM9.27 8.313H4.355a1.23 1.23 0 000 2.458h4.917a1.23 1.23 0 000-2.458zm0 4.916H6.813a1.23 1.23 0 000 2.459h2.459a1.23 1.23 0 000-2.459z"
+                                    fill="#F88E0F"></path>
+                                <path
+                                    d="M39.825 12.597l-3.687-6.145a1.226 1.226 0 00-1.055-.598H26.48a1.23 1.23 0 00-1.229 1.23v12.291c0 .678.55 1.23 1.23 1.23h12.29c.68 0 1.23-.552 1.23-1.23v-6.146c0-.223-.06-.442-.175-.632z"
+                                    fill="#00BBAE"></path>
+                                <path d="M30.166 8.313h4.221l2.95 4.916h-7.17V8.313z" fill="#FAFAFA"></path>
+                                <path
+                                    d="M26.479.938H9.27c-.679 0-1.23.55-1.23 1.229v17.208c0 .678.551 1.23 1.23 1.23h18.437V2.166c0-.679-.55-1.23-1.23-1.23z"
+                                    fill="#F88E0F"></path>
+                                <path d="M33.854 21.833a2.458 2.458 0 100-4.916 2.458 2.458 0 000 4.916z"
+                                    fill="#FAFAFA">
+                                </path>
+                                <path
+                                    d="M33.854 23.062a3.692 3.692 0 01-3.688-3.687 3.692 3.692 0 013.688-3.688 3.692 3.692 0 013.687 3.688 3.692 3.692 0 01-3.687 3.687zm0-4.916c-.676 0-1.23.553-1.23 1.229s.554 1.23 1.23 1.23c.676 0 1.229-.554 1.229-1.23 0-.676-.553-1.23-1.23-1.23z"
+                                    fill="#001430"></path>
+                                <path d="M27.708 20.604H9.271a1.23 1.23 0 01-1.23-1.23v-3.687h19.667v4.917z"
+                                    fill="#00BBAE">
+                                </path>
+                                <path d="M16.646 21.833a2.458 2.458 0 100-4.916 2.458 2.458 0 000 4.916z"
+                                    fill="#FAFAFA">
+                                </path>
+                                <path
+                                    d="M16.646 23.062a3.692 3.692 0 01-3.688-3.687 3.692 3.692 0 013.688-3.688 3.692 3.692 0 013.687 3.688 3.692 3.692 0 01-3.687 3.687zm0-4.916c-.679 0-1.23.553-1.23 1.229s.551 1.23 1.23 1.23c.678 0 1.229-.554 1.229-1.23 0-.676-.55-1.23-1.23-1.23z"
+                                    fill="#001430"></path>
+                            </svg>
+                        </div>
+                        <div class="rt-container  ">
+                            <h2 class="rt-title">Money Return</h2>
+                            <div class="rt-text">Back guarantee under 7 days</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col p-3">
+                    <div class="item-info d-flex justify-content-start rt-support">
+                        <div class="icon-holder me-3">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="31" height="30" fill="none">
+                                <path
+                                    d="M21.667 3.894c-.012.016-.544.93-.544.93a.565.565 0 10.978.564s.525-.916.533-.934a10.114 10.114 0 00-.967-.56zm3.523 13.028a.566.566 0 00-.841.415.566.566 0 00.277.563s.918.523.937.531c.204-.31.39-.633.558-.965-.016-.013-.93-.544-.93-.544zm2.006-4.573a135.74 135.74 0 00-1.08-.007.565.565 0 000 1.129s1.059-.004 1.08-.007a9.96 9.96 0 000-1.115zM24.91 8.968a.563.563 0 00.282-.076s.913-.532.93-.544a10.094 10.094 0 00-.56-.967c-.018.008-.935.533-.935.533a.565.565 0 00.282 1.054zm-7.803-6.166a9.45 9.45 0 00-.558.017c-.002.021-.006 1.08-.006 1.08a.564.564 0 101.129 0s-.004-1.06-.007-1.08a10.332 10.332 0 00-.558-.017zm-4.56 1.091c-.332.169-.654.356-.966.56.008.018.533.935.533.935a.564.564 0 10.978-.564s-.532-.914-.545-.93z"
+                                    fill="#F88E0F"></path>
+                                <path
+                                    d="M18.934 30a5.077 5.077 0 01-2.45-.647 41.682 41.682 0 01-9.115-7.011A39.046 39.046 0 01.622 13.53c-1.036-1.905-.759-4.158.69-5.608L3.14 6.095a1.82 1.82 0 012.64.184l3.722 4.392a1.772 1.772 0 01-.041 2.414l-1.953 1.953a.461.461 0 00-.038.586c2.17 3.198 5.083 5.438 7.144 6.754a.46.46 0 00.568-.045l1.764-1.764a1.794 1.794 0 012.414-.04l4.392 3.721a1.82 1.82 0 01.185 2.64C22.48 28.346 21.174 30 18.934 30z"
+                                    fill="#00BBAE"></path>
+                                <path
+                                    d="M21.996 14.503a.528.528 0 01-.323-.198.608.608 0 01-.029-.473l.258-1.216h-1.264l-.305 1.456c-.065.31-.247.401-.558.406a1.18 1.18 0 01-.339-.028c-.282-.079-.316-.317-.263-.57l.734-3.5a.596.596 0 01.1-.262c.192-.234.868-.223 1.033.043.062.14.07.3.02.445l-.206.976h1.263l.243-1.165a.469.469 0 01.508-.441c.197-.036.4.003.57.108a.54.54 0 01.082.528l-.713 3.412a.637.637 0 01-.138.33.762.762 0 01-.673.149zm-8.375-1.574c.256-.238.444-.426.56-.56.288-.305.457-.704.477-1.123a1.222 1.222 0 00-.383-.922 1.44 1.44 0 00-1.029-.361 1.516 1.516 0 00-.896.272 1.557 1.557 0 00-.485.764.395.395 0 00.31.536c.126.027.253.044.381.053a.395.395 0 00.377-.276c.057-.17.118-.374.333-.374a.246.246 0 01.19.078.408.408 0 01.02.446 3.19 3.19 0 01-.767.854c-.374.356-.636.618-.778.78a2.57 2.57 0 00-.416.635.565.565 0 00-.01.586.398.398 0 00.317.155h2.043a.401.401 0 00.39-.318l.059-.282a.399.399 0 00-.391-.48h-.787c.085-.088.248-.243.485-.463zm4.367-2.802a.397.397 0 01.081.334l-.447 2.135h.014a.403.403 0 01.39.48l-.048.23a.4.4 0 01-.39.318h-.18l-.113.53a.402.402 0 01-.391.317h-.294a.404.404 0 01-.39-.48l.077-.366h-1.14a.399.399 0 01-.39-.485c.012-.188.069-.37.166-.532l2.129-2.488a.4.4 0 01.303-.14h.314a.398.398 0 01.31.147zm-1.233 1.678l-.734.867h.554l.18-.867z"
+                                    fill="#001430"></path>
+                                <path
+                                    d="M25.696 22.436a.283.283 0 01-.2-.08l-1.681-1.682a.287.287 0 01.009-.408A9.961 9.961 0 0016.88 2.943a9.963 9.963 0 00-7.132 3.249.285.285 0 01-.408.01L7.658 4.517a.282.282 0 01-.007-.391 12.904 12.904 0 1118.237 18.237.282.282 0 01-.192.072z"
+                                    fill="#F88E0F"></path>
+                            </svg>
+                        </div>
+                        <div class="rt-container  ">
+                            <h2 class="rt-title">Money Return</h2>
+                            <div class="rt-text">Back guarantee under 7 days</div>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+        </div>
+
+        <div class="container-fluid">
+            <div class="row">
+                <div class="col p-3">
+
+                    <h2>Trending Toy</h2>
+
+                </div>
+                <div class="col d-flex align-items-center justify-content-end" id="colItems">
+                    <ul id="filter-items">
+                        <li data-filter="centering" data-pType="allItems">All Items</li>
+                        <li data-filter="centering" data-pType="inToys">Indoor Toys</li>
+                        <li data-filter="centering" data-pType="eduToys">Educational Toys</li>
+                        <li data-filter="centering" data-pType="dolls">Dolls</li>
+                        <li>
+                            <div class="round d-flex align-content-center rt-arrow">
+                                <i class="fa-solid fa-arrow-left-long"></i>
+                                <span class="visually-hidden">Previous</span>
+                            </div>
+                        </li>
+                        <li>
+                            <div class="round d-flex align-content-center lt-arrow">
+                                <i class="fa-solid fa-arrow-right-long " aria-hidden="true"></i>
+                                <span class="visually-hidden">Next</span>
+                            </div>
+                        </li>
+                    </ul>
+
+
+                </div>
+
+            </div>
+            <div class="container-fluid swiper-container">
+                <div class="swiper mySwiper">
+                    <div class="swiper-wrapper">
+                        <div class="swiper-slide inToys" data-filter="products">
+                            <div class="card " style="width: 18rem;">
+                                <img src="/images/s-removebg-preview.png" class="card-img-top" alt="...">
+                                <div class="card-body">
+                                    <h5 class="card-title">Card title</h5>
+                                    <p class="card-text">Some quick example text to build on the card title and make up
+                                        the bulk of the card's content.</p>
+                                    <a href="#" class="btn btn-primary">Go somewhere</a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="swiper-slide inToys" data-filter="products">
+                            <div class="card " style="width: 18rem;">
+                                <img src="/images/sailor-removebg-preview.png " class="card-img-top" alt="...">
+                                <div class="card-body">
+                                    <h5 class="card-title">Card title</h5>
+                                    <p class="card-text">Some quick example text to build on the card title and make up
+                                        the bulk of the card's content.</p>
+                                    <a href="#" class="btn btn-primary">Go somewhere</a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="swiper-slide inToys" data-filter="products">
+                            <div class="card " style="width: 18rem;">
+                                <img src="/images/trampoline-removebg-preview.png" class="card-img-top" alt="...">
+                                <div class="card-body">
+                                    <h5 class="card-title">Card title</h5>
+                                    <p class="card-text">Some quick example text to build on the card title and make up
+                                        the bulk of the card's content.</p>
+                                    <a href="#" class="btn btn-primary">Go somewhere</a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="swiper-slide inToys" data-filter="products">
+                            <div class="card " style="width: 18rem;">
+                                <img src="/images/trampoline-removebg-preview.png " class="card-img-top" alt="...">
+                                <div class="card-body">
+                                    <h5 class="card-title">Card title</h5>
+                                    <p class="card-text">Some quick example text to build on the card title and make up
+                                        the bulk of the card's content.</p>
+                                    <a href="#" class="btn btn-primary">Go somewhere</a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="swiper-slide  dolls" data-filter="products">
+                            <div class="card " style="width: 18rem;">
+                                <img src="/images/teady-bear-2-removebg-preview.png" class="card-img-top" alt="...">
+                                <div class="card-body">
+                                    <h5 class="card-title">Card title</h5>
+                                    <p class="card-text">Some quick example text to build on the card title and make up
+                                        the bulk of the card's content.</p>
+                                    <a href="#" class="btn btn-primary">Go somewhere</a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="swiper-slide dolls " data-filter="products">
+                            <div class="card " style="width: 18rem;">
+                                <img src="/images/teady-bear-removebg-preview.png" class="card-img-top" alt="...">
+                                <div class="card-body">
+                                    <h5 class="card-title">Card title</h5>
+                                    <p class="card-text">Some quick example text to build on the card title and make up
+                                        the bulk of the card's content.</p>
+                                    <a href="#" class="btn btn-primary">Go somewhere</a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="swiper-slide eduToys" data-filter="products">
+                            <div class="card " style="width: 18rem;">
+                                <img src="/images/edu-building-removebg-preview.png" class="card-img-top" alt="...">
+                                <div class="card-body">
+                                    <h5 class="card-title">Card title</h5>
+                                    <p class="card-text">Some quick example text to build on the card title and make up
+                                        the bulk of the card's content.</p>
+                                    <a href="#" class="btn btn-primary">Go somewhere</a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="swiper-slide eduToys" data-filter="products">
+                            <div class="card " style="width: 18rem;">
+                                <img src="/images/edu-problemsolving-removebg-preview.png" class="card-img-top"
+                                    alt="...">
+                                <div class="card-body">
+                                    <h5 class="card-title">Card title</h5>
+                                    <p class="card-text">Some quick example text to build on the card title and make up
+                                        the bulk of the card's content.</p>
+                                    <a href="#" class="btn btn-primary">Go somewhere</a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="swiper-slide inToys" data-filter="products">
+                            <div class="card " style="width: 18rem;">
+                                <img src="/images/venom-removebg-preview.png" class="card-img-top" alt="...">
+                                <div class="card-body">
+                                    <h5 class="card-title">Card title</h5>
+                                    <p class="card-text">Some quick example text to build on the card title and make up
+                                        the bulk of the card's content.</p>
+                                    <a href="#" class="btn btn-primary">Go somewhere</a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="swiper-slide eduToys" data-filter="products">
+                            <div class="card " style="width: 18rem;">
+                                <img src="/images/edu-cubes-removebg-preview.png" class="card-img-top adjust-img-height"
+                                    alt="...">
+                                <div class="card-body">
+                                    <h5 class="card-title">Card title</h5>
+                                    <p class="card-text">Some quick example text to build on the card title and make up
+                                        the bulk of the card's content.</p>
+                                    <a href="#" class="btn btn-primary">Go somewhere</a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="swiper-slide eduToys" data-filter="products">
+                            <div class="card " style="width: 18rem;">
+                                <img src="/images/edu-board-removebg-preview.png" class="card-img-top adjust-img-height"
+                                    alt="...">
+                                <div class="card-body">
+                                    <h5 class="card-title">Card title</h5>
+                                    <p class="card-text">Some quick example text to build on the card title and make up
+                                        the bulk of the card's content.</p>
+                                    <a href="#" class="btn btn-primary">Go somewhere</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="swiper-button-prev"></div>
+                    <div class="swiper-button-next"></div>
+                </div>
+            </div>
+
+        </div>
+
+
+    </div>
+
+    </div>
+
+
+
+
+
+
+
+    <script src="../js/index.js"></script>
+    <script src="../js/carousel.js"></script>
+    <script src="../js/filtering.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM"
+        crossorigin="anonymous"></script>
 </body>
 
 </html>

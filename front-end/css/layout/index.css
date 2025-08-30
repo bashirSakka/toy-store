@@ -4,25 +4,8 @@ body {
     padding: 0;
 }
 
-
-
 .bottom {
     height: 1000px;
-}
-
-.grid {
-    display: grid;
-    border: 2px solid red;
-
-    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-}
-
-.sticky-col {
-    position: sticky;
-    top: 1rem;
-    /* Distance from top of viewport */
-    z-index: 100;
-    background: #fff;
 }
 
 .fixed-header {
@@ -38,15 +21,8 @@ body {
 }
 
 
-.grid-card {
-    display: grid;
-
-    gap: 3px;
-    grid-template-columns: repeat(3, 300px);
-}
-
 .max {
-    max-width: 1400px;
+    max-width: 1410px;
     margin: auto;
 }
 
@@ -54,7 +30,6 @@ body {
     max-width: 1450px;
     margin: auto
 }
-
 
 
 .search-tools {
@@ -77,8 +52,6 @@ body {
 }
 
 
-
-
 .max-footer {
     max-width: 1400px;
 }
@@ -91,8 +64,33 @@ body {
     font-weight: 600;
 }
 
+.rt-info {
+    align-items: center;
+    background-color: #FFF7ED;
+    border-radius: 16px;
+}
 
+.rt-discount {
+    align-items: center;
+    background-color: #e6eef9;
+    border-radius: 16px;
+}
 
+.rt-delivery {
+    align-items: center;
+    background-color: #DFF8F6;
+    border-radius: 16px;
+}
+
+.rt-support {
+    align-items: center;
+    background-color: #FFEEF0;
+    border-radius: 16px;
+}
+
+.carousel-inner {
+    border-radius: 50px;
+}
 
 .category-Select-label {
     border-radius: 50%;
@@ -101,9 +99,10 @@ body {
 }
 
 
-.body :where(h1, h2, h3, p) {
-    color: #333333;
-    /* Apply to headings and paragraphs */
+
+
+h2 {
+    font-size: 36px;
 }
 
 .toy-logo {
@@ -137,7 +136,7 @@ body {
 }
 
 .bg-custom {
-    background-color: var(--primary-color);
+    background-color: var(--primary-color) !important;
 
 }
 
@@ -227,10 +226,6 @@ body {
 
 }
 
-h6 {
-    cursor: auto;
-    color: #333333;
-}
 
 .list-group-item.border-0 {
     border: none;
@@ -353,6 +348,14 @@ h6 {
     transition: 0.2s;
 }
 
+a {
+    color: inherit;
+    text-decoration: none;
+
+}
+
+
+
 .round-footer-social {
     display: flex;
     justify-content: center;
@@ -387,4 +390,269 @@ h6 {
 
 label {
     margin-bottom: 20px;
+}
+
+.item-info {
+    border-radius: 12px;
+    padding: 30px 25px 35px;
+}
+
+.rt-text {
+    color: var(--secondary-color);
+    font-size: 16px;
+}
+
+.rt-title {
+    position: relative;
+    font-size: 19px;
+    margin-bottom: 3px;
+    line-height: 1.4;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    font-family: 'Baloo 2', sans-serif;
+    font-weight: 600;
+    margin: 0 0 20px;
+    color: #001430;
+}
+
+
+ul li {
+    list-style-type: none;
+    margin-right: 20px;
+    /* cursor: pointer; */
+    transition: 0.2s;
+}
+
+ul li:hover:not(ul li[data-footer="socials"]) {
+    color: var(--primary-color);
+}
+
+ul,
+ul[data-filter="centering"] {
+    display: flex;
+    cursor: pointer;
+
+}
+
+#filter-items {
+    align-items: center;
+    justify-content: center;
+}
+
+.chosen {
+    color: var(--primary-color);
+}
+
+.footer-img {
+    width: 200px;
+
+}
+
+img[ data-clouds="cloud-1"] {
+    top: 17%;
+    left: 90px;
+}
+
+img[ data-clouds="cloud-4"] {
+    bottom: 0;
+    width: 200px;
+}
+
+img[ data-clouds="cloud-2"] {
+    top: 5%;
+    right: 0;
+}
+
+img[ data-clouds="cloud-1.2"] {
+    top: 25%;
+    right: 120px;
+
+}
+
+.cloud-img-wrapper {
+    width: 250px;
+    height: 150px;
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+    /* width 100px, height 50px */
+    right: 5%;
+    top: 30%;
+    background-image: url("../../../images/cloud-removebg-preview.png");
+    position: relative;
+}
+
+
+
+
+.footer-img-animation-2 {
+
+    width: 100px;
+    top: 63%;
+    animation: cloud-floating 30s forwards;
+}
+
+.footer-img-animation-1 {
+
+    width: 150px;
+    top: 5%;
+    right: 0;
+    animation: cloud-floating-2 30s 2s forwards;
+}
+
+@keyframes cloud-floating {
+    from {
+        right: 0;
+    }
+
+    to {
+        right: calc(100% + 100px);
+    }
+
+}
+
+img[ data-balloons="red"] {
+    top: 60%;
+    left: 0;
+    width: 146px;
+    animation: up-down 2s infinite alternate;
+}
+
+img[ data-balloons="green"] {
+    top: 70%;
+    left: 45%;
+    width: 146px;
+    animation: up-down 2s infinite alternate;
+}
+
+img[ data-balloons="blue"] {
+    top: 5%;
+    right: 5%;
+    width: 146px;
+    animation: up-down 2s infinite alternate;
+}
+
+
+@keyframes up-down {
+    from {
+        transform: translateY(0);
+    }
+
+    to {
+
+        transform: translateY(20px);
+    }
+}
+
+@keyframes cloud-floating-2 {
+
+    0%,
+    15% {
+        opacity: 0;
+    }
+
+    20%,
+    50%,
+    100% {
+        opacity: 1;
+
+    }
+
+    100% {
+        right: calc(100% + 100px);
+    }
+
+}
+
+div[data-footer="bottom-pic"] {
+    padding: 0;
+
+    background-image: url("/images/cloud-removebg-preview.png");
+    width: 100%;
+    height: 241px;
+}
+
+.left-top-star {
+    top: 10%;
+    left: 5%;
+    animation: popping-star 1s infinite alternate;
+
+}
+
+.bottom-top-star {
+    top: 10%;
+    left: 5%;
+    animation: popping-star 1s infinite alternate;
+
+}
+
+.bottom-middle-star {
+    top: 70%;
+    left: 55%;
+    animation: popping-star 1s infinite alternate;
+
+}
+
+.bottom-left-star {
+    top: 70%;
+    left: 10%;
+    animation: popping-star 1s infinite alternate;
+
+}
+
+.right-middle-star {
+    top: 25%;
+    right: 120px;
+    animation: popping-star 1s infinite alternate;
+
+}
+
+.cloud-img-wrapper .star-img {
+
+    /* a text star (unicode) */
+    position: absolute;
+    color: #FFD43B;
+    opacity: 0.5;
+    width: 35px;
+    left: 25%;
+    height: 38px;
+    animation: popping-star 1s infinite alternate;
+    top: 50%;
+
+    /* animation: popping-star 1s infinite alternate; */
+}
+
+@keyframes popping-star {
+    from {
+        transform: scale(0.9, 0.9);
+    }
+
+    to {
+        transform: scale(1.7, 1.7);
+    }
+}
+
+.rt-arrow,
+.lt-arrow {
+    color: var(--primary-color);
+    background-color: white;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1),
+        0 1px 3px rgba(0, 0, 0, 0.06);
+    transition: 0.2s;
+}
+
+.btn-shadow {
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1),
+        0 1px 3px rgba(0, 0, 0, 0.06);
+}
+
+.rt-arrow:hover,
+.lt-arrow:hover {
+    background-color: var(--primary-color);
+    color: white;
 }

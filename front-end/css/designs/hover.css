@@ -6,13 +6,18 @@
 
 .footer-content:hover::before {
     background-color: var(--hover-color);
-    width: 100%;
+    width: var(--100-width);
 }
 
-.footer-content:hover {
+.footer-content:hover,
+.right-arrow-slide:hover,
+.left-arrow-slide:hover {
     color: var(--hover-color);
 
 }
+
+
+
 
 .bg-input-field:hover,
 .go-shopping:hover,
@@ -176,4 +181,26 @@
 
 .side-shopping-card:hover {
     background-color: rgb(248, 142, 15);
+}
+
+
+
+.slider-button:hover {
+
+    color: #ffffff;
+}
+
+.slider-button:hover::before {
+    background-color: var(--primary-color);
+    width: 100%;
+
+}
+
+.move-right {
+    transition: 0.4s;
+}
+
+
+.slider-button:hover .move-right {
+    transform: translate(5px);
 }
