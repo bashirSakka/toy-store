@@ -1,0 +1,30 @@
+@use '../global/variables' as *;
+
+.subscribe_btn{
+    right: 0;
+    top: 0%;
+    padding: 11px;
+}
+.subscirbe_input{
+    color:$shop-color !important;
+    border-color: $shop-color;
+    &:focus{
+        border-color: $shop-color;
+    }
+}
+.input-icon{
+    left: 0;
+    top: 0;
+}
+.input-icon-placeHolder::placeholder{
+padding-left: 24px;
+}
+.input_btn{
+    right: 4px;
+    top: 10%;
+    padding: 11px;
+}
+.input-border{
+     border: 1px solid $shop-input-border;
+     border-radius: 50px;
+}

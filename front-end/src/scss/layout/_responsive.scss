@@ -1,0 +1,136 @@
+@use '../global/variables' as *;
+
+@media (max-width: 1243px) {
+
+    .default-header,
+    .bg-custom {
+        display: none !important;
+  
+    }
+
+    .max {
+        // max-width: 80%;
+        margin: auto;
+    }
+
+    .new-header {
+        background-color: #ffffff;
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        padding: 10px 12px;
+        justify-content: center;
+        align-items: center;
+        width: 100%;
+  
+        z-index: 1223;
+    }
+
+    .new-header .toy-logo {
+        height: 60px;
+        width: 50px;
+
+
+        aspect-ratio: 90 / 44.62;
+    
+    }
+    .full-width{
+        width: 100% !important;
+    }
+    .flex-width{
+        display: flex;
+        flex-wrap: wrap;
+    }
+
+
+    .navigation-buttons {
+        justify-self: end;
+    }
+
+    .new-header .round {
+        height: 45px;
+        width: 45px;
+        border-radius: 50%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        border: rgba(237, 232, 232, 0.973) 1px solid;
+   
+    }
+}
+
+@media screen and (max-width:1255px) {
+    .o-1 {
+        order: 2;
+    }
+
+    .o-2 {
+        order: 1;
+    }
+
+}
+
+@media screen and (max-width:1400px) {
+    .position-media {
+        position: sticky;
+    }
+}
+
+@media (min-width:1244px) {
+    .new-header {
+        display: none;
+    }
+
+    .sticky-header {
+        top: 0;
+
+        position: sticky;
+        background-color: white;
+        width: 100%;
+        z-index: 9090;
+
+    }
+
+}
+@media (max-width:1200px){
+    .carousel-col-txt{
+        max-height: 50%;
+    }
+    .carousel-col-pic{
+        max-height: 50%;
+    }
+    [data-footer="imgs"],[data-footer="bottom-pic"]{
+        display: none;
+    }
+}
+@media (max-width:990px){
+        .full-width{
+        width:50%;
+    }
+    .flex-width{
+        display: flex;
+        flex-wrap: nowrap;
+    }
+
+}
+@media (max-width:760px){
+    [data-display="btn-none"]{
+        display: none !important;
+    }
+}
+@media (max-width:1090px){
+    .full-width-1090{
+        width: 100%;
+    }
+    
+.product_info_btns{
+    transform: translateY(50px);
+}
+}
+@media (max-width:720px){
+    .w-720-wrap{
+        flex-wrap: wrap;
+    }
+    .w-720-width{
+        width: 100%;
+    }
+}

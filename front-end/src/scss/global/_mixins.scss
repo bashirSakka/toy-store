@@ -1,0 +1,12 @@
+@mixin round($dimensions){
+    border-radius: 50%;
+    height: $dimensions;
+    width: $dimensions;
+}
+@mixin flex($justify-content:center,$align-items:center,$d:row){
+    display: flex;
+    align-items: $align-items;
+    justify-content: $justify-content;
+    flex-direction: $d;
+}
+

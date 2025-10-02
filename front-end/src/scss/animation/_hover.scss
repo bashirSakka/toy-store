@@ -1,0 +1,204 @@
+@use '../global/variables' as *;
+@use '../global/mixins' as *;
+@use '../utilities/helpers' as *;
+
+
+.hover-info:hover {
+    color: $hover-color;
+    cursor: pointer;
+}
+
+.icon-hover-primary:hover {
+    color: $primary-color;
+    cursor: pointer;
+}
+.footer-content:hover::before {
+    background-color:$hover-color;
+    width: $max-width;
+}
+
+.hover-bg-orange:hover{
+     background-color:$hover-color !important;
+     transition: 0.3s !important;
+     color: white !important;
+}
+
+
+
+.hover-text-primary:hover {
+    color: $primary-color;
+    cursor: pointer;
+    transition: 0.2s;
+}
+.hover-bg-primary:hover {
+    background-color: $primary-color !important;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.effects:hover {
+    transform: translate(5px, 0);
+}
+
+.effects {
+    transition: transform 0.2s;
+    width: 600px;
+}
+
+.dropdown-content-menu .effect-menu:hover::before {
+    background-color: $primary-color;
+    z-index: -1;
+    height: 100%;
+    width: 100%;
+    margin: 0 auto;
+
+}
+
+.form-check-input,
+.hover,
+.footer-content ,.round-footer-social{
+    transition: 0.2s ease-in;
+}
+
+
+.form-check-input:hover {
+    border-color: $primary-color ;
+    cursor: pointer;
+}
+
+
+
+.form-check-input:hover+.hover-text-primary {
+    color: $primary-color;
+    cursor: pointer;
+}
+
+.dropdown-content-category a:hover {
+    background-color: #f1f1f1;
+
+}
+
+/* Show the dropdown menu on hover */
+.dropdown-category:hover .dropdown-content-category {
+    max-height: 500px;
+
+}
+
+/* Show the dropdown menu on hover */
+.dropdown-menu-1:hover .dropdown-content-menu {
+    max-height: 500px;
+    overflow: hidden;
+    visibility: visible;
+}
+
+.dropdown-menu-1:hover a {
+    color: rgb(0, 20, 48);
+}
+
+.effect-menu {
+    transition: 0.2s ease;
+}
+
+.dropdown-content-menu .effect-menu:hover {
+    color: #f1f1f1 !important;
+
+}
+
+.dropbtn-menu:hover::before {
+    width: 100%;
+    background-color: $primary-color;
+    visibility: visible;
+    color: #f1f1f1;
+}
+.effect-menu {
+    position: relative;
+
+}
+
+.dropdown-content-menu .effect-menu:hover::before {
+    transform: scale(1, 1.1);
+    transform-origin: top left;
+
+}
+
+.effect-menu::before {
+    content: '';
+    position: absolute;
+    transition: 0.5s;
+    top: 0;
+    left: 0;
+    padding: 20px;
+    border-radius: 9px;
+    z-index: -1;
+    transition: transform 500ms;
+    height: .2px;
+    width: .2px;
+
+}
+
+.round-footer-social:hover {
+    background: $primary-color;
+    color: #ffffff;
+    border-color: $primary-color;
+}
+
+.round .bar {
+    transition: fill 0.3s ease;
+    /* Smooth transition */
+}
+
+.round:hover .bar {
+    fill: $primary-color;/* Change to your desired hover color */
+}
+
+.dropdown .btn:hover,
+.dropdown .btn:focus {
+    background-color: transparent !important;
+    color: inherit !important;
+    box-shadow: none !important;
+    border-color: none !important;
+}
+
+.hover-bg-orange:hover {
+    background-color: $hover-color;
+    cursor: pointer;
+    transition: 0.4s ease-in;
+}
+
+.btn-effect:hover .move-left, .btn-effect:hover .move-right{
+    color: #ffffff !important;
+
+}
+
+ .btn-effect:hover span,  .btn-effect:hover .move-right{
+    z-index: 10 !important;
+ }
+
+
+
+
+.move-right {
+    transition: 0.4s;
+}
+
+
+ .btn-effect:hover .move-right {
+    transform: translate(5px);
+}
+
+// [data-hover="img"] img{
+//     transition: 0.1s;
+// }
+
+.filter-round:hover {
+    color: white;
+    background-color: $primary-color;
+    cursor: pointer;
+   border-color: $primary-color; 
+}
+
+
+
+.hover_list:hover li{
+        color: $primary-color;
+}

@@ -1,0 +1,10 @@
+{
+  "dependencies": {
+    "bootstrap": "^5.3.8",
+    "normalize.css": "^8.0.1",
+    "swiper": "^11.2.10"
+  },
+  "devDependencies": {
+    "sass": "^1.91.0"
+  }
+}

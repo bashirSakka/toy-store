@@ -1,0 +1,261 @@
+@use '../global/mixins' as *; 
+@use '../global/variables' as *; 
+@use '../utilities/helpers' as *; 
+
+
+.icons-flex {
+ @include flex(flex-start);
+  
+    gap: 12px;
+}
+
+
+.card-pop-1 {
+
+     .icon{
+ margin: 0 4px;
+    text-align: center;
+    cursor: pointer;
+     @include flex(center,center,column);
+    position: relative;
+    z-index: 2;
+    text-decoration: none;
+    transition: 0.4s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+      &:hover{
+        
+        .icon-tooltip{
+              top: -45px;
+    opacity: 1;
+    pointer-events: auto;
+        }
+    }
+
+}
+}
+
+
+.card-pop-column .icon:hover .round-pop {
+    color: #fff;
+}
+
+.card-pop-column .icon:hover .round-pop,
+.card-pop-column .icon:hover .icon-tooltip-col {
+    text-shadow: 0px -1px 0px rgba(0, 0, 0, 0.4);
+}
+
+.card-pop-card .icon:hover .round-pop {
+    color: #fff;
+}
+
+.card-pop-card .icon:hover .round-pop,
+.card-pop-card .icon:hover .icon-tooltip {
+    text-shadow: 0px -1px 0px rgba(0, 0, 0, 0.4);
+}
+.card-pop-card{
+
+     .icon{
+ margin: 0 4px;
+    text-align: center;
+    cursor: pointer;
+     @include flex(center,center,column);
+    position: relative;
+    z-index: 2;
+    text-decoration: none;
+    transition: 0.4s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+      &:hover{
+        
+        .icon-tooltip{
+              top: -45px;
+    opacity: 1;
+    pointer-events: auto;
+    
+        }
+    }
+
+}
+}
+.card-pop-column{
+
+     .icon{
+ margin: 0 4px;
+    text-align: center;
+    cursor: pointer;
+     @include flex(center,center,column);
+    position: relative;
+    z-index: 2;
+    text-decoration: none;
+    transition: 0.4s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+      &:hover{
+        
+        .icon-tooltip-col{
+              left: -60px;
+              
+    opacity: 1;
+    pointer-events: auto;
+        }
+    }
+
+}
+}
+
+
+.card-pop-card .icon:hover .round-pop {
+    color: #fff;
+}
+
+.card-pop-card .icon:hover .round-pop,
+.card-pop-card .icon:hover .icon-tooltip {
+    text-shadow: 0px -1px 0px rgba(0, 0, 0, 0.4);
+}
+
+
+.card-pop-1 .icon:hover .round-pop,
+.card-pop-1 .icon:hover .icon-tooltip {
+    text-shadow: 0px -1px 0px rgba(0, 0, 0, 0.4);
+}
+
+ $card-icons:(shop,eye,heart,burger);
+
+.card-pop-1{
+ @each $icon in $card-icons{
+    .#{$icon}{
+  &:hover{
+
+.icon-tooltip,
+.round-pop{
+    color: #ffffff;
+    background-color: $primary-color;
+}
+
+  }   
+    }
+ }
+
+} 
+.card-pop-column{
+ @each $icon in $card-icons{
+    .#{$icon}{
+  &:hover{
+
+.icon-tooltip-col,
+.round-pop{
+    color: #ffffff;
+    background-color: $primary-color;
+}
+
+  }   
+    }
+ }
+
+} 
+.card-pop-card{
+ @each $icon in $card-icons{
+    .#{$icon}{
+  &:hover{
+
+.icon-tooltip,
+.round-pop{
+    color: #ffffff;
+    background-color: $primary-color;
+}
+
+  }   
+    }
+ }
+
+} 
+
+
+.dots{
+    font-size:18px;
+    width:40px;
+    height:40px;
+    padding:0;
+    display:grid;
+    place-content: center;
+    border-radius: 5px;
+    border: 1px solid $shop-border;
+    color: $shop-color;
+}
+
+.change-view {
+    font-size: 18px;
+    width: 40px;
+    height: 40px;
+    padding: 0;
+    display: grid;
+    place-content: center;
+    border-radius: 5px;
+    border: 1px solid var(--shop-border);
+    color: var(--shop-color);
+}
+
+
+
+ul[data-filter="pop-up"] {
+    position: absolute;
+    right: 0;
+
+}
+
+ul[data-filter="pop-up"] li {
+    margin-bottom: 2px;
+}
+.toTop {
+    background-color: $hover-color;
+}
+
+
+#ScrollUp {
+    position: fixed;
+    bottom: 20px;
+    right: 0;
+    margin-right: -100px;
+    transition: margin-right .5s;
+    z-index: 1000;
+
+}
+
+ .cat-after{
+    top: 61%;
+    transform: translateX(31px);
+    opacity: 0;
+}
+.cat-prev {
+    top: 61%;
+    transform: translateX(-31px);
+    opacity: 0;
+}
+
+.tooltip-holder:hover .icon-tooltip-filter{
+            left: -24px;
+    opacity: 1;
+    pointer-events: auto;
+        color: inherit;
+    background-color: $primary-color;
+        text-shadow: 0px -1px 0px rgba(0, 0, 0, 0.4);
+}
+.product-page-icon{
+background-color: #FFFFFF;
+     border-radius: 6px 6px 6px 6px; 
+    padding: 8px 8px 8px 8px;
+    transition: 0.2s;
+}
+.product-page-icon:hover {
+    box-shadow: 0 3px 6px rgb(0 0 0 / .25);
+    transform: scale(1.1);
+    color: white;
+}
+.btns-to-cart{
+    border: 1px solid   $shop-border;
+    border-radius: 8px;
+}
+.plus{
+    border-bottom: 1px solid   $shop-border;
+}
+.plus,.minus{
+    cursor: pointer;
+}
+.plus-minus-btns{
+        border-right: 1px solid   $shop-border;
+}

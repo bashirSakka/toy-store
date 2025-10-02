@@ -1,0 +1,343 @@
+
+ @use '../global/mixins.scss' as *;
+ @use '../global/variables' as *;
+
+%center-items{
+  @include flex(center);
+}
+.flex-center{
+    @include flex();
+}
+.offcanvas-body{
+    z-index:200000 !important;
+} 
+.bottom {
+    height: 1000px;
+}
+.col {
+    padding: 0;
+
+}
+.bg-red{
+    background-color: $shop-red;
+}
+.bg-yellow{
+    background-color: $shop-yellow;
+}
+.bg-orange{
+    background-color: $hover-color;
+}
+
+.fixed-header {
+    top: 50%;
+    left: 0;
+    position: fixed;
+    background-color: white;
+    width: 100%;
+}
+
+.content-header {
+    width: 100%;
+}
+
+.max {
+    max-width: 1410px;
+    margin: auto;
+}
+
+
+.max-header {
+    max-width: 1450px;
+    margin: auto
+}
+.max-footer {
+    max-width: 1400px;
+}
+h2 {
+    font-size: 36px;
+}
+.bg-custom-primary {
+    background-color: $primary-color !important;
+}
+.text-custom-primary {
+    color: $primary-color !important;
+}
+
+.default-header {
+    background-color: #ffffff;
+}
+#pages {
+    text-decoration: none;
+    color: rgb(105, 119, 138);
+}
+
+.current-page {
+    color: $shop-color !important;
+    text-decoration: none;
+}
+.list-group-item.border-0 {
+    border: none;
+}
+
+.bg-img-footer {
+    background-image: linear-gradient(to top, rgba(237, 251, 250, .5) 0%, #e0fffd 100%);
+}
+.spacing-header {
+    margin: 0 180px;
+}
+.round{
+      @extend %center-items;
+ 
+    @include round(45px);
+    transition: 0.2s; 
+    cursor: pointer;
+}
+.round-input{
+      @extend %center-items;
+ 
+    @include round(40px);
+    transition: 0.2s; 
+    cursor: pointer;
+}
+.round-50{
+       @extend %center-items;
+
+
+    @include round(45px);
+    cursor: pointer;
+}
+.round-60{
+       @extend %center-items;
+
+
+    @include round(60px);
+    cursor: pointer;
+}
+
+%round {
+  @extend %center-items;
+ 
+    @include round(45px);
+
+    cursor: pointer;
+}
+.round-transparent{
+ 
+    @include round(120px);
+    opacity: 0.2;
+    transition: 0.2s; background-color: white;
+    cursor: pointer;
+}
+.round-contact{
+    @extend %center-items;
+    @include round(80px);
+    border:1px solid     $toyup-primary-light-color ;
+}
+%round-transparent{
+   
+    @include round(110px);
+    opacity: 0.2;
+    transition: 0.2s; background-color: white;
+    cursor: pointer;
+}
+
+.round-border-default{
+    border: rgba(237, 232, 232, 0.973) 1px solid;
+}
+
+.round-border-dark-green{
+    border: $shop-dark-green 1px solid;
+}
+
+
+.round-footer {
+
+    color: $primary-color;
+
+}
+
+.round-footer-social {
+  
+    border: rgb(207, 207, 207)1px solid;
+    background-color: transparent;
+
+}
+
+.stacked-centering {
+@include flex(center,center,column);
+}
+
+%shop-btn-before {
+          content: " ";
+    position: absolute;
+    background-color: $primary-color;
+    border-radius: 50px;
+  animation: var(--animation-name, none) 0.45s ease-in-out forwards;
+
+ 
+    transition: 0.3s;
+    height: 100%;
+    width: 100%;
+    left: 0;
+    transform: translateX(-103%);
+    top: 0;
+}
+%shop-btn{
+     z-index: 10;
+    position: relative;
+   @include flex(space-between);
+    border-radius: 50px;
+    background-color: #ffffff;
+    color: #001430;
+    font-size: 16px;
+    font-weight: 600;
+    padding: 17px 30px 15px;
+      overflow: hidden;
+    line-height: 1;
+    width: max-content;
+    cursor: pointer;
+    transition: 0.6s background;
+}
+.explore-btn{
+      @extend %shop-btn;
+      padding: 13px 30px 11px;;
+         border-color: $shop-border;
+    border-width:3px ;
+    border-style: solid;
+}
+.entry-btn{
+      @extend %shop-btn;
+          padding: 17px 30px 15px;
+        
+}
+.explore-btn::before,.entry-btn::before{
+@extend %shop-btn-before;
+ 
+}
+
+@keyframes btn-effect-enter {
+  0%   { transform: translateX(-103%); }   /* off-screen */
+  70%  { transform: translateX(0); }        /* slam into wall */
+  85%  { transform: translateX(-12%); }    /* bounce back */
+  100% { transform: translateX(0); }        /* settle */
+}
+
+@keyframes btn-effect-leave {
+  0%   { transform: translateX(0); }        /* start at wall */
+  15%  { transform: translateX(-12%); }    /* small push back */
+  50% { transform: translateX(-103%); }   /* slide away */
+  75%  { transform: translateX(-88%); }    /* small push back */
+  100%  { transform: translateX(-103%); }    /* small push back */
+}
+
+
+.card-btn:hover {
+    background-color: var(--hover-color);
+    color: white;
+    border-color: $hover-color;
+}
+%to_cart_btn{
+   cursor: pointer;
+    transition: 0.6s background;
+    border-radius: 50px;
+    background-color: var(--primary-color);
+    color: white;
+}
+.card-btn{
+      @extend %to_cart_btn;
+
+}
+%tooltip{
+      position: absolute;
+    top: 0;
+    z-index: 1;
+    background: #ffffff;
+    padding: 10px 18px;
+    font-size: 12px;
+    font-weight: 500;
+    border-radius: 25px;
+    opacity: 0;
+    width: max-content;
+    pointer-events: none;
+    box-shadow: 0px 10px 10px rgba(0, 0, 0, 0.1);
+    transition: 0.4s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+
+}
+
+.icon-tooltip{
+    @extend %tooltip;
+    background-color: #ffff;
+    
+   
+}
+.icon-tooltip-col{
+    @extend %tooltip;
+    transform: rotate(-90deg);
+    background-color: #ffff;
+    top: auto;
+    left: 0;   
+}
+.icon-tooltip-filter{
+    @extend %tooltip;
+  
+}
+
+.icon-tooltip::before{
+     position: absolute;
+    content: "";
+    height: 15px;
+    width: 15px;
+    background: inherit;
+    left: 50%;
+    bottom: -6px;
+    transform: translateX(-50%) rotate(45deg);
+}
+.icon-tooltip-col::before{
+     position: absolute;
+    content: "";
+    height: 15px;
+    width: 15px;
+    background: inherit;
+    left: 50%;
+    bottom: -6px;
+    transform: translateX(-50%) rotate(45deg);
+}
+.icon-tooltip-holder{
+
+    text-align: center;
+    
+    position: relative;
+    z-index: 2;
+    text-decoration: none;
+    transition: 0.4s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+}
+
+    
+
+
+.icon-tooltip-filter::before{
+   position: absolute;
+    content: "";
+    height: 15px;
+    width: 15px;
+    background: inherit;
+    right: 0;
+    top: 11px;
+        z-index: -12;
+    transform: translateX(12%) rotate(45deg); 
+}
+
+.card-img-scaling{
+    transform: scale(1.1);
+    cursor: pointer;
+    opacity: 0.9;
+    background-size: 30px;
+}
+%card-img-scaling{
+    transform: scale(1.1);
+    cursor: pointer;
+    opacity: 0.9;
+    background-size: 30px;
+  
+}
+

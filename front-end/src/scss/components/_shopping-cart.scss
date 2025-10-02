@@ -1,0 +1,80 @@
+
+@use '../global/mixins' as *;
+@use '../global/variables'as *;
+
+.cart-state {
+    @include flex(center,center,column);
+    padding: 20px;
+    height: 560px;
+    gap: 10px;
+}
+
+.go-shopping {
+    height: 34px;
+    width: 144px;
+    background-color: $primary-color;
+    color: rgb(255, 255, 255);
+    border-radius: 5px;
+    text-shadow: 0 0 10px rgba(255, 255, 255, 1), 0 0 20px rgba(255, 255, 0, 0.5);
+    transition: .2s;
+    cursor: pointer;
+}
+
+
+
+.money-total {
+    @include flex(space-between);
+}
+
+.input-coupon {
+    height: 45px;
+    width: 216px;
+}
+
+.go-coupon {
+    height: 45px;
+    margin: 0;
+    width: 97px;
+    background-color: var(--primary-color);
+    color: rgb(255, 255, 255);
+    border-radius: 5px;
+    text-shadow: 0 0 10px rgba(255, 255, 255, 1), 0 0 20px rgba(255, 255, 0, 0.5);
+    transition: .2s;
+    cursor: pointer;
+}
+
+.empty-cart {
+    border: solid 6px rgba(33, 33, 33, 0.019);
+    height: 213.967px;
+    width: 240px;
+    background-color: rgb(245, 245, 245);
+}
+
+.shopping-counter {
+   @include  round(40px);
+    background-color: var(--primary-color);
+    color: white;
+}
+
+.view-cart {
+    width: 317px;
+    height: 44px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.side-shop {
+    max-width: 89%;
+    margin: 0 auto;
+
+}
+
+.spacing-bottom {
+    margin: 0 80px;
+}
+
+.items-bought-cart {
+    height: 133px;
+    width: 318px;
+}

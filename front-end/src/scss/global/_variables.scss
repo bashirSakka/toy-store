@@ -1,0 +1,49 @@
+
+    // @use 'mixins' as *;
+    
+    $primary-color: rgb(0, 187, 174);
+    $secondary-color: rgb(105, 119, 138);
+    $shop_product_text: rgb(0, 20, 48);
+    $shop-beige:#FFF7ED;
+    $shop-dark-green:#06a096;
+    $shop-border: #e8e6e6;
+    $shop-color: #69778a;
+    $shop-violet:#e6eef9;
+    $shop-yellow:#FFD631;
+    $shop-dark-bg:#001430;
+    $shop-red:#F0344F;
+    $shop-input-border:#d0e7e5;
+    $shop-green: #DFF8F6;
+    $shop-redish: #FFEEF0;
+    $hover-color: rgb(248, 142, 15);
+    $shop-white-bg: #f5f5f5;
+    $toyup-primary-light-color: #e4fffd;
+    $shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.06);
+    $shadow-md: 0 4px 6px rgba(0, 0, 0, 0.1);
+    /////dimensions
+    $max-width: 100%;
+    $header-max-width: 1450px;
+    $footer-max-width: 1400px;
+    $border-radius-round: 50%;
+    $border-radius-card: 16px;
+
+
+:root {
+
+    --primary-color: rgb(0, 187, 174);
+    --secondary-color: rgb(105, 119, 138);
+    --important-text: rgb(0, 20, 48);
+    --shop-border: #e8e6e6;
+    --shop-color: #69778a;
+    --hover-color: rgb(248, 142, 15);
+    --bg-color: #171616;
+    --100-width: 100%;
+    --toyup-primary-light-color: #e4fffd;
+    --header-max-width: 1450px;
+    --footer-max-width: 1400px;
+    --border-radius-round: 50%;
+    --border-radius-card: 16px;
+    --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.06);
+    --shadow-md: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+

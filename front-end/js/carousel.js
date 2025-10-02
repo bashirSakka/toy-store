@@ -1,21 +1,15 @@
+import { navBtnEffect_Enter, navBtnEffect_Leave } from "./modules/effects.js";
+
 const carousel = document.querySelector(".carousel");
 const nextBtn = document.querySelector(".next-carousel");
 const prevBtn = document.querySelector(".prev-carousel");
 
 carousel.addEventListener("mouseenter", () => {
-  nextBtn.style.transform = "translateX(0)";
-  nextBtn.style.opacity = "1";
-
-  prevBtn.style.transform = "translateX(0)";
-  prevBtn.style.opacity = "1";
+  navBtnEffect_Enter(nextBtn, prevBtn);
 });
 
 carousel.addEventListener("mouseleave", () => {
-  nextBtn.style.transform = "translateX(25px)";
-  nextBtn.style.opacity = "0";
-
-  prevBtn.style.transform = "translateX(-25px)";
-  prevBtn.style.opacity = "0";
+  navBtnEffect_Leave(nextBtn, prevBtn);
 });
 
 let slideIndex = 1;
