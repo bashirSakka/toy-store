@@ -1,4 +1,9 @@
 {
+  "scripts": {
+    "sass": "sass front-end/src/main.scss front-end/dist/css/main.css",
+    "theme:assets": "node scripts/sync-theme-assets.mjs",
+    "theme:build": "npm run sass && npm run theme:assets"
+  },
   "dependencies": {
     "bootstrap": "^5.3.8",
     "normalize.css": "^8.0.1",
