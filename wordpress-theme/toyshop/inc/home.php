@@ -241,11 +241,6 @@ function toyshop_home_deals() {
 									</li>
 									<div class="card-pop-card full-width">
 										<li class="round filter-round icon eye">
-											<div class="icon-tooltip"><?php esc_html_e( 'Like', 'toyshop' ); ?></div>
-											<?php // Placeholder until a wishlist plugin is chosen. ?>
-											<div class="round-pop hover-icon-primary"><i class="far fa-heart fa-lg"></i></div>
-										</li>
-										<li class="round filter-round icon eye">
 											<div class="icon-tooltip"><?php esc_html_e( 'View', 'toyshop' ); ?></div>
 											<a href="<?php echo esc_url( $link ); ?>" class="round-pop hover-icon-primary" aria-label="<?php esc_attr_e( 'View product', 'toyshop' ); ?>"><i class="fa-regular fa-eye fa-sm"></i></a>
 										</li>
@@ -323,5 +318,60 @@ function toyshop_home_popular_slides() {
 
 	foreach ( $products as $product ) {
 		toyshop_slider_card( $product );
+	}
+}
+
+/**
+ * "Last News": the four latest blog posts. Posts without a featured image
+ * get one of the theme's photos so the cards keep their look.
+ */
+function toyshop_home_news() {
+	$posts     = get_posts(
+		array(
+			'numberposts'         => 4,
+			'post_status'         => 'publish',
+			'ignore_sticky_posts' => true,
+		)
+	);
+	$fallbacks = array( 'toddlers_playing.jpg', 'kid_father_playing.webp', 'toys_high_resoultion_3.jpg', 'kid_play.jpg' );
+
+	foreach ( $posts as $i => $post ) {
+		$link = get_permalink( $post );
+		$cats = get_the_category( $post->ID );
+		?>
+		<div class="col-xl-3 col-lg-4 col-md-6 col-12">
+			<article class="card h-100">
+				<div class="img_tag_container position-relative">
+					<a href="<?php echo esc_url( $link ); ?>">
+						<?php
+						if ( has_post_thumbnail( $post ) ) {
+							echo get_the_post_thumbnail( $post, 'medium_large', array( 'class' => 'rounded-4 card-img-top card-img-scaling-hover', 'loading' => 'lazy' ) );
+						} else {
+							printf( '<img loading="lazy" src="%s" class="rounded-4 card-img-top card-img-scaling-hover" alt="">', toyshop_img( $fallbacks[ $i % count( $fallbacks ) ] ) ); // toyshop_img() escapes.
+						}
+						?>
+					</a>
+					<?php if ( $cats ) : ?>
+						<div class="entry_categories">
+							<a href="<?php echo esc_url( get_category_link( $cats[0] ) ); ?>" class="bg-custom-primary text-white"><?php echo esc_html( $cats[0]->name ); ?></a>
+						</div>
+					<?php endif; ?>
+				</div>
+				<div class="entry-content">
+					<ul class="entry-meta">
+						<li class="post-date shop_product_text"><i class="fa-solid fa-calendar" aria-hidden="true"></i><?php echo esc_html( get_the_date( 'j M, Y', $post ) ); ?></li>
+					</ul>
+					<h3 class="entry-title hover-text-primary"><a href="<?php echo esc_url( $link ); ?>"><?php echo esc_html( get_the_title( $post ) ); ?></a></h3>
+					<div class="post-excerpt mt-2">
+						<p><?php echo esc_html( wp_trim_words( get_the_excerpt( $post ), 14 ) ); ?></p>
+					</div>
+					<div class="post-author shop_product_text mt-2 d-flex align-items-center">
+						<div class="round me-2"><i class="fa-solid fa-user" aria-hidden="true"></i></div>
+						<?php esc_html_e( 'Posted By:', 'toyshop' ); ?>&nbsp;<span class="vcard author author_name"><span class="fn"><?php echo esc_html( get_the_author_meta( 'display_name', $post->post_author ) ); ?></span></span>
+					</div>
+				</div>
+			</article>
+		</div>
+		<?php
 	}
 }

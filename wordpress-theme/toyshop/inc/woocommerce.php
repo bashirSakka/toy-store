@@ -193,11 +193,6 @@ function toyshop_slider_card( $item, $wrap_class = 'swiper-slide' ) {
 						<div class="icon-tooltip-col"><?php esc_html_e( 'View', 'toyshop' ); ?></div>
 						<a href="<?php echo esc_url( $link ); ?>" class="round-pop hover-icon-primary" aria-label="<?php esc_attr_e( 'View product', 'toyshop' ); ?>"><i class="fa-regular fa-eye fa-sm"></i></a>
 					</li>
-					<li class="round filter-round icon eye" data-filter="eye" style="transform: translateY(10px); opacity: 0;">
-						<div class="icon-tooltip-col"><?php esc_html_e( 'Like', 'toyshop' ); ?></div>
-						<?php // Placeholder until a wishlist plugin is chosen. ?>
-						<div class="round-pop hover-icon-primary"><i class="far fa-heart fa-lg"></i></div>
-					</li>
 				</div>
 			</ul>
 

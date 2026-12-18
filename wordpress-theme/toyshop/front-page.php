@@ -35,12 +35,7 @@ get_header();
                                                 </div>
                                             </div>
                                             <div class="container-fluid">
-                                                <div class=" about-slider">Business hen an unknown printer took a galley
-                                                    of
-                                                    type
-                                                    and
-                                                    scrambled make
-                                                    wype specimenIt has survived not only.</div>
+                                                <div class=" about-slider">Hand-picked toys for every age, from first cuddly friends to brain-building puzzles. Free delivery on every order.</div>
                                             </div>
                                         </div>
                                         <div class="container-fluid">
@@ -94,11 +89,7 @@ get_header();
                                             </div>
                                         </div>
                                         <div class="container">
-                                            <div class=" about-slider">Business hen an unknown printer took a galley of
-                                                type
-                                                and
-                                                scrambled make
-                                                wype specimenIt has survived not only.</div>
+                                            <div class=" about-slider">Hand-picked toys for every age, from first cuddly friends to brain-building puzzles. Free delivery on every order.</div>
                                         </div>
                                         <div class="container ">
                                             <div class="slider-button d-flex  align-items-center">
@@ -128,11 +119,7 @@ get_header();
                                             </div>
                                         </div>
                                         <div class="container">
-                                            <div class=" about-slider">Business hen an unknown printer took a galley of
-                                                type
-                                                and
-                                                scrambled make
-                                                wype specimenIt has survived not only.</div>
+                                            <div class=" about-slider">Hand-picked toys for every age, from first cuddly friends to brain-building puzzles. Free delivery on every order.</div>
                                         </div>
                                         <div class="container ">
                                             <div class="slider-button d-flex  align-items-center">
@@ -216,8 +203,8 @@ get_header();
                                 </div>
                                 <div class="col-9  p-1">
                                     <div class="card-body ">
-                                        <h2 class="rt-title">Money Return</h2>
-                                        <div class="rt-text">Back guarantee under 7 days</div>
+                                        <h2 class="rt-title">Weekly Deals</h2>
+                                        <div class="rt-text">New discounts every week</div>
                                     </div>
                                 </div>
                             </div>
@@ -260,8 +247,8 @@ get_header();
                                 </div>
                                 <div class="col-9 flex-center p-1">
                                     <div class="card-body ">
-                                        <h2 class="rt-title">Money Return</h2>
-                                        <div class="rt-text">Back guarantee under 7 days</div>
+                                        <h2 class="rt-title">Free Delivery</h2>
+                                        <div class="rt-text">On every order, no minimum</div>
                                     </div>
                                 </div>
                             </div>
@@ -291,8 +278,8 @@ get_header();
                                 </div>
                                 <div class="col-9 flex-center p-1">
                                     <div class="card-body ">
-                                        <h2 class="rt-title">Money Return</h2>
-                                        <div class="rt-text">Back guarantee under 7 days</div>
+                                        <h2 class="rt-title">Online Support</h2>
+                                        <div class="rt-text">We reply within one day</div>
                                     </div>
                                 </div>
                             </div>
@@ -363,8 +350,7 @@ get_header();
 
                     <div class="description-category stacked-centering mt-5 mb-5">
                         <h2 class="desc-title">Shop By category</h2>
-                        <span>Lorem ipsum dolor sit amet consectetur <br>adipisicing elit . Praesentium veritatis porro
-                            vel.</span>
+                        <span>Dolls, ride-on cars, puzzles and more: find the right shelf in one click.</span>
                     </div>
 
 
@@ -399,10 +385,7 @@ get_header();
 
                 <div class="description-category stacked-centering bg- mb-4">
                     <h2 class="desc-title text-dark">Shop By Ages</h2>
-                    <span class="text-dark">Lorem ipsum dolor sit amet consectetur <br>adipisicing elit .
-                        Praesentium
-                        veritatis porro
-                        vel.</span>
+                    <span class="text-dark">Toys picked for each stage, from babies to big kids.</span>
                 </div>
 
 
@@ -711,9 +694,7 @@ get_header();
 
                 <div class="description-category stacked-centering mt-5 mb-5">
                     <h2 class="desc-title text-dark ">Explore Popular Set</h2>
-                    <span class="text-dark ">Lorem ipsum dolor sit amet consectetur <br>adipisicing elit .
-                        Praesentium veritatis porro
-                        vel.</span>
+                    <span class="text-dark ">The toys other families keep coming back for.</span>
                 </div>
                 <div class="container-fluid w-100 position-relative p-0 mb-5">
 
@@ -742,161 +723,12 @@ get_header();
             <div class="container-fluid p-0 mt-5 mb-5">
                 <div class="description-category stacked-centering mt-5 ">
                     <h2 class="desc-title text-dark ">Last News</h2>
-                    <span class="text-dark ">Lorem ipsum dolor sit amet consectetur <br>adipisicing elit .
-                        Praesentium veritatis porro
-                        vel.</span>
+                    <span class="text-dark ">Play ideas, gift guides and news from the shop.</span>
                 </div>
             </div>
             <div class="container-fluid p-0 mb-5">
                 <div class="row g-3">
-                    <div class="col-xl-3 col-lg-4 col-md-6 col-12">
-                        <div class="card" id="shop-hover">
-                            <div class="img_tag_container position-relative">
-                                <a href="">
-                                    <img loading="lazy" src="<?php echo toyshop_img( 'toddlers_playing.jpg' ); ?>"
-                                        class="rounded-4 card-img-top card-img-scaling-hover " alt="...">
-                                </a>
-                                <div class="entry_categories">
-                                    <a href="" class="bg-custom-primary text-white">
-                                        Top Toys
-                                    </a>
-                                </div>
-                            </div>
-                            <div class="entry-content">
-                                <ul class="entry-meta">
-
-                                    <li class="post-date shop_product_text"><i class="fa-solid fa-calendar "></i>27 Dec,
-                                        2023</li>
-                                </ul>
-
-
-                                <h3 class="entry-title  hover-text-primary"><a
-                                        href="https://www.radiustheme.com/demo/wordpress/themes/toyup/toy-emporium-playful-picks-for-kids-delightful-days/">Toy
-                                        Toy Emporium: Playful Picks for Kids’ Delightful Days</a></h3>
-                                <div class="post-excerpt mt-2">
-                                    <p>Lorem ipsum dolor sit amet construct. Quis vel nunc est aliquam luctus.</p>
-                                </div>
-
-                                <div class="post-author shop_product_text mt-2 d-flex align-items-center">
-                                    <div class="round me-2"> <i class="fa-solid fa-user"></i></div>
-
-                                    Posted By: <a href=""><span class="vcard author author_name"><span
-                                                class="fn">admin</span></span></a>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col-xl-3 col-lg-4 col-md-6 col-12">
-                        <div class="card" id="shop-hover">
-                            <div class="img_tag_container position-relative">
-                                <a href="">
-                                    <img loading="lazy" src="<?php echo toyshop_img( 'kid_father_playing.webp' ); ?>"
-                                        class="rounded-4 card-img-top card-img-scaling-hover " alt="...">
-                                </a>
-                                <div class="entry_categories">
-                                    <a href="" class="bg-custom-primary text-white">
-                                        Top Toys
-                                    </a>
-                                </div>
-                            </div>
-                            <div class="entry-content">
-                                <ul class="entry-meta">
-
-                                    <li class="post-date shop_product_text"><i class="fa-solid fa-calendar "></i>27 Dec,
-                                        2023</li>
-                                </ul>
-
-
-                                <h3 class="entry-title  hover-text-primary"><a
-                                        href="https://www.radiustheme.com/demo/wordpress/themes/toyup/toy-emporium-playful-picks-for-kids-delightful-days/">Toy
-                                        Toy Emporium: Playful Picks for Kids’ Delightful Days</a></h3>
-                                <div class="post-excerpt mt-2">
-                                    <p>Lorem ipsum dolor sit amet construct. Quis vel nunc est aliquam luctus.</p>
-                                </div>
-
-                                <div class="post-author shop_product_text mt-2 d-flex align-items-center">
-                                    <div class="round me-2"> <i class="fa-solid fa-user"></i></div>
-
-                                    Posted By: <a href=""><span class="vcard author author_name"><span
-                                                class="fn">admin</span></span></a>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col-xl-3 col-lg-4 col-md-6 col-12">
-                        <div class="card" id="shop-hover">
-                            <div class="img_tag_container position-relative">
-                                <a href="">
-                                    <img loading="lazy" src="<?php echo toyshop_img( 'toys_high_resoultion_3.jpg' ); ?>"
-                                        class="rounded-4 card-img-top card-img-scaling-hover " alt="...">
-                                </a>
-                                <div class="entry_categories">
-                                    <a href="" class="bg-custom-primary text-white">
-                                        Top Toys
-                                    </a>
-                                </div>
-                            </div>
-                            <div class="entry-content">
-                                <ul class="entry-meta">
-
-                                    <li class="post-date shop_product_text"><i class="fa-solid fa-calendar "></i>27 Dec,
-                                        2023</li>
-                                </ul>
-
-
-                                <h3 class="entry-title  hover-text-primary"><a
-                                        href="https://www.radiustheme.com/demo/wordpress/themes/toyup/toy-emporium-playful-picks-for-kids-delightful-days/">Toy
-                                        Toy Emporium: Playful Picks for Kids’ Delightful Days</a></h3>
-                                <div class="post-excerpt mt-2">
-                                    <p>Lorem ipsum dolor sit amet construct. Quis vel nunc est aliquam luctus.</p>
-                                </div>
-
-                                <div class="post-author shop_product_text mt-2 d-flex align-items-center">
-                                    <div class="round me-2"> <i class="fa-solid fa-user"></i></div>
-
-                                    Posted By: <a href=""><span class="vcard author author_name"><span
-                                                class="fn">admin</span></span></a>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col-xl-3 col-lg-4 col-md-6 col-12">
-                        <div class="card" id="shop-hover">
-                            <div class="img_tag_container position-relative">
-                                <a href="">
-                                    <img loading="lazy" src="<?php echo toyshop_img( 'kid_play.jpg' ); ?>"
-                                        class="rounded-4 card-img-top card-img-scaling-hover " alt="...">
-                                </a>
-                                <div class="entry_categories">
-                                    <a href="" class="bg-custom-primary text-white">
-                                        Top Toys
-                                    </a>
-                                </div>
-                            </div>
-                            <div class="entry-content">
-                                <ul class="entry-meta">
-
-                                    <li class="post-date shop_product_text"><i class="fa-solid fa-calendar "></i>27 Dec,
-                                        2023</li>
-                                </ul>
-
-
-                                <h3 class="entry-title  hover-text-primary"><a
-                                        href="https://www.radiustheme.com/demo/wordpress/themes/toyup/toy-emporium-playful-picks-for-kids-delightful-days/">Toy
-                                        Toy Emporium: Playful Picks for Kids’ Delightful Days</a></h3>
-                                <div class="post-excerpt mt-2">
-                                    <p>Lorem ipsum dolor sit amet construct. Quis vel nunc est aliquam luctus.</p>
-                                </div>
-
-                                <div class="post-author shop_product_text mt-2 d-flex align-items-center">
-                                    <div class="round me-2"> <i class="fa-solid fa-user"></i></div>
-
-                                    Posted By: <a href=""><span class="vcard author author_name"><span
-                                                class="fn">admin</span></span></a>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
+                    <?php toyshop_home_news(); ?>
                 </div>
             </div>
         </div>
@@ -1033,7 +865,7 @@ get_header();
                     <div class="swiper-slide">
                         <a href="">
                             <div class="img_swiper-container flex-center w-100">
-                                <img loading="lazy" src="<?php echo toyshop_img( 'let' ); ?>'s_party.jpg" class="w-75" alt="">
+                                <img loading="lazy" src="<?php echo toyshop_img( "let's_party.jpg" ); ?>" class="w-75" alt="">
                             </div>
                         </a>
                     </div>

@@ -146,14 +146,7 @@ defined( 'ABSPATH' ) || exit;
                 <div class=" w-100">
                     <div class="icons-flex d-flex justify-content-end w-100 align-items-center">
 
-                        <div class="round hover-bg-white  dark-green-theme  round-border-dark-green">
-
-                            <svg xmlns="http://www.w3.org/2000/svg" width="25" height="25" fill="currentColor"
-                                class="bi bi-heart  text-white" viewBox="0 0 16 16">
-                                <path
-                                    d="m8 2.748-.717-.737C5.6.281 2.514.878 1.4 3.053c-.523 1.023-.641 2.5.314 4.385.92 1.815 2.834 3.989 6.286 6.357 3.452-2.368 5.365-4.542 6.286-6.357.955-1.886.838-3.362.314-4.385C13.486.878 10.4.28 8.717 2.01zM8 15C-7.333 4.868 3.279-3.04 7.824 1.143q.09.083.176.171a3 3 0 0 1 .176-.17C12.72-3.042 23.333 4.867 8 15" />
-                            </svg>
-                        </div>
+                        <a href="<?php echo toyshop_url( 'account' ); ?>" class="round hover-bg-white  dark-green-theme  round-border-dark-green text-decoration-none" aria-label="<?php esc_attr_e( 'My account', 'toyshop' ); ?>"><i class="fa-regular fa-user fa-lg text-white" aria-hidden="true"></i></a>
                         <div class="round hover-bg-white  dark-green-theme  round-border-dark-green position-relative toyshop-cart-toggle" role="button" data-bs-toggle="offcanvas"
                             data-bs-target="#offcanvasExample" aria-controls="offcanvasExample"
                             aria-label="<?php esc_attr_e( 'Open cart', 'toyshop' ); ?>"><svg
@@ -162,13 +155,6 @@ defined( 'ABSPATH' ) || exit;
                                 <path stroke-linecap="round" stroke-linejoin="round"
                                     d="M15.75 10.5V6a3.75 3.75 0 1 0-7.5 0v4.5m11.356-1.993 1.263 12c.07.665-.45 1.243-1.119 1.243H4.25a1.125 1.125 0 0 1-1.12-1.243l1.264-12A1.125 1.125 0 0 1 5.513 7.5h12.974c.576 0 1.059.435 1.119 1.007ZM8.625 10.5a.375.375 0 1 1-.75 0 .375.375 0 0 1 .75 0Zm7.5 0a.375.375 0 1 1-.75 0 .375.375 0 0 1 .75 0Z" />
                             </svg><?php toyshop_cart_count_html(); ?>
-                        </div>
-                        <div class="round hover-bg-white  dark-green-theme  round-border-dark-green"><svg
-                                xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
-                                stroke="currentColor" height="25" width="25" class=" text-white">
-                                <path stroke-linecap="round" stroke-linejoin="round"
-                                    d="M16.023 9.348h4.992v-.001M2.985 19.644v-4.992m0 0h4.992m-4.993 0 3.181 3.183a8.25 8.25 0 0 0 13.803-3.7M4.031 9.865a8.25 8.25 0 0 1 13.803-3.7l3.181 3.182m0-4.991v4.99" />
-                            </svg>
                         </div>
 
 
@@ -230,14 +216,7 @@ defined( 'ABSPATH' ) || exit;
                 <div class=" w-100">
                     <div class="icons-flex d-flex justify-content-end w-100 align-items-center">
 
-                        <div class="round hover-bg-white  dark-green-theme  round-border-dark-green">
-
-                            <svg xmlns="http://www.w3.org/2000/svg" width="25" height="25" fill="currentColor"
-                                class="bi bi-heart  text-white" viewBox="0 0 16 16">
-                                <path
-                                    d="m8 2.748-.717-.737C5.6.281 2.514.878 1.4 3.053c-.523 1.023-.641 2.5.314 4.385.92 1.815 2.834 3.989 6.286 6.357 3.452-2.368 5.365-4.542 6.286-6.357.955-1.886.838-3.362.314-4.385C13.486.878 10.4.28 8.717 2.01zM8 15C-7.333 4.868 3.279-3.04 7.824 1.143q.09.083.176.171a3 3 0 0 1 .176-.17C12.72-3.042 23.333 4.867 8 15" />
-                            </svg>
-                        </div>
+                        <a href="<?php echo toyshop_url( 'account' ); ?>" class="round hover-bg-white  dark-green-theme  round-border-dark-green text-decoration-none" aria-label="<?php esc_attr_e( 'My account', 'toyshop' ); ?>"><i class="fa-regular fa-user fa-lg text-white" aria-hidden="true"></i></a>
                         <div class="round hover-bg-white  dark-green-theme  round-border-dark-green position-relative toyshop-cart-toggle" role="button" data-bs-toggle="offcanvas"
                             data-bs-target="#offcanvasExample" aria-controls="offcanvasExample"
                             aria-label="<?php esc_attr_e( 'Open cart', 'toyshop' ); ?>"><svg
@@ -246,13 +225,6 @@ defined( 'ABSPATH' ) || exit;
                                 <path stroke-linecap="round" stroke-linejoin="round"
                                     d="M15.75 10.5V6a3.75 3.75 0 1 0-7.5 0v4.5m11.356-1.993 1.263 12c.07.665-.45 1.243-1.119 1.243H4.25a1.125 1.125 0 0 1-1.12-1.243l1.264-12A1.125 1.125 0 0 1 5.513 7.5h12.974c.576 0 1.059.435 1.119 1.007ZM8.625 10.5a.375.375 0 1 1-.75 0 .375.375 0 0 1 .75 0Zm7.5 0a.375.375 0 1 1-.75 0 .375.375 0 0 1 .75 0Z" />
                             </svg><?php toyshop_cart_count_html(); ?>
-                        </div>
-                        <div class="round hover-bg-white  dark-green-theme  round-border-dark-green"><svg
-                                xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
-                                stroke="currentColor" height="25" width="25" class=" text-white">
-                                <path stroke-linecap="round" stroke-linejoin="round"
-                                    d="M16.023 9.348h4.992v-.001M2.985 19.644v-4.992m0 0h4.992m-4.993 0 3.181 3.183a8.25 8.25 0 0 0 13.803-3.7M4.031 9.865a8.25 8.25 0 0 1 13.803-3.7l3.181 3.182m0-4.991v4.99" />
-                            </svg>
                         </div>
 
 
@@ -578,14 +550,7 @@ defined( 'ABSPATH' ) || exit;
                             <span id="second_burger_line" class="second"></span>
                             <span id="third_burger_line" class=" third"></span>
                         </div>
-                        <div class="round reappear hover-text-primary round-border-default">
-
-                            <svg xmlns="http://www.w3.org/2000/svg" width="25" height="25" fill="currentColor"
-                                class="bi bi-heart reappear-target" viewBox="0 0 16 16">
-                                <path
-                                    d="m8 2.748-.717-.737C5.6.281 2.514.878 1.4 3.053c-.523 1.023-.641 2.5.314 4.385.92 1.815 2.834 3.989 6.286 6.357 3.452-2.368 5.365-4.542 6.286-6.357.955-1.886.838-3.362.314-4.385C13.486.878 10.4.28 8.717 2.01zM8 15C-7.333 4.868 3.279-3.04 7.824 1.143q.09.083.176.171a3 3 0 0 1 .176-.17C12.72-3.042 23.333 4.867 8 15" />
-                            </svg>
-                        </div>
+                        <a href="<?php echo toyshop_url( 'account' ); ?>" class="round reappear hover-text-primary round-border-default text-decoration-none" aria-label="<?php esc_attr_e( 'My account', 'toyshop' ); ?>"><i class="fa-regular fa-user fa-lg reappear-target" aria-hidden="true"></i></a>
                         <div class="round reappear hover-text-primary round-border-default position-relative toyshop-cart-toggle" role="button" data-bs-toggle="offcanvas"
                             data-bs-target="#offcanvasExample" aria-controls="offcanvasExample"
                             aria-label="<?php esc_attr_e( 'Open cart', 'toyshop' ); ?>"><svg
@@ -594,13 +559,6 @@ defined( 'ABSPATH' ) || exit;
                                 <path stroke-linecap="round" stroke-linejoin="round" class="reappear-target "
                                     d="M15.75 10.5V6a3.75 3.75 0 1 0-7.5 0v4.5m11.356-1.993 1.263 12c.07.665-.45 1.243-1.119 1.243H4.25a1.125 1.125 0 0 1-1.12-1.243l1.264-12A1.125 1.125 0 0 1 5.513 7.5h12.974c.576 0 1.059.435 1.119 1.007ZM8.625 10.5a.375.375 0 1 1-.75 0 .375.375 0 0 1 .75 0Zm7.5 0a.375.375 0 1 1-.75 0 .375.375 0 0 1 .75 0Z" />
                             </svg><?php toyshop_cart_count_html(); ?>
-                        </div>
-                        <div class="round reappear hover-text-primary round-border-default"><svg
-                                xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
-                                stroke="currentColor" height="25" width="25">
-                                <path stroke-linecap="round" class="reappear-target " stroke-linejoin="round"
-                                    d="M16.023 9.348h4.992v-.001M2.985 19.644v-4.992m0 0h4.992m-4.993 0 3.181 3.183a8.25 8.25 0 0 0 13.803-3.7M4.031 9.865a8.25 8.25 0 0 1 13.803-3.7l3.181 3.182m0-4.991v4.99" />
-                            </svg>
                         </div>
                     </div>
                 </div>

@@ -90,15 +90,7 @@ defined( 'ABSPATH' ) || exit;
                             </li>
 
                             <li class="list-group-item border-0" data-footer="lists">
-                                <div class="footer-content hover-text-orange secondary-text">Lorem ipsum dolor<br>
-                                    sit
-                                    amet
-                                    consectetur
-                                    adipisicing
-                                    elit.<br /> Quasi
-                                    fug? Ut aut1em quae, <br />magnam nihil quos
-                                    vero.
-                                </div>
+                                <div class="footer-content hover-text-orange secondary-text">Toys that make kids smile and parents' lives easier,<br>delivered to your door.</div>
                             </li>
                             <li class="list-group-item border-0" data-footer="lists">
                                 <div class="icon-text icon-content-start">

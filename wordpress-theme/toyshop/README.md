@@ -30,6 +30,6 @@ npm run theme:assets  # copy only (when main.css is already compiled)
 | `Shop.html` | `woocommerce/archive-product.php` + `woocommerce/content-product.php` |
 | `product.html` | WooCommerce default single product, wrapped and styled (`css/woocommerce.css`) |
 | `cart.html`, `checkout.html` | WooCommerce Cart / Checkout pages through `page.php` |
-| `contact_1.html` | `page-contact.php` |
+| `contact_1.html` | `page-contact.php`; the contact form and newsletter signup are handled in `inc/forms.php` and saved under **Messages** / **Subscribers** in WP admin |
 
 `products.js` and `filtering.js` are not loaded: WooCommerce now handles the cart and filtering.

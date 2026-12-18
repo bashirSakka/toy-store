@@ -26,12 +26,7 @@ get_header();
             <h2 class="contact-title ">
                 Get In Touch
             </h2>
-            <span class="entry-text stacked-centering">
-                Lorem ipsum dolor. Odit accusamus exercitationem reprehenderit
-                <br>
-                dicta adipisci eligendi earum qui id,
-                eveniet temporibus quisquam a.
-            </span>
+            <span class="entry-text stacked-centering">Have a question about a toy, an order or a delivery?<br>Call, write or drop by: we are happy to help.</span>
         </div>
         <div class="container-fluid mt-5 p-0">
             <div class="container-fluid p-0">
@@ -127,9 +122,7 @@ get_header();
                                 <h2 class="contact-title ">
                                     Open Hours
                                 </h2>
-                                <h6 class=" mb-2 text-muted">Some quick example text to build on the card title
-                                    and make up the bulk
-                                    of the card's content.</h6>
+                                <h6 class=" mb-2 text-muted">Visit the shop or call us during these hours.</h6>
                                 <div class="container-fluid p-0 mt-4">
                                     <ul class="open-hours d-block p-0">
 
@@ -171,43 +164,49 @@ get_header();
                                 <h2 class="contact-title ">
                                     Send Message
                                 </h2>
-                                <h6 class=" mb-2 text-muted">Some quick example text to build on the card title
-                                    and make up the bulk
-                                    of the card's content.</h6>
-                                <div class="container-fluid p-0 mt-3 mb-4">
+                                <h6 class=" mb-2 text-muted"><?php esc_html_e( 'Questions about an order or a toy? Send us a message and we will reply within one business day.', 'toyshop' ); ?></h6>
+                                <form id="contact-form" class="container-fluid p-0 mt-3 mb-4" method="post"
+                                    action="<?php echo esc_url( admin_url( 'admin-post.php' ) ); ?>">
+                                    <input type="hidden" name="action" value="toyshop_contact">
+                                    <?php wp_nonce_field( 'toyshop_contact', 'toyshop_contact_nonce' ); ?>
+                                    <?php // Honeypot for bots; hidden from people and screen readers. ?>
+                                    <div class="d-none" aria-hidden="true">
+                                        <input type="text" name="website" tabindex="-1" autocomplete="off">
+                                    </div>
+
+                                    <?php toyshop_form_notice( 'contact' ); ?>
 
                                     <div class="container-fluid p-0 d-flex gap-5 justify-content-between mb-3">
 
-                                        <input type="Email" class="w-50 form-control input-focus "
-                                            placeholder="Username" aria-label="Username"
-                                            aria-describedby="basic-addon1">
-                                        <input type="Number" class="form-control w-50 input-focus"
-                                            placeholder="Phone Number" aria-label="Username"
-                                            aria-describedby="basic-addon1">
+                                        <input type="text" name="name" required class="w-50 form-control input-focus"
+                                            placeholder="<?php esc_attr_e( 'Your Name', 'toyshop' ); ?>" aria-label="<?php esc_attr_e( 'Your Name', 'toyshop' ); ?>"
+                                            autocomplete="name">
+                                        <input type="tel" name="phone" class="form-control w-50 input-focus"
+                                            placeholder="<?php esc_attr_e( 'Phone Number', 'toyshop' ); ?>" aria-label="<?php esc_attr_e( 'Phone Number', 'toyshop' ); ?>"
+                                            autocomplete="tel">
                                     </div>
 
                                     <div class="container-fluid p-0 d-flex gap-5 justify-content-between mb-3">
 
-                                        <input type="text" class="w-50 form-control input-focus"
-                                            placeholder="Email Address" aria-label="Username"
-                                            aria-describedby="basic-addon1">
-                                        <input type="Number" class="form-control w-50 input-focus" placeholder="Subject"
-                                            aria-label="Username" aria-describedby="basic-addon1">
+                                        <input type="email" name="email" required class="w-50 form-control input-focus"
+                                            placeholder="<?php esc_attr_e( 'Email Address', 'toyshop' ); ?>" aria-label="<?php esc_attr_e( 'Email Address', 'toyshop' ); ?>"
+                                            autocomplete="email">
+                                        <input type="text" name="subject" class="form-control w-50 input-focus"
+                                            placeholder="<?php esc_attr_e( 'Subject', 'toyshop' ); ?>" aria-label="<?php esc_attr_e( 'Subject', 'toyshop' ); ?>">
                                     </div>
 
                                     <div class="input-group mb-4">
 
-                                        <textarea class="form-control" height="120" aria-label="With textarea"
-                                            placeholder="write your comment here"></textarea>
+                                        <textarea name="message" required class="form-control" rows="5"
+                                            aria-label="<?php esc_attr_e( 'Message', 'toyshop' ); ?>"
+                                            placeholder="<?php esc_attr_e( 'Write your message here', 'toyshop' ); ?>"></textarea>
                                     </div>
-                                    <div
-                                        class="slider-button text-white hover-bg-orange d-flex bg-custom-primary align-items-center ">
-                                        <span class=" move-left"> Shop Now</span> <i
-                                            class="fa-solid ms-2 move-right fa-arrow-right"></i>
-                                    </div>
-
-
-                                </div>
+                                    <button type="submit"
+                                        class="slider-button border-0 text-white hover-bg-orange d-flex bg-custom-primary align-items-center ">
+                                        <span class=" move-left"><?php esc_html_e( 'Send Message', 'toyshop' ); ?></span> <i
+                                            class="fa-solid ms-2 move-right fa-arrow-right" aria-hidden="true"></i>
+                                    </button>
+                                </form>
                             </div>
                         </div>
                     </div>
@@ -245,17 +244,8 @@ get_header();
                         </div>
                     </div>
                 </div>
-                <div class="col-lg-6 col-12 flex-center">
-                    <div class="input-group mb-3 position-relative">
-                        <input type="email" class="form-control subscirbe_input rounded-5 bg-transparent"
-                            placeholder="Your Email Address" aria-label="Recipient's username"
-                            aria-describedby="button-addon2">
-                        <button
-                            class="btn bg-custom-primary subscribe_btn text-white hover-bg-orange  rounded-5 position-absolute"
-                            type="button" id="button-addon2">Subscribe
-                            Now</button>
-                    </div>
-
+                <div class="col-lg-6 col-12 flex-center flex-column" id="newsletter">
+                    <?php toyshop_newsletter_form(); ?>
                 </div>
             </div>
         </div>
