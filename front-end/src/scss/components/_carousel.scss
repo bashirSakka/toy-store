@@ -3,19 +3,14 @@
 @use '../global/variables'as *;
 @use '../utilities/helpers'as *;
 .carousel-bg {
-    background-color: orange !important;
     position: relative;
- 
-    border-radius: 50px;
 }
 
 .slide-show {
     display: none;
 }
 
-.carousel-inner {
-    border-radius: 50px;
-}
+
 .round-carousel {
     cursor: pointer;
     position: absolute;
@@ -148,4 +143,69 @@
 .prev-carousel {
     opacity: 0;
     transition: transform 0.3s ease, opacity 0.3s ease;
+}
+.carousel_img_bg{
+
+@include round(400px);
+background-color: rgba(0, 0, 0, 0.168);
+
+}
+.carousel-animation{
+    width: 76px;
+    height: 93px;
+}
+.rocket{
+     right: -8px;
+    top: 27%;
+    transform: rotate(45deg);
+        animation: left-right 3.5s infinite alternate ease-in-out;
+}
+.helicopter{
+    left: -8px;
+    top: 27%;
+    animation: left-right 3.5s infinite alternate ease-in-out;
+}
+@keyframes left-right {
+  0%   { transform: translateX(0); }
+  50%  { transform: translateX(10%); }
+  100% { transform: translateX(0); }
+}
+.top-right-star_carousel{
+    color: #FFD43B;font-size:30px;
+    opacity: 0.7;
+    transform: rotate(340deg);
+   text-shadow: 1px 1px 3px #FFD43B, 0 0 25px #FFD43B, 0 0 5px #FFD43B;
+}
+.top-right-Star_bg{
+    top: 0;
+    right: 90px;
+
+}
+.top-left-Star_bg{
+    top: 11%;
+    left: 12%;
+}
+.top-left-star_carousel{
+    color: #FFD43B;font-size:30px;
+    opacity: 0.7;
+    transform: rotate(340deg);
+   text-shadow: 1px 1px 3px #FFD43B, 0 0 25px #FFD43B, 0 0 5px #FFD43B;
+}
+.bottom-left-Star_bg{
+      left: -3%;
+    bottom: 20%;
+
+}
+.bottom-left-star_carousel{
+    color: #FFD43B;font-size:60px;
+    opacity: 0.8;
+    transform: rotate(11deg);
+   text-shadow: 1px 2px 3px #FFD43B, 0 0 25px #FFD43B, 0 0 5px #FFD43B;
+}
+
+
+
+.slide-wrapper {
+  border-radius: 18px;
+  overflow: hidden;
 }

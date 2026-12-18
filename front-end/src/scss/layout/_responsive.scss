@@ -15,14 +15,23 @@
 
     .new-header {
         background-color: #ffffff;
-        display: grid;
-        grid-template-columns: 1fr 1fr;
+   
         padding: 10px 12px;
-        justify-content: center;
-        align-items: center;
-        width: 100%;
+
+       
   
         z-index: 1223;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 12px;
+    }
+
+    .new-header > img {
+        max-width: 140px;
+        height: auto;
+        flex-shrink: 1;
+        min-width: 0;
     }
 
     .new-header .toy-logo {
@@ -79,7 +88,9 @@
     .new-header {
         display: none;
     }
-
+    .new-header-container{
+        display: none;
+    }
     .sticky-header {
         top: 0;
 

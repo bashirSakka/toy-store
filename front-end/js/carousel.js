@@ -1,58 +1,24 @@
-import { navBtnEffect_Enter, navBtnEffect_Leave } from "./modules/effects.js";
+// Slide the prev/next arrows in when the mouse is over the hero carousel.
+// Only the home page has this carousel, so do nothing on other pages.
+// No import/export: the WordPress theme loads this as a classic script, where an
+// `import` statement is a syntax error.
+(() => {
+  const carousel = document.querySelector(".carousel");
+  const nextBtn = document.querySelector(".next-carousel");
+  const prevBtn = document.querySelector(".prev-carousel");
+  if (!carousel || !nextBtn || !prevBtn) return;
 
-const carousel = document.querySelector(".carousel");
-const nextBtn = document.querySelector(".next-carousel");
-const prevBtn = document.querySelector(".prev-carousel");
+  const show = (on) => {
+    nextBtn.style.transform = on ? "translateX(12px)" : "translateX(30px)";
+    prevBtn.style.transform = on ? "translateX(-12px)" : "translateX(-30px)";
+    nextBtn.style.opacity = prevBtn.style.opacity = on ? "1" : "0";
+  };
 
-carousel.addEventListener("mouseenter", () => {
-  navBtnEffect_Enter(nextBtn, prevBtn);
-});
-
-carousel.addEventListener("mouseleave", () => {
-  navBtnEffect_Leave(nextBtn, prevBtn);
-});
-
-let slideIndex = 1;
-showSlides(slideIndex);
-
-// Next/previous controls
-function plusSlides(n) {
-  showSlides((slideIndex += n));
-}
-
-// Thumbnail image controls
-function currentSlide(n) {
-  showSlides((slideIndex = n));
-}
-
-function showSlides(n) {
-  let i;
-  let slides = document.getElementsByClassName("mySlides");
-  let dots = document.getElementsByClassName("dot");
-  if (n > slides.length) {
-    slideIndex = 1;
-  }
-  if (n < 1) {
-    slideIndex = slides.length;
-  }
-  for (i = 0; i < slides.length; i++) {
-    slides[i].style.display = "none";
-  }
-  for (i = 0; i < dots.length; i++) {
-    dots[i].className = dots[i].className.replace(" active", "");
-  }
-  slides[slideIndex - 1].style.display = "block";
-  dots[slideIndex - 1].className += " active";
-}
-
-// .carousel:hover .next-carousel {
-//     transform: translate(25px);
-//     opacity: 1;
-
-// }
-
-// .carousel:hover .prev-carousel {
-//     transform: translate(-25px);
-//     opacity: 1;
-
-// }
+  carousel.addEventListener("mouseenter", () => show(true));
+  carousel.addEventListener("mouseleave", () => show(false));
+  // Keyboard users tabbing into the carousel need to see the arrows too.
+  carousel.addEventListener("focusin", () => show(true));
+  carousel.addEventListener("focusout", (e) => {
+    if (!carousel.contains(e.relatedTarget)) show(false);
+  });
+})();
