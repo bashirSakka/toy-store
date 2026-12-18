@@ -1,0 +1,9 @@
+# Local dev credentials
+local-wp-credentials.txt
+
+# Dependencies (rebuilt by npm install)
+node_modules/
+
+# Local editor / tool settings
+.claude/
+.vscode/c_cpp_properties.json

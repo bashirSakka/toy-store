@@ -1,0 +1,15 @@
+/*
+Theme Name: Toy Shop
+Description: WooCommerce theme for the Toy Shop, built from the static front-end in /front-end.
+Version: 0.1.0
+Requires at least: 6.4
+Requires PHP: 8.0
+Text Domain: toyshop
+WC requires at least: 8.0
+*/
+
+/*
+ * The real styles live in assets/css/main.css (compiled from front-end/src/main.scss)
+ * and assets/css/woocommerce.css (WooCommerce-specific tweaks).
+ * Run `npm run theme:assets` from the repo root to refresh assets/.
+ */

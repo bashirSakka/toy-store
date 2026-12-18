@@ -3,8 +3,8 @@
 @use '../global/variables'as *;
 
 .cart-state {
-    @include flex(center,center,column);
-    padding: 20px;
+
+
     height: 560px;
     gap: 10px;
 }
@@ -34,7 +34,7 @@
 .go-coupon {
     height: 45px;
     margin: 0;
-    width: 97px;
+    // width: 97px;
     background-color: var(--primary-color);
     color: rgb(255, 255, 255);
     border-radius: 5px;
@@ -64,11 +64,8 @@
     transition: 0.2s;
 }
 
-.side-shop {
-    max-width: 89%;
-    margin: 0 auto;
 
-}
+
 
 .spacing-bottom {
     margin: 0 80px;
@@ -77,4 +74,33 @@
 .items-bought-cart {
     height: 133px;
     width: 318px;
+}
+.burger-side-menu{
+  height: 100%;
+width: 0 !important;
+  z-index: 999;
+overflow: hidden;
+  left: 0;
+background-color: white;
+
+  transition: 0.5s;
+ 
+    
+}
+.show_side_menu{
+    width: 100% !important;
+  
+}
+.side-menu-content{
+    display: block !important;
+}
+.side_drop_menu {
+    
+  max-height: 0;
+  overflow: hidden;         /* hide content when collapsed */
+  transition: max-height 0.7s ease-in-out;
+}
+
+.side_drop_menu.display-block {
+  max-height: 500px;        /* big enough to fit the content */
 }
