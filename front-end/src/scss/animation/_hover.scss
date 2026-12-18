@@ -22,13 +22,37 @@
      transition: 0.3s !important;
      color: white !important;
 }
+.hover-text-orange:hover{
+   color:$hover-color !important;
+   cursor: pointer;
+     transition: 0.3s !important;
+  
+}
 
+.hover-bg-white{
+    &:hover{
+background-color: #f1f1f1;
+    color:  $primary-color;
+    border: 1px solid $primary-color;
+      path{
+        color: $primary-color;
+    }
+    }
+  
+    
+}
 
-
-.hover-text-primary:hover {
-    color: $primary-color;
+.hover-text-primary {
+    &:hover{
+        color: $primary-color;
     cursor: pointer;
     transition: 0.2s;
+    path .path_hover{
+        color: $primary-color;
+    }
+    }
+
+    
 }
 .hover-bg-primary:hover {
     background-color: $primary-color !important;
@@ -168,6 +192,9 @@
 .btn-effect:hover .move-left, .btn-effect:hover .move-right{
     color: #ffffff !important;
 
+}
+.btn-effect{
+    animation:var(--animation-name) ;
 }
 
  .btn-effect:hover span,  .btn-effect:hover .move-right{

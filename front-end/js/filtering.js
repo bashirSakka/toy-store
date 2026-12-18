@@ -1,76 +1,31 @@
-let allItems = document.querySelector("ul li[data-pType='allItems']");
-let inToys = document.querySelector("ul li[data-pType='inToys']");
-let eduToys = document.querySelector("ul li[data-pType='eduToys']");
-let dolls = document.querySelector("ul li[data-pType='dolls']");
+// Product filter tabs (All / Interactive / Educational / Dolls).
+// Only pages that have the tabs get the click handlers; elsewhere this does nothing.
+let filterTabs = document.querySelectorAll(
+  "ul li[data-pType='allItems'], ul li[data-pType='inToys'], ul li[data-pType='eduToys'], ul li[data-pType='dolls']"
+);
 let products = document.querySelectorAll("div[data-filter='products']");
 
-allItems.addEventListener("click", (e) => {
-  navArrowsDisplay(allItems);
+filterTabs.forEach((tab) => {
+  tab.addEventListener("click", () => {
+    let type = tab.dataset.ptype;
+    navArrowsDisplay(type);
 
-  products.forEach((p) => {
-    p.style.display = "none";
-  });
-
-  products.forEach((p) => {
-    p.style.display = "flex";
-  });
-});
-
-inToys.addEventListener("click", (e) => {
-  navArrowsDisplay(inToys);
-
-  products.forEach((p) => {
-    p.style.display = "none";
-  });
-
-  products.forEach((p) => {
-    p.classList.contains(e.currentTarget.dataset.ptype)
-      ? (p.style.display = "flex")
-      : (p.style.display = "none");
+    products.forEach((p) => {
+      p.style.display =
+        type === "allItems" || p.classList.contains(type) ? "flex" : "none";
+    });
   });
 });
 
-eduToys.addEventListener("click", (e) => {
-  navArrowsDisplay(eduToys);
-  products.forEach((p) => {
-    p.style.display = "none";
+// Disable the slider arrows when the filtered list fits without scrolling.
+function navArrowsDisplay(type) {
+  let visibleCount = Array.from(products).filter(
+    (p) => type === "allItems" || p.classList.contains(type)
+  ).length;
+
+  document.querySelectorAll(".rt-arrow, .lt-arrow").forEach((arrow) => {
+    arrow.classList.toggle("disabled", visibleCount <= 5);
   });
-
-  products.forEach((p) => {
-    p.classList.contains(e.currentTarget.dataset.ptype)
-      ? (p.style.display = "flex")
-      : (p.style.display = "none");
-  });
-});
-
-dolls.addEventListener("click", (e) => {
-  navArrowsDisplay(dolls);
-  products.forEach((p) => {
-    p.style.display = "none";
-  });
-
-  products.forEach((p) => {
-    p.classList.contains(e.currentTarget.dataset.ptype)
-      ? (p.style.display = "flex")
-      : (p.style.display = "none");
-  });
-});
-
-function navArrowsDisplay(filterType) {
-  // Find all visible products
-  let visibleProducts = Array.from(products).filter((p) =>
-    filterType.dataset.ptype === "allItems"
-      ? true // show all
-      : p.classList.contains(filterType.dataset.ptype)
-  );
-
-  if (visibleProducts.length <= 5) {
-    document.querySelector(".rt-arrow").classList.add("disabled");
-    document.querySelector(".lt-arrow").classList.add("disabled");
-  } else {
-    document.querySelector(".rt-arrow").classList.remove("disabled");
-    document.querySelector(".lt-arrow").classList.remove("disabled");
-  }
 }
 
 let ulFilter = document.querySelectorAll("#shop-hover");
@@ -82,7 +37,7 @@ ulFilter.forEach((ul) => {
     let eye = ul.querySelector("li[data-filter='eye']");
     let btn = ul.querySelector("#filter-transition");
     let card = ul.querySelector(".card-body");
-    if (compare && eye) {
+    if (compare && eye && btn && card) {
       eye.style.transform = "translateY(10px)";
       eye.style.opacity = "0";
       compare.style.transform = "translateY(10px)";
@@ -102,8 +57,8 @@ ulFilter.forEach((ul) => {
     let eye = ul.querySelector("li[data-filter='eye']");
     let btn = ul.querySelector("#filter-transition");
     let card = ul.querySelector(".card-body");
-    if (compare && eye) {
-      eye.style.bottom = "translateY(0)";
+    if (compare && eye && btn && card) {
+      eye.style.transform = "translateY(0)";
       eye.style.opacity = "1";
       compare.style.transform = "translateY(0)";
       compare.style.opacity = "1";

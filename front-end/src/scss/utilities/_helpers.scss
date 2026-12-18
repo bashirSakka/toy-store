@@ -56,9 +56,7 @@
 h2 {
     font-size: 36px;
 }
-.bg-custom-primary {
-    background-color: $primary-color !important;
-}
+
 .text-custom-primary {
     color: $primary-color !important;
 }
@@ -104,6 +102,13 @@ h2 {
 
 
     @include round(45px);
+    cursor: pointer;
+}
+.round-30{
+       @extend %center-items;
+
+
+    @include round(30px);
     cursor: pointer;
 }
 .round-60{
@@ -172,7 +177,7 @@ h2 {
     position: absolute;
     background-color: $primary-color;
     border-radius: 50px;
-  animation: var(--animation-name, none) 0.45s ease-in-out forwards;
+  animation: var(--animation-name,none) 0.45s ease-in-out forwards;
 
  
     transition: 0.3s;
@@ -339,5 +344,8 @@ h2 {
     opacity: 0.9;
     background-size: 30px;
   
+}
+.cart-round{
+    @include round(24px);
 }
 

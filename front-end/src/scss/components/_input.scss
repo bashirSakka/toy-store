@@ -52,6 +52,7 @@ input[type="range"]::-webkit-slider-thumb {
     margin-left: 1.5px;
     /* Adjust width as needed */
     border: none;
+    border-radius: inherit;
     height: 45px;
     outline: none;
     text-align: left;
@@ -106,12 +107,12 @@ input[type="range"]::-webkit-slider-thumb {
     color: #ffffff;
 
 }
-.count-products input:focus{
+.counter:focus{
 outline: none;
 }
 /* Chrome, Edge, Safari, Opera */
-.count-products input::-webkit-outer-spin-button,
-.count-products input::-webkit-inner-spin-button {
+.counter::-webkit-outer-spin-button,
+ .counter::-webkit-inner-spin-button {
   -webkit-appearance: none;
   margin: 0;
 }

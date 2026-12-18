@@ -1,7 +1,6 @@
 @use '../global/mixins' as *;
 @use '../global/variables' as *;
 @use '../utilities/helpers' as *;
-
 .search-tools {
     @include flex(flex-end);
     flex-wrap: wrap;
@@ -83,11 +82,20 @@ align-items: center;
     color: #001430;
 }
 
+.checked_star{
+    color: orange;
+}
+
+.unchecked_star{
+    color:rgb(204, 204, 204);
+}
+
 .phone {
 
-    border-radius: 50px;
-    border: 1.5px dashed $primary-color;
-    background-color: rgb(231, 255, 253);
+    border-radius: 50px ;
+
+    border: 1.5px dotted white;
+    background-color: #EDFBFA;
     height: 60px;
 }
 .entry-title{
@@ -242,7 +250,7 @@ color: white !important;
 }
 
 body {
-
+font-family: "Baloo 2";
  margin: 0;
     padding: 0;
 }
@@ -252,10 +260,45 @@ body {
 .shop-bg-red{
      background-color:$shop-red;
 }
-
+.bg-custom-primary {
+    background-color: $primary-color !important;
+}
+.bg-custom-orange {
+    background-color: $hover-color !important;
+}
 .border-radius-50{
     border-radius: 50PX;
 }
+.border-radius-18{
+    border-radius: 18PX;
+}
+.border-radius-12{
+    border-radius: 12PX;
+}
+
+.shop-status-bg{
+ background-color:$shop-status-color;
+}
+
+.shop-status-border{
+ border:1px solid $shop-status-border;
+}
+
+.cash-upon-delivery{
+    background-color: #dcd7e2;
+    color: #515151;
+    position: relative;
+}
+.cash-upon-delivery:before{
+    content: " ";
+      border-width: 22px;
+    top: -40px;
+    left: 42px;
+    border-color: transparent transparent #dcd7e2 transparent;
+    position: absolute;
+    border-style: solid;
+}
+
 .selected-btn{
     color: white !important;
     background-color: $primary-color;
@@ -344,6 +387,11 @@ label {
     font-size: 16px;
 }
 
+.shop-secondary-text{
+    color: $secondary-color;
+}
+
+
 .rt-title {
     position: relative;
     font-size: 19px;
@@ -357,7 +405,7 @@ h3,
 h4,
 h5,
 h6 {
-    font-family: 'Baloo 2', sans-serif;
+    font-family: 'Baloo 2', 'sans-serif';
     font-weight: 600;
     margin: 0 0 20px;
     color: #001430;
@@ -377,11 +425,7 @@ ul li {
     transition: 0.2s;
 }
 
-ul:not(ul[data-filter="pop-up"]),
-ul[data-filter="centering"] {
-    display: flex;
-    cursor: pointer;
-}
+
 
 #filter-items {
     align-items: center;
@@ -394,6 +438,11 @@ ul[data-filter="centering"] {
 
 .footer-img {
     width: 200px;
+}
+
+.search_found{
+    background-color: #0073aa;
+    color: white;
 }
 
 .cloud-img-wrapper .star-img {
@@ -440,15 +489,36 @@ ul[data-filter="centering"] {
     opacity: 1;
 }
 
-.card {
+.box-shadow {
     box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1), 0 1px 3px rgba(0, 0, 0, 0.06);
 }
-
+.shop-grey-text{
+    color:$shop-color;
+}
 .disabled {
     pointer-events: none;
     opacity: 0.5;
 }
+#has_coupon {
+  max-height: 500px; /* big enough to fit content */
+  overflow: hidden;
+  transition: max-height 2s ease;
+}
 
+#has_coupon.closed {
+  max-height: 0;
+}
+.view_cart{
+    position: relative;
+}
+.view_cart::before{
+content: ' ';
+position: absolute;
+height: 2px;
+width: 100%;
+background-color: #001430;
+bottom: 0;
+}
 .btn-shadow {
     box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1), 0 1px 3px rgba(0, 0, 0, 0.06);
 }
@@ -492,7 +562,7 @@ transition: 0.4s;
     right: 0;
     opacity: 0.4;
     width: 80px;
-    background-image: url("../../../images/umbrella-removebg-preview.png");
+    background-image: url("../../../images/umbrella-removebg-preview.webp");
     height: 80px;
     background-size: cover;
 }
@@ -508,11 +578,11 @@ div[data-filter="products"]{
 }
 .clouds{
     
-    background-image: url("/images/cloud-removebg-preview.png");
+    background-image: url("../../../images/cloud-removebg-preview.webp");
 }
 .land{
 
-    background-image: url("/images/grassGreen-removebg-preview.png");
+    background-image: url("../../../images/grassGreen-removebg-preview.webp");
   height: 300px !important;
 
 }
@@ -620,12 +690,67 @@ textarea{
     .fade{
         animation-name: none !important;
     }
-    .bar-2{
-        display: none;
-    }
-    .bar-1{
-        transform-origin:left center ;
-    }
-    .bar-3{
-        transform-origin:left center ;
-    }
+.menu-btn {
+  cursor: pointer;
+  display: inline-block;
+}
+
+.icon .bar {
+  transition: all 0.3s ease;
+  transform-origin: center;
+}
+
+/* When active → turn into X */
+.bar-1 {
+  transform: rotate(45deg) ;
+  top:20px !important;
+}
+ .bar-2 {
+  opacity: 0;
+}
+.bar-3 {
+  transform: rotate(-45deg) ;
+  top:20px !important;
+}
+.menu-btn{
+    position: relative;
+}
+.menu-btn span{
+width: 70%;
+position: absolute;
+background-color: $shop-dark-bg;    
+height: 2px;
+transition: 0.2s;
+} 
+.menu-btn .first{
+top: 12px;
+} 
+.menu-btn span:nth-child(2){
+top: 20px;
+transform-origin: left center;
+transform: scaleX(0.7);
+} 
+.menu-btn .third{
+top: 28px;
+} 
+.shop-primary-text{
+    color: $primary-color;
+}
+// .shop-white-bg
+// .menu-btn .bar-1{
+//     top: 20px;
+//     transform: rotate(45deg);
+// }
+// .menu-btn .bar-2{
+// opacity: 0;
+// }
+// .menu-btn .bar-3{
+// top: 20px;
+// transform: rotate(-45deg);
+// }
+
+/* Stop stray row gutters and edge arrows from causing sideways scrolling (clip keeps position: sticky working) */
+html,
+body {
+    overflow-x: clip;
+}

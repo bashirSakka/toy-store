@@ -1,0 +1,34 @@
+@use '../global/variables' as *;
+
+// Star icons used to carry style="color: #FFD43B" inline (166 times on the home page).
+.text-star {
+    color: #FFD43B;
+}
+
+// Images now carry width/height attributes so the browser can reserve space before
+// they load (no layout shift). :where() keeps specificity at zero, so any existing
+// rule that sizes an image still wins and the aspect ratio is kept.
+:where(img[width][height]) {
+    width: auto;
+    height: auto;
+}
+
+// A visible keyboard focus ring. Mouse clicks don't trigger :focus-visible,
+// so this doesn't change how the site looks for pointer users.
+:where(a, button, input, select, textarea, summary, [role="button"], [tabindex]):focus-visible {
+    outline: 3px solid $hover-color;
+    outline-offset: 2px;
+}
+
+// Respect the OS "reduce motion" setting: the site runs many looping
+// decorative animations (clouds, balloons, stars, carousel effects).
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+    }
+}

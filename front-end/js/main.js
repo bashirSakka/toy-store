@@ -1,172 +1,234 @@
-let toTop = document.getElementById("ScrollUp");
-let filtered_items = document.getElementById("filter-items");
-let lists = document.querySelectorAll("ul li[data-footer='lists']");
+// Shared site behaviour: header, burger menu, back-to-top, dropdowns and hover effects.
+// Loaded as an ES module by the static pages and as a classic script by the
+// WordPress theme, so it must not use import/export and must not leak globals.
+(() => {
+  "use strict";
 
-if (toTop) {
-  window.onscroll = function () {
-    if (window.scrollY >= 400) {
-      toTop.style.marginRight = "20px";
-      toTop.style.display = "flex";
-      toTop.style.justifyContent = "center";
-      toTop.style.alignItems = "center";
-    } else {
-      toTop.style.marginRight = "-200px";
-    }
-  };
+  const prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
-  toTop.onclick = function () {
-    window.scrollTo(0, 0);
-  };
-}
-
-if (document.getElementById("main")) {
-  document.addEventListener("DOMContentLoaded", function () {
-    window.addEventListener("scroll", function () {
-      const element = document.getElementById("fixed");
-      const scrollPosition = window.scrollY;
-
-      if (scrollPosition > 156) {
-        element.classList.add("fixed-header");
-        document.getElementById("main").style.marginTop = "100px";
-      } else {
-        element.classList.remove("fixed-header");
-        document.getElementById("main").style.marginTop = "0px";
+  // Let non-button elements that act as buttons (role="button") work with Enter/Space.
+  function onActivate(el, handler) {
+    el.addEventListener("click", handler);
+    el.addEventListener("keydown", (e) => {
+      if (e.key === "Enter" || e.key === " ") {
+        e.preventDefault();
+        handler(e);
       }
     });
+  }
+
+  // ---- Burger menu ---------------------------------------------------------
+  const menu = document.querySelector(".menu-btn");
+  if (menu) {
+    onActivate(menu, () => {
+      menu.querySelector("#first_burger_line")?.classList.toggle("bar-1");
+      menu.querySelector("#second_burger_line")?.classList.toggle("bar-2");
+      menu.querySelector("#third_burger_line")?.classList.toggle("bar-3");
+      const sideMenu = document.querySelector(".burger-side-menu");
+      const open = sideMenu ? sideMenu.classList.toggle("show_side_menu") : false;
+      menu.setAttribute("aria-expanded", String(open));
+      menu.setAttribute("aria-label", open ? "Close menu" : "Open menu");
+      document.querySelectorAll(".side-menu-title").forEach((s) => {
+        s.classList.toggle("side-menu-content");
+      });
+    });
+  }
+
+  // ---- Side menu sub-lists (+ / − toggles) --------------------------------
+  function createToggle(expanded) {
+    const i = document.createElement("i");
+    i.classList.add(
+      "fa-solid",
+      "fa-lg",
+      "side_drop_down",
+      "shop-primary-text",
+      expanded ? "fa-circle-minus" : "fa-circle-plus",
+    );
+    i.setAttribute("role", "button");
+    i.setAttribute("tabindex", "0");
+    i.setAttribute("aria-expanded", String(expanded));
+    i.setAttribute("aria-label", expanded ? "Collapse section" : "Expand section");
+    onActivate(i, (e) => {
+      const subMenu = i.parentElement.nextElementSibling;
+      if (subMenu) subMenu.classList.toggle("display-block", !expanded);
+      const next = createToggle(!expanded);
+      e.currentTarget.replaceWith(next);
+      next.focus();
+    });
+    return i;
+  }
+
+  document.querySelectorAll(".side_drop_down").forEach((btn) => {
+    btn.replaceWith(createToggle(false));
   });
-}
 
-function showItems() {
-  document.getElementById("myDropdown").classList.toggle("show");
-}
+  // ---- Scroll: sticky header + back-to-top --------------------------------
+  // One passive listener, throttled to one update per animation frame, that only
+  // touches the DOM when the state actually changes.
+  const toTop = document.getElementById("ScrollUp");
+  const header = document.getElementById("fixed");
+  const main = document.getElementById("main");
+  const headerThreshold = main ? 156 : 92;
+  let headerFixed = null;
+  let toTopShown = null;
+  let ticking = false;
 
-// Close the dropdown menu if the user clicks outside of it
-window.onclick = function (event) {
-  if (!event.target.matches(".dropbtn")) {
-    var dropdowns = document.getElementsByClassName("dropdown-content");
-    var i;
-    for (i = 0; i < dropdowns.length; i++) {
-      var openDropdown = dropdowns[i];
-      if (openDropdown.classList.contains("show")) {
-        openDropdown.classList.remove("show");
+  if (toTop) {
+    toTop.style.display = "flex";
+    toTop.style.justifyContent = "center";
+    toTop.style.alignItems = "center";
+  }
+
+  function updateOnScroll() {
+    ticking = false;
+    const y = window.scrollY;
+
+    if (header) {
+      const fixed = main ? y > headerThreshold : y >= headerThreshold;
+      if (fixed !== headerFixed) {
+        headerFixed = fixed;
+        header.classList.toggle("fixed-header", fixed);
+        if (main) main.style.marginTop = fixed ? "100px" : "0px";
+      }
+    }
+
+    if (toTop) {
+      const show = y >= 400;
+      if (show !== toTopShown) {
+        toTopShown = show;
+        toTop.style.marginRight = show ? "20px" : "-200px";
       }
     }
   }
-};
 
-document.addEventListener("DOMContentLoaded", function () {
-  window.addEventListener("scroll", function () {
-    const element = document.getElementById("fixed");
-    const scrollPosition = window.scrollY;
+  window.addEventListener(
+    "scroll",
+    () => {
+      if (!ticking) {
+        ticking = true;
+        requestAnimationFrame(updateOnScroll);
+      }
+    },
+    { passive: true },
+  );
+  updateOnScroll();
 
-    if (scrollPosition >= 92) {
-      element.classList.add("fixed-header");
-    } else {
-      element.classList.remove("fixed-header");
+  if (toTop) {
+    toTop.setAttribute("role", "button");
+    toTop.setAttribute("tabindex", "0");
+    toTop.setAttribute("aria-label", "Back to top");
+    onActivate(toTop, () => {
+      window.scrollTo({ top: 0, behavior: prefersReducedMotion ? "auto" : "smooth" });
+    });
+  }
+
+  // ---- Sorting dropdown (Shop page) ---------------------------------------
+  const drp = document.querySelector(".show-toys-drp");
+  const drpContent = document.getElementById("myDropdown");
+  if (drp && drpContent) {
+    drp.addEventListener("click", (ev) => {
+      ev.stopPropagation();
+      drpContent.classList.toggle("show_sorting");
+    });
+  }
+
+  // Close open dropdowns when clicking anywhere else.
+  window.addEventListener("click", (event) => {
+    if (drp && drpContent && !drp.contains(event.target) && !drpContent.contains(event.target)) {
+      drpContent.classList.remove("show_sorting");
+    }
+    if (!event.target.matches(".dropbtn")) {
+      document.querySelectorAll(".dropdown-content.show").forEach((d) => d.classList.remove("show"));
     }
   });
-});
 
-// import { navBtnEffect_Enter, navBtnEffect_Leave } from "./modules/effects.js";
-function navBtnEffect_Enter(nextBtn, prevBtn) {
-  nextBtn.style.transform = "translateX(12px)";
-  nextBtn.style.opacity = "1";
+  // ---- Slider arrow reveal on hover ---------------------------------------
+  function navBtnEffectEnter(nextBtn, prevBtn) {
+    if (!nextBtn || !prevBtn) return;
+    nextBtn.style.transform = "translateX(12px)";
+    nextBtn.style.opacity = "1";
+    prevBtn.style.transform = "translateX(-12px)";
+    prevBtn.style.opacity = "1";
+  }
+  function navBtnEffectLeave(nextBtn, prevBtn) {
+    if (!nextBtn || !prevBtn) return;
+    nextBtn.style.transform = "translateX(30px)";
+    nextBtn.style.opacity = "0";
+    prevBtn.style.transform = "translateX(-30px)";
+    prevBtn.style.opacity = "0";
+  }
 
-  prevBtn.style.transform = "translateX(-12px)";
-  prevBtn.style.opacity = "1";
-}
-function navBtnEffect_Leave(nextBtn, prevBtn) {
-  nextBtn.style.transform = "translateX(30px)";
-  nextBtn.style.opacity = "0";
-
-  prevBtn.style.transform = "translateX(-30px)";
-  prevBtn.style.opacity = "0";
-}
-let slide_category_container = document.querySelectorAll(".container-category");
-let slider = document.querySelectorAll(".category-slide .swiper-slide");
-
-console.log(slide_category_container);
-slide_category_container.forEach((slide) => {
-  slide.addEventListener("mouseenter", () => {
-    let max = slide.closest(".max");
-    let prevBtn = max.querySelector(".cat-prev");
-    let afterBtn = max.querySelector(".cat-after");
-
-    navBtnEffect_Enter(afterBtn, prevBtn);
+  document.querySelectorAll(".container-category").forEach((slide) => {
+    const max = slide.closest(".max");
+    if (!max) return;
+    const prevBtn = max.querySelector(".cat-prev");
+    const afterBtn = max.querySelector(".cat-after");
+    slide.addEventListener("mouseenter", () => navBtnEffectEnter(afterBtn, prevBtn));
+    slide.addEventListener("mouseleave", () => navBtnEffectLeave(afterBtn, prevBtn));
   });
 
-  slide.addEventListener("mouseleave", () => {
-    let max = slide.closest(".max");
-    let prevBtn = max.querySelector(".cat-prev");
-    let afterBtn = max.querySelector(".cat-after");
-    navBtnEffect_Leave(afterBtn, prevBtn);
-  });
-});
-
-let btn_effect = document.querySelectorAll(".btn-effect");
-btn_effect.forEach((btn) => {
-  btn.addEventListener("mouseenter", (e) => {
-    e.currentTarget.style.setProperty("--animation-name", "btn-effect-enter");
+  // ---- Button fill animation ----------------------------------------------
+  document.querySelectorAll(".btn-effect").forEach((btn) => {
+    btn.addEventListener("mouseenter", () => btn.style.setProperty("--animation-name", "btn-effect-enter"));
+    btn.addEventListener("mouseleave", () => btn.style.setProperty("--animation-name", "btn-effect-leave"));
   });
 
-  btn.addEventListener("mouseleave", (e) => {
-    e.currentTarget.style.setProperty("--animation-name", "btn-effect-leave");
-  });
-});
-let img_toggle = document.querySelectorAll("div[data-hover='img_toggle']");
-const hoverMap = {
-  "/images/slide-game.png": "../../images/guitar-outdoor-removebg-preview.png",
-  "/images/swimming-tyre-removebg-preview.png":
-    "../../images/building-removebg-preview.png",
-  "/images/larger-slide.png": "/images/kids_building_toys-removebg-preview.png",
-  "/images/kitchen-toys-removebg-preview.png":
-    "/images/parade-cows-removebg-preview.png",
-  "/images/blue-lego-car-removebg-preview.png":
-    "/images/green-lego-car-removebg-preview.png",
-};
+  // ---- Image swap on hover ------------------------------------------------
+  // Keyed by file name so it works for both the static pages (../../images/x.png)
+  // and the WordPress theme (full https://…/assets/images/x.png URLs).
+  const hoverMap = {
+    "slide-game.png": "guitar-outdoor-removebg-preview.png",
+    "swimming-tyre-removebg-preview.png": "building-removebg-preview.png",
+    "larger-slide.png": "kids_building_toys-removebg-preview.png",
+    "kitchen-toys-removebg-preview.png": "parade-cows-removebg-preview.png",
+    "blue-lego-car-removebg-preview.png": "green-lego-car-removebg-preview.png",
+  };
 
-img_toggle.forEach((div) => {
-  div.addEventListener("mouseenter", () => {
-    let img = div.querySelector("img");
-    let originalUrl = img.getAttribute("src");
+  document.querySelectorAll("div[data-hover='img_toggle']").forEach((div) => {
+    const img = div.querySelector("img");
+    if (!img) return;
+    const originalUrl = img.getAttribute("src");
+    const fileName = originalUrl.split("/").pop();
+    if (!hoverMap[fileName]) return;
+    const hoverUrl = originalUrl.slice(0, -fileName.length) + hoverMap[fileName];
+    let timer;
+    let preloaded = false;
 
-    const hoverUrl = hoverMap[originalUrl];
-
-    img.style.opacity = "0";
-    img.style.transform = "scale(0.6)";
-    setTimeout(() => {
-      img.src = hoverUrl;
-      img.style.transform = "scale(1)";
-      img.style.opacity = "1";
-    }, 100);
+    // Listeners are attached once (previously a new mouseleave listener was
+    // added on every mouseenter, piling up handlers).
+    div.addEventListener("mouseenter", () => {
+      if (!preloaded) {
+        new Image().src = hoverUrl;
+        preloaded = true;
+      }
+      clearTimeout(timer);
+      img.style.opacity = "0";
+      img.style.transform = "scale(0.6)";
+      timer = setTimeout(() => {
+        img.src = hoverUrl;
+        img.style.transform = "scale(1)";
+        img.style.opacity = "1";
+      }, 100);
+    });
 
     div.addEventListener("mouseleave", () => {
+      clearTimeout(timer);
       img.style.opacity = "0";
-      setTimeout(() => {
+      timer = setTimeout(() => {
         img.src = originalUrl;
+        img.style.transform = "scale(1)";
         img.style.opacity = "1";
       }, 100);
     });
   });
-});
 
-let items_info = document.querySelector(" div[data-item='info']");
-
-items_info.addEventListener("mouseenter", () => {
-  let items = items_info.querySelectorAll(".item-info");
-  items.forEach((item) => {
-    item.addEventListener("mouseenter", () => {
-      item.style.transform = "translateY(-10px)";
+  // ---- Lift info items on hover -------------------------------------------
+  const itemsInfo = document.querySelector("div[data-item='info']");
+  if (itemsInfo) {
+    itemsInfo.querySelectorAll(".item-info").forEach((item) => {
       item.style.position = "relative";
+      item.addEventListener("mouseenter", () => (item.style.transform = "translateY(-10px)"));
+      item.addEventListener("mouseleave", () => (item.style.transform = "translateY(0)"));
     });
-  });
-});
-items_info.addEventListener("mouseleave", () => {
-  let items = items_info.querySelectorAll(".item-info");
-  items.forEach((item) => {
-    item.addEventListener("mouseleave", () => {
-      item.style.transform = "translateY(0)";
-      item.style.position = "relative";
-    });
-  });
-});
+  }
+})();
