@@ -26,7 +26,7 @@ npm run theme:assets  # copy only (when main.css is already compiled)
 |---|---|
 | header / nav / mobile menu | `header.php` |
 | side cart + footer | `footer.php` (side cart = WooCommerce mini cart) |
-| `home.html` | `front-page.php` (product sections still static) |
+| `home.html` | `front-page.php`, product sections filled by `inc/home.php` |
 | `Shop.html` | `woocommerce/archive-product.php` + `woocommerce/content-product.php` |
 | `product.html` | WooCommerce default single product, wrapped and styled (`css/woocommerce.css`) |
 | `cart.html`, `checkout.html` | WooCommerce Cart / Checkout pages through `page.php` |

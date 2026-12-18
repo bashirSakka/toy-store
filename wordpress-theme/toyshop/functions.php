@@ -11,6 +11,7 @@ define( 'TOYSHOP_VERSION', '0.1.0' );
 
 require get_template_directory() . '/inc/template-helpers.php';
 require get_template_directory() . '/inc/woocommerce.php';
+require get_template_directory() . '/inc/home.php';
 
 /**
  * Theme supports and menus.

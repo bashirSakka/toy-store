@@ -175,15 +175,17 @@ function toyshop_related_products( $product ) {
 /**
  * One slider card (the "swiper-slide inToys" card from product.html / home.html).
  *
- * @param WC_Product $item Product.
+ * @param WC_Product $item       Product.
+ * @param string     $wrap_class Classes of the outer element: a swiper slide by default,
+ *                               grid column classes for the home page's Hot Deal grid.
  */
-function toyshop_slider_card( $item ) {
+function toyshop_slider_card( $item, $wrap_class = 'swiper-slide' ) {
 	$link    = get_permalink( $item->get_id() );
 	$cats    = get_the_terms( $item->get_id(), 'product_cat' );
 	$cat     = ( $cats && ! is_wp_error( $cats ) ) ? $cats[0]->name : '';
 	$ajax    = $item->is_purchasable() && $item->is_in_stock() && $item->supports( 'ajax_add_to_cart' );
 	?>
-	<div class="swiper-slide" data-filter="products">
+	<div class="<?php echo esc_attr( $wrap_class ); ?>" data-filter="products">
 		<div class="card h-100 p-0 toyshop-slider-card" id="shop-hover">
 			<ul class="p-0 position-absolute" data-filter="pop-up">
 				<div class="card-pop-column">
