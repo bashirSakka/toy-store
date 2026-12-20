@@ -409,7 +409,7 @@ get_header();
                                                     fill="currentColor"></path>
                                             </svg></span>
                                         <div class="age_container ">
-                                            <h3 class="age"><a class="text-white" href="/">0-3 years</a></h3>
+                                            <h3 class="age"><a class="text-white" href="<?php echo esc_url( wc_get_page_permalink( 'shop' ) ); ?>">0-3 years</a></h3>
                                         </div>
                                     </div>
 
@@ -430,7 +430,7 @@ get_header();
                                                     fill="currentColor"></path>
                                             </svg></span>
                                         <div class="age_container ">
-                                            <h3 class="age"><a class="text-white" href="/">4-5 years</a></h3>
+                                            <h3 class="age"><a class="text-white" href="<?php echo esc_url( wc_get_page_permalink( 'shop' ) ); ?>">4-5 years</a></h3>
                                         </div>
                                     </div>
 
@@ -452,7 +452,7 @@ get_header();
                                                     fill="currentColor"></path>
                                             </svg></span>
                                         <div class="age_container ">
-                                            <h3 class="age"><a class="text-white" href="/">6-7 years</a></h3>
+                                            <h3 class="age"><a class="text-white" href="<?php echo esc_url( wc_get_page_permalink( 'shop' ) ); ?>">6-7 years</a></h3>
                                         </div>
                                     </div>
 
@@ -473,7 +473,7 @@ get_header();
                                                     fill="currentColor"></path>
                                             </svg></span>
                                         <div class="age_container ">
-                                            <h3 class="age"><a class="text-white" href="/">8-9 years</a></h3>
+                                            <h3 class="age"><a class="text-white" href="<?php echo esc_url( wc_get_page_permalink( 'shop' ) ); ?>">8-9 years</a></h3>
                                         </div>
                                     </div>
 
@@ -495,7 +495,7 @@ get_header();
                                                     fill="currentColor"></path>
                                             </svg></span>
                                         <div class="age_container ">
-                                            <h3 class="age"><a class="text-white" href="/">10-11 years</a></h3>
+                                            <h3 class="age"><a class="text-white" href="<?php echo esc_url( wc_get_page_permalink( 'shop' ) ); ?>">10-11 years</a></h3>
                                         </div>
                                     </div>
 
@@ -515,7 +515,7 @@ get_header();
                                                     fill="currentColor"></path>
                                             </svg></span>
                                         <div class="age_container ">
-                                            <h3 class="age"><a class="text-white" href="/">+12 years</a></h3>
+                                            <h3 class="age"><a class="text-white" href="<?php echo esc_url( wc_get_page_permalink( 'shop' ) ); ?>">+12 years</a></h3>
                                         </div>
                                     </div>
 
