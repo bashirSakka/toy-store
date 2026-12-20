@@ -67,8 +67,8 @@ You need [Node.js](https://nodejs.org/) and a local WordPress site with PHP 8.0 
 **1. Get the code and build the theme assets**
 
 ```bash
-git clone https://github.com/bashirSakka/toyshop.git
-cd toyshop
+git clone https://github.com/bashirSakka/toy-store.git
+cd toy-store
 npm install
 npm run theme:build
 ```
