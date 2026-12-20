@@ -430,8 +430,10 @@ form.input-field button {
 	background: var(--hover-color);
 }
 
-/* Related slider: the card's add-to-cart button is always clickable on touch screens. */
-.toyshop-slider-card .added_to_cart {
+/* Slider and home "Deal of the day" cards: no "View cart" link squeezed in next to the
+   button after adding; the cart count and side cart already update. */
+.toyshop-slider-card .added_to_cart,
+.footer-card .added_to_cart {
 	display: none;
 }
 

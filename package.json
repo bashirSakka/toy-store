@@ -2,7 +2,8 @@
   "scripts": {
     "sass": "sass front-end/src/main.scss front-end/dist/css/main.css",
     "theme:assets": "node scripts/sync-theme-assets.mjs",
-    "theme:build": "npm run sass && npm run theme:assets"
+    "theme:build": "npm run sass && npm run theme:assets",
+    "images": "node scripts/optimize-images.mjs"
   },
   "dependencies": {
     "bootstrap": "^5.3.8",

@@ -175,26 +175,23 @@ function toyshop_related_products( $product ) {
 /**
  * One slider card (the "swiper-slide inToys" card from product.html / home.html).
  *
- * @param WC_Product $item Product.
+ * @param WC_Product $item       Product.
+ * @param string     $wrap_class Classes of the outer element: a swiper slide by default,
+ *                               grid column classes for the home page's Hot Deal grid.
  */
-function toyshop_slider_card( $item ) {
+function toyshop_slider_card( $item, $wrap_class = 'swiper-slide' ) {
 	$link    = get_permalink( $item->get_id() );
 	$cats    = get_the_terms( $item->get_id(), 'product_cat' );
 	$cat     = ( $cats && ! is_wp_error( $cats ) ) ? $cats[0]->name : '';
 	$ajax    = $item->is_purchasable() && $item->is_in_stock() && $item->supports( 'ajax_add_to_cart' );
 	?>
-	<div class="swiper-slide" data-filter="products">
+	<div class="<?php echo esc_attr( $wrap_class ); ?>" data-filter="products">
 		<div class="card h-100 p-0 toyshop-slider-card" id="shop-hover">
 			<ul class="p-0 position-absolute" data-filter="pop-up">
 				<div class="card-pop-column">
 					<li class="round filter-round icon eye" data-filter="compare" style="transform: translateY(10px); opacity: 0;">
 						<div class="icon-tooltip-col"><?php esc_html_e( 'View', 'toyshop' ); ?></div>
 						<a href="<?php echo esc_url( $link ); ?>" class="round-pop hover-icon-primary" aria-label="<?php esc_attr_e( 'View product', 'toyshop' ); ?>"><i class="fa-regular fa-eye fa-sm"></i></a>
-					</li>
-					<li class="round filter-round icon eye" data-filter="eye" style="transform: translateY(10px); opacity: 0;">
-						<div class="icon-tooltip-col"><?php esc_html_e( 'Like', 'toyshop' ); ?></div>
-						<?php // Placeholder until a wishlist plugin is chosen. ?>
-						<div class="round-pop hover-icon-primary"><i class="far fa-heart fa-lg"></i></div>
 					</li>
 				</div>
 			</ul>

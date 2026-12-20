@@ -20,7 +20,7 @@ Scope: the static site in `front-end/` (`html/`, `js/`, `src/scss/`). Audited 20
 
 ## Performance
 
-Home page on first load: **6.4 MB / 50 requests → 2.1 MB / 32 requests**. The rest loads lazily as the user scrolls.
+Home page on first load: **6.4 MB / 50 requests → 1.0 MB / 21 requests**. The rest loads lazily as the user scrolls.
 
 | | Finding | Fix |
 |---|---|---|
@@ -34,7 +34,7 @@ Home page on first load: **6.4 MB / 50 requests → 2.1 MB / 32 requests**. The 
 | ✅ | 3 separate scroll handlers (incl. `window.onscroll`) wrote styles on every scroll event | One passive, `requestAnimationFrame`-throttled handler that writes only when state changes |
 | ✅ | Memory leak: image-swap hover and info-card hover added a **new** listener on every `mouseenter` | Listeners attached once; hover image preloaded on first hover |
 | ✅ | `console.log` left in production code | Removed |
-| ⬜ | **Images are still heavy: 16 MB in `images/`, mostly PNG.** Largest in use: `kid_play.jpg` 1.6 MB, `toys_high_resoultion_3.jpg` 540 KB, many 150–290 KB cut-out PNGs | Convert to WebP/AVIF and resize to display size (e.g. a `sharp` build script) |
+| ✅ | **Images were heavy: 16 MB in `images/`, mostly PNG.** The biggest were `tlted_rocket.png` at 2.2 MB and `kid_play.jpg` at 1.6 MB, plus many 150–290 KB cut-out PNGs | `npm run images` (`scripts/optimize-images.mjs`, uses sharp) creates WebP versions capped at 1200 px (1920 px for CSS backgrounds) and rewrites the HTML/SCSS references. **61 images: 8.8 MB → 1.0 MB.** The originals stay, because the WordPress templates still use them. Rerun it after adding images, then `npm run sass` |
 | ⬜ | Full Bootstrap CSS (227 KB) and Font Awesome `all.min.css` (all icon sets) ship to every page | Build Bootstrap from SCSS with only the components you use; load only the `solid` + `regular` FA sets, or use inline SVGs |
 | ⬜ | No minification of `main.css` / site JS; no cache-busting version on asset URLs | `sass --style=compressed`, add `?v=` hashes or a bundler |
 

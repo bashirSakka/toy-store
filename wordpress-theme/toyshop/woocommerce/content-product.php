@@ -33,11 +33,6 @@ $toyshop_ajax = $product->is_purchasable() && $product->is_in_stock() && $produc
 					<div class="icon-tooltip"><?php esc_html_e( 'View', 'toyshop' ); ?></div>
 					<a href="<?php echo esc_url( $toyshop_link ); ?>" class="round-pop hover-icon-primary" aria-label="<?php esc_attr_e( 'View product', 'toyshop' ); ?>"><i class="fa-regular fa-eye fa-sm"></i></a>
 				</div>
-				<div class="icon heart">
-					<div class="icon-tooltip"><?php esc_html_e( 'Like', 'toyshop' ); ?></div>
-					<?php // Placeholder until a wishlist plugin is chosen. ?>
-					<div class="round-pop hover-icon-primary"><i class="far fa-heart fa-sm"></i></div>
-				</div>
 				<div class="icon shop">
 					<div class="icon-tooltip"><?php echo $toyshop_ajax ? esc_html__( 'Buy', 'toyshop' ) : esc_html__( 'Options', 'toyshop' ); ?></div>
 					<a href="<?php echo esc_url( $toyshop_ajax ? $product->add_to_cart_url() : $toyshop_link ); ?>"

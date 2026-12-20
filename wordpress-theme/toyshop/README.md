@@ -26,10 +26,10 @@ npm run theme:assets  # copy only (when main.css is already compiled)
 |---|---|
 | header / nav / mobile menu | `header.php` |
 | side cart + footer | `footer.php` (side cart = WooCommerce mini cart) |
-| `home.html` | `front-page.php` (product sections still static) |
+| `home.html` | `front-page.php`, product sections filled by `inc/home.php` |
 | `Shop.html` | `woocommerce/archive-product.php` + `woocommerce/content-product.php` |
 | `product.html` | WooCommerce default single product, wrapped and styled (`css/woocommerce.css`) |
 | `cart.html`, `checkout.html` | WooCommerce Cart / Checkout pages through `page.php` |
-| `contact_1.html` | `page-contact.php` |
+| `contact_1.html` | `page-contact.php`; the contact form and newsletter signup are handled in `inc/forms.php` and saved under **Messages** / **Subscribers** in WP admin |
 
 `products.js` and `filtering.js` are not loaded: WooCommerce now handles the cart and filtering.

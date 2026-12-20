@@ -189,8 +189,12 @@
     if (!img) return;
     const originalUrl = img.getAttribute("src");
     const fileName = originalUrl.split("/").pop();
-    if (!hoverMap[fileName]) return;
-    const hoverUrl = originalUrl.slice(0, -fileName.length) + hoverMap[fileName];
+    // Match regardless of extension, and keep the page's format: the static
+    // pages use the .webp copies, the WordPress templates still use .png.
+    const ext = fileName.slice(fileName.lastIndexOf("."));
+    const key = Object.keys(hoverMap).find((k) => k.replace(/\.\w+$/, ext) === fileName);
+    if (!key) return;
+    const hoverUrl = originalUrl.slice(0, -fileName.length) + hoverMap[key].replace(/\.\w+$/, ext);
     let timer;
     let preloaded = false;
 

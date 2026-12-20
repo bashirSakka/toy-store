@@ -71,7 +71,7 @@ img[data-clouds="cloud-1.2"] {
   /* width 100px, height 50px */
   right: 5%;
   top: 30%;
-  background-image: url("../../../images/cloud-removebg-preview.png");
+  background-image: url("../../../images/cloud-removebg-preview.webp");
   position: relative;
 }
 
@@ -1342,7 +1342,7 @@ li[data-filter=eye] {
   right: 0;
   opacity: 0.4;
   width: 80px;
-  background-image: url("../../../images/umbrella-removebg-preview.png");
+  background-image: url("../../../images/umbrella-removebg-preview.webp");
   height: 80px;
   background-size: cover;
 }
@@ -1358,11 +1358,11 @@ div[data-filter=products] {
 }
 
 .clouds {
-  background-image: url("../../../images/cloud-removebg-preview.png");
+  background-image: url("../../../images/cloud-removebg-preview.webp");
 }
 
 .land {
-  background-image: url("../../../images/grassGreen-removebg-preview.png");
+  background-image: url("../../../images/grassGreen-removebg-preview.webp");
   height: 300px !important;
 }
 
